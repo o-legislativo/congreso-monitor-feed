@@ -1,0 +1,189 @@
+{
+  "version": 2,
+  "actualizado": "2026-12-02T09:57:37-06:00",
+  "sesion": {
+    "nombre": "4a. sesión extraordinaria",
+    "fecha": "2026-12-03",
+    "estado": "convocada",
+    "inicio": null,
+    "fin": null
+  },
+  "punto_actual": null,
+  "agenda_modificada": null,
+  "agenda": [
+    {
+      "id": "p1",
+      "tipo": "otro",
+      "titulo": "Aprobación de actas de sesiones anteriores.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "p2",
+      "tipo": "otro",
+      "titulo": "Despacho calificado.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "p3",
+      "tipo": "iniciativa",
+      "iniciativa": "6824",
+      "etapa": "presentación al Pleno",
+      "estado": "pendiente",
+      "titulo": "Iniciativa que dispone aprobar Ley de Remesa Justa para Nuestros Migrantes."
+    },
+    {
+      "id": "p4",
+      "tipo": "iniciativa",
+      "iniciativa": "6825",
+      "etapa": "presentación al Pleno",
+      "estado": "pendiente",
+      "titulo": "Iniciativa que dispone aprobar Ley del Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente."
+    },
+    {
+      "id": "p5",
+      "tipo": "iniciativa",
+      "iniciativa": "6827",
+      "etapa": "presentación al Pleno",
+      "estado": "pendiente",
+      "titulo": "Iniciativa que dispone aprobar Ley de Derecho Universal a Cuidados Paliativos en Guatemala."
+    },
+    {
+      "id": "p6",
+      "tipo": "otro",
+      "titulo": "Objeciones y observaciones al Decreto Número 32-2026, Ley del Presupuesto General de Ingresos y Egresos del Estado para el Ejercicio Fiscal Dos Mil Veintisiete.",
+      "estado": "pendiente",
+      "descripcion": "Conocimiento y discusión de las objeciones y observaciones presentadas en contra del Decreto Número 32-2026 del Congreso de la República, Ley del Presupuesto General de Ingresos y Egresos del Estado para el Ejercicio Fiscal Dos Mil Veintisiete."
+    },
+    {
+      "id": "p7",
+      "tipo": "iniciativa",
+      "iniciativa": "6661",
+      "etapa": "primer debate",
+      "estado": "pendiente",
+      "titulo": "Dictamen y proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales)."
+    },
+    {
+      "id": "p8",
+      "tipo": "iniciativa",
+      "iniciativa": "6666",
+      "etapa": "primer debate",
+      "estado": "pendiente",
+      "titulo": "Dictamen y proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales)."
+    },
+    {
+      "id": "p9",
+      "tipo": "iniciativa",
+      "iniciativa": "6692",
+      "etapa": "primer debate",
+      "estado": "pendiente",
+      "titulo": "Dictamen y proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales)."
+    },
+    {
+      "id": "p10",
+      "tipo": "iniciativa",
+      "iniciativa": "6690",
+      "etapa": "primer debate",
+      "estado": "pendiente",
+      "titulo": "Dictamen y proyecto de decreto que dispone aprobar Ley Temporal del Rescate Nacional del Deporte Federado guatemalteco."
+    },
+    {
+      "id": "p11",
+      "tipo": "iniciativa",
+      "iniciativa": "6833",
+      "etapa": "segundo debate",
+      "estado": "pendiente",
+      "titulo": "Proyecto de decreto que dispone aprobar Ley Temporal para el Nombramiento de Maestros Catalogados que Ejerzan Actividades de Docencia por Contrato con Cargo a los Renglones de Gasto 021 \"Personal Supernumerario\" o 022 \"Personal por Contrato al Renglón Presupuestario 011 \"Personal Permanente\" del Ministerio de Educación."
+    },
+    {
+      "id": "p12",
+      "tipo": "iniciativa",
+      "iniciativa": "6558",
+      "etapa": "segundo debate",
+      "estado": "pendiente",
+      "titulo": "Proyecto de decreto que dispone aprobar reformas al Decreto Número 17-73 del Congreso de la República, Código Penal, y al Decreto Número 57-2008 del Congreso de la República, Ley de Acceso a la Información Pública, para la Transparencia en la Negociación Sindical."
+    },
+    {
+      "id": "p13",
+      "tipo": "iniciativa",
+      "iniciativa": "6565",
+      "etapa": "segundo debate",
+      "estado": "pendiente",
+      "titulo": "Proyecto de decreto que dispone aprobar reformas al Decreto Número 63-88 del Congreso de la República, Ley de Clases Pasivas Civiles del Estado."
+    },
+    {
+      "id": "p14",
+      "tipo": "iniciativa",
+      "iniciativa": "6708",
+      "etapa": "segundo debate",
+      "estado": "pendiente",
+      "titulo": "Proyecto de decreto que dispone aprobar reformas al Decreto Número 51-92 del Congreso de la República de Guatemala, Código Procesal Penal."
+    },
+    {
+      "id": "p15",
+      "tipo": "iniciativa",
+      "iniciativa": "6556",
+      "etapa": "tercer debate",
+      "estado": "pendiente",
+      "titulo": "Proyecto de decreto que dispone aprobar Ley de Teletrabajo."
+    },
+    {
+      "id": "p16",
+      "tipo": "iniciativa",
+      "iniciativa": "6745",
+      "etapa": "tercer debate por artículos y redacción final",
+      "estado": "pendiente",
+      "titulo": "Proyecto de decreto que dispone exonerar del Impuesto al Valor Agregado -IVA- a la Porción de las Primas Correspondientes a Seguros de Vida."
+    },
+    {
+      "id": "p17",
+      "tipo": "iniciativa",
+      "iniciativa": "6140",
+      "etapa": "discusión por artículos y redacción final",
+      "estado": "pendiente",
+      "titulo": "Proyecto de decreto que dispone aprobar reformas a la Ley de Protección y Bienestar Animal, Decreto Número 5-2017 del Congreso de la República."
+    },
+    {
+      "id": "p18",
+      "tipo": "iniciativa",
+      "iniciativa": "6460",
+      "etapa": "discusión por artículos y redacción final",
+      "estado": "pendiente",
+      "titulo": "Proyecto de decreto que dispone aprobar reformas a la Ley de Protección y Bienestar Animal, Decreto Número 5-2017 del Congreso de la República."
+    },
+    {
+      "id": "p19",
+      "tipo": "iniciativa",
+      "iniciativa": "6554",
+      "etapa": "discusión por artículos y redacción final",
+      "estado": "pendiente",
+      "titulo": "Proyecto de decreto que dispone aprobar reformas a la Ley de Protección y Bienestar Animal, Decreto Número 5-2017 del Congreso de la República."
+    },
+    {
+      "id": "p20",
+      "tipo": "iniciativa",
+      "iniciativa": "6518",
+      "etapa": "discusión por artículos y redacción final",
+      "estado": "pendiente",
+      "titulo": "Proyecto de decreto que dispone aprobar reformas al Código Civil, Decreto Ley Número 106, sobre la Disolución de los Bienes en Común dentro del Matrimonio, y la Tutela."
+    },
+    {
+      "id": "p21",
+      "tipo": "otro",
+      "titulo": "Elección de dos magistrados titulares de la Corte de Apelaciones y Otros Tribunales Colegiados de Igual Categoría, para completar el período constitucional 2024-2029.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "p22",
+      "tipo": "otro",
+      "titulo": "Elección del Secretario Ejecutivo y Subsecretario Ejecutivo del Consejo Nacional de Atención al Migrante de Guatemala -CONAMIGUA-.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "p23",
+      "tipo": "otro",
+      "titulo": "Mociones y proposiciones.",
+      "estado": "pendiente"
+    }
+  ],
+  "eventos": []
+}
