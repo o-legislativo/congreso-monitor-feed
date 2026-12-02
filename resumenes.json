@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-02T16:05:17-06:00",
+  "actualizado": "2026-12-02T16:07:35-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -204,6 +204,6 @@
   ],
   "eventos": [],
   "pendientes": [
-    "La agenda de la 4a. sesión extraordinaria del 3 de diciembre de 2026 se tomó de la Circular 42-2026, vista solo como imagen en la publicación de la cuenta oficial del Congreso en X (https://x.com/CongresoGuate/status/2127844501121360346). El PDF del orden del día en congreso.gob.gt no se pudo obtener de forma automática (el sitio responde con una protección Incapsula). El archivo convocatorias.json, que mantiene el bot 1, todavía no está publicado."
+    "La agenda de la 4a. sesión extraordinaria del 3 de diciembre de 2026 coincide, en el orden, las iniciativas y las etapas, con la publicada por el bot 1 en convocatorias.json. Esa agenda se tomó de la Circular 42-2026, vista solo como imagen en la publicación de la cuenta oficial del Congreso en X (https://x.com/CongresoGuate/status/2127844501121360346). El PDF del orden del día en congreso.gob.gt no se pudo obtener de forma automática (el sitio responde con una protección Incapsula). Por eso sesion.orden_del_dia_pdf queda en null: el campo homónimo de convocatorias.json apunta a una foto en X, no al PDF oficial."
   ]
 }
