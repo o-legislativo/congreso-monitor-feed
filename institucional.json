@@ -1,0 +1,573 @@
+{
+  "version": 1,
+  "actualizado": "2026-12-02T16:16:40-06:00",
+  "junta_directiva": {
+    "periodo": "2026-2027",
+    "fuente": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/acuerdos/bcbd8-9-2025.pdf",
+    "miembros": [
+      {
+        "cargo": "Presidente",
+        "id": "39",
+        "nombre": "Luis Alberto Contreras Colíndres"
+      },
+      {
+        "cargo": "Primer Vicepresidente",
+        "id": "925",
+        "nombre": "Nery Abilio Ramos Y Ramos"
+      },
+      {
+        "cargo": "Segundo Vicepresidente",
+        "id": "919",
+        "nombre": "Elmer Josué Palencia Reyes"
+      },
+      {
+        "cargo": "Tercer Vicepresidente",
+        "id": "926",
+        "nombre": "Kevyn Luis Carlo Escobar Castillo"
+      },
+      {
+        "cargo": "Primer Secretario",
+        "id": "857",
+        "nombre": "Juan Carlos Rivera Estevez"
+      },
+      {
+        "cargo": "Segundo Secretario",
+        "id": "135",
+        "nombre": "Lucrecia Carola Samayoa Reyes"
+      },
+      {
+        "cargo": "Tercer Secretario",
+        "id": "969",
+        "nombre": "Gerson Geovanny Barragán Morales"
+      },
+      {
+        "cargo": "Cuarto Secretario",
+        "id": "18",
+        "nombre": "Orlando Joaquín Blanco Lapola"
+      },
+      {
+        "cargo": "Quinto Secretario",
+        "id": "789",
+        "nombre": "Julio César López Escobar"
+      }
+    ]
+  },
+  "comision_permanente": {
+    "periodo": "Receso del 1 de diciembre de 2026 al 13 de enero de 2027",
+    "desde": "2026-12-01",
+    "hasta": "2027-01-13",
+    "fuente": "https://www.congreso.gob.gt/noticias_congreso/17615/2026/4",
+    "miembros": [
+      {
+        "cargo": "Presidente",
+        "id": "39",
+        "nombre": "Luis Alberto Contreras Colíndres"
+      },
+      {
+        "cargo": "Vocal",
+        "id": "925",
+        "nombre": "Nery Abilio Ramos Y Ramos"
+      },
+      {
+        "cargo": "Vocal",
+        "id": "919",
+        "nombre": "Elmer Josué Palencia Reyes"
+      },
+      {
+        "cargo": "Vocal",
+        "id": "926",
+        "nombre": "Kevyn Luis Carlo Escobar Castillo"
+      },
+      {
+        "cargo": "Secretario",
+        "id": "969",
+        "nombre": "Gerson Geovanny Barragán Morales"
+      },
+      {
+        "cargo": "Secretario",
+        "id": "18",
+        "nombre": "Orlando Joaquín Blanco Lapola"
+      },
+      {
+        "cargo": "Secretario",
+        "id": "789",
+        "nombre": "Julio César López Escobar"
+      }
+    ]
+  },
+  "bloques": [
+    {
+      "bloque": "BIEN",
+      "nombre_oficial": "Bienestar Nacional",
+      "id_congreso": "34",
+      "url": "https://www.congreso.gob.gt/perfil_bloques/34",
+      "jefe": {
+        "id": "128",
+        "nombre": "Fidel Reyes Lee"
+      },
+      "subjefes": [
+        {
+          "id": "829",
+          "nombre": "Sabino Sebastián Velásquez Bámaca",
+          "cargo": "Subjefe de bloque"
+        }
+      ],
+      "integrantes": [
+        "128",
+        "829",
+        "135"
+      ]
+    },
+    {
+      "bloque": "CABAL",
+      "nombre_oficial": "CABAL",
+      "id_congreso": "45",
+      "url": "https://www.congreso.gob.gt/perfil_bloques/45",
+      "jefe": {
+        "id": "929",
+        "nombre": "Luis Fernando Aguirre Estrada"
+      },
+      "subjefes": [
+        {
+          "id": "31",
+          "nombre": "Sergio Leonel Celis Navas",
+          "cargo": "Subjefe de bloque"
+        },
+        {
+          "id": "957",
+          "nombre": "Willy Ralda",
+          "cargo": "Subjefe de bloque"
+        }
+      ],
+      "integrantes": [
+        "929",
+        "31",
+        "957",
+        "92",
+        "789",
+        "907",
+        "965",
+        "888",
+        "970",
+        "926",
+        "930",
+        "923",
+        "931",
+        "955",
+        "887",
+        "154",
+        "902",
+        "980"
+      ]
+    },
+    {
+      "bloque": "CAMBIO",
+      "nombre_oficial": "CAMBIO",
+      "id_congreso": "37",
+      "url": "https://www.congreso.gob.gt/perfil_bloques/37",
+      "jefe": {
+        "id": "892",
+        "nombre": "Esduín Jerson Javier Javier"
+      },
+      "subjefes": [],
+      "integrantes": [
+        "892"
+      ]
+    },
+    {
+      "bloque": "CREO",
+      "nombre_oficial": "Compromiso, Renovación y Orden",
+      "id_congreso": "8",
+      "url": "https://www.congreso.gob.gt/perfil_bloques/8",
+      "jefe": {
+        "id": "851",
+        "nombre": "Cristian Rodolfo Alvarez Y Alvarez"
+      },
+      "subjefes": [
+        {
+          "id": "893",
+          "nombre": "José Pablo Mendoza Franco",
+          "cargo": "Subjefe de bloque"
+        }
+      ],
+      "integrantes": [
+        "851",
+        "893",
+        "39"
+      ]
+    },
+    {
+      "bloque": "Elefante",
+      "nombre_oficial": "Comunidad Elefante",
+      "id_congreso": "40",
+      "url": "https://www.congreso.gob.gt/perfil_bloques/40",
+      "jefe": {
+        "id": "932",
+        "nombre": "Rodrigo Antonio Pellecer Rodriguez"
+      },
+      "subjefes": [
+        {
+          "id": "840",
+          "nombre": "Hellen Magaly Alexándra Ajcip Canel",
+          "cargo": "Subjefe de bloque"
+        }
+      ],
+      "integrantes": [
+        "932",
+        "840"
+      ]
+    },
+    {
+      "bloque": "IND",
+      "nombre_oficial": "Independiente",
+      "id_congreso": "11",
+      "url": "https://www.congreso.gob.gt/perfil_bloques/11",
+      "jefe": null,
+      "subjefes": [],
+      "integrantes": [
+        "160",
+        "122",
+        "95",
+        "117",
+        "796",
+        "801",
+        "155",
+        "826",
+        "828",
+        "842",
+        "864",
+        "875",
+        "906",
+        "894",
+        "908",
+        "934",
+        "889",
+        "909",
+        "935",
+        "910",
+        "911",
+        "895",
+        "896",
+        "959",
+        "897",
+        "937",
+        "938",
+        "913",
+        "914",
+        "960",
+        "915",
+        "973",
+        "886",
+        "912",
+        "951",
+        "831",
+        "834",
+        "977"
+      ]
+    },
+    {
+      "bloque": "WINAQ-URNG-MAIZ",
+      "nombre_oficial": "Movimiento Político Winaq-Unidad Revolucionaria Nacional Guatemalteca",
+      "id_congreso": "42",
+      "url": "https://www.congreso.gob.gt/perfil_bloques/42",
+      "jefe": {
+        "id": "861",
+        "nombre": "Sonia Marina Gutierrez Raguay"
+      },
+      "subjefes": [],
+      "integrantes": [
+        "861"
+      ]
+    },
+    {
+      "bloque": "Azul",
+      "nombre_oficial": "Partido Azul",
+      "id_congreso": "41",
+      "url": "https://www.congreso.gob.gt/perfil_bloques/41",
+      "jefe": {
+        "id": "928",
+        "nombre": "Jorge Mario Villagrán Alvarez"
+      },
+      "subjefes": [
+        {
+          "id": "925",
+          "nombre": "Nery Abilio Ramos Y Ramos",
+          "cargo": "Subjefe de bloque"
+        }
+      ],
+      "integrantes": [
+        "928",
+        "925"
+      ]
+    },
+    {
+      "bloque": "NOSOTROS",
+      "nombre_oficial": "Partido Político Nosotros",
+      "id_congreso": "35",
+      "url": "https://www.congreso.gob.gt/perfil_bloques/35",
+      "jefe": {
+        "id": "933",
+        "nombre": "Nadia Lorena De León Torres"
+      },
+      "subjefes": [],
+      "integrantes": [
+        "933"
+      ]
+    },
+    {
+      "bloque": "VIVA",
+      "nombre_oficial": "Partido Político Visión con Valores",
+      "id_congreso": "9",
+      "url": "https://www.congreso.gob.gt/perfil_bloques/9",
+      "jefe": {
+        "id": "950",
+        "nombre": "Edin Alexander De Jesús Mejía"
+      },
+      "subjefes": [
+        {
+          "id": "905",
+          "nombre": "Obbed Ediberto Castañasa Mendizábal",
+          "cargo": "Subjefe de bloque"
+        }
+      ],
+      "integrantes": [
+        "950",
+        "905",
+        "845",
+        "948",
+        "969",
+        "891",
+        "963",
+        "247"
+      ]
+    },
+    {
+      "bloque": "PU",
+      "nombre_oficial": "Partido Unionista",
+      "id_congreso": "2",
+      "url": "https://www.congreso.gob.gt/perfil_bloques/2",
+      "jefe": {
+        "id": "11",
+        "nombre": "Alvaro Enrique Arzú Escobar"
+      },
+      "subjefes": [
+        {
+          "id": "179",
+          "nombre": "Ana Lucrecia Marroquín Godoy De Palomo",
+          "cargo": "Subjefe de bloque"
+        }
+      ],
+      "integrantes": [
+        "11",
+        "179"
+      ]
+    },
+    {
+      "bloque": "TODOS",
+      "nombre_oficial": "TODOS",
+      "id_congreso": "7",
+      "url": "https://www.congreso.gob.gt/perfil_bloques/7",
+      "jefe": {
+        "id": "65",
+        "nombre": "Cornelio Gonzalo García García"
+      },
+      "subjefes": [
+        {
+          "id": "967",
+          "nombre": "Danilo Madrazo Mazariegos",
+          "cargo": "Subjefe de bloque"
+        }
+      ],
+      "integrantes": [
+        "65",
+        "967",
+        "2",
+        "961",
+        "952",
+        "927"
+      ]
+    },
+    {
+      "bloque": "UNE",
+      "nombre_oficial": "Unidad Nacional de la Esperanza",
+      "id_congreso": "1",
+      "url": "https://www.congreso.gob.gt/perfil_bloques/1",
+      "jefe": {
+        "id": "30",
+        "nombre": "José Inés Castillo Martínez"
+      },
+      "subjefes": [
+        {
+          "id": "940",
+          "nombre": "Lourdes Teresita De León Torres",
+          "cargo": "Subjefe de bloque"
+        }
+      ],
+      "integrantes": [
+        "30",
+        "940",
+        "86",
+        "100",
+        "791",
+        "802",
+        "806",
+        "870",
+        "939",
+        "883",
+        "941",
+        "920",
+        "971",
+        "949",
+        "942",
+        "917",
+        "903",
+        "953",
+        "922",
+        "890",
+        "41",
+        "979"
+      ]
+    },
+    {
+      "bloque": "VALOR",
+      "nombre_oficial": "Valor",
+      "id_congreso": "28",
+      "url": "https://www.congreso.gob.gt/perfil_bloques/28",
+      "jefe": {
+        "id": "919",
+        "nombre": "Elmer Josué Palencia Reyes"
+      },
+      "subjefes": [
+        {
+          "id": "904",
+          "nombre": "Mercedes Cristabel Guardado Linares De Nájera",
+          "cargo": "Subjefe de bloque"
+        }
+      ],
+      "integrantes": [
+        "919",
+        "904",
+        "819",
+        "972",
+        "918",
+        "900",
+        "924",
+        "898",
+        "976",
+        "818"
+      ]
+    },
+    {
+      "bloque": "VAMOS",
+      "nombre_oficial": "Vamos por una Guatemala Diferente",
+      "id_congreso": "27",
+      "url": "https://www.congreso.gob.gt/perfil_bloques/27",
+      "jefe": {
+        "id": "770",
+        "nombre": "Allan Estuardo Rodríguez Reyes"
+      },
+      "subjefes": [
+        {
+          "id": "962",
+          "nombre": "Gladis Carolina Cifuentes Barragán",
+          "cargo": "Subjefe de bloque"
+        },
+        {
+          "id": "947",
+          "nombre": "Victor Alfredo Valenzuela Argueta",
+          "cargo": "Subjefe de bloque"
+        }
+      ],
+      "integrantes": [
+        "770",
+        "962",
+        "947",
+        "127",
+        "130",
+        "93",
+        "78",
+        "54",
+        "99",
+        "772",
+        "774",
+        "776",
+        "777",
+        "780",
+        "781",
+        "782",
+        "785",
+        "787",
+        "788",
+        "790",
+        "793",
+        "822",
+        "874",
+        "881",
+        "943",
+        "956",
+        "944",
+        "884",
+        "964",
+        "921",
+        "945",
+        "901",
+        "966",
+        "958",
+        "954",
+        "946",
+        "126",
+        "811"
+      ]
+    },
+    {
+      "bloque": "VICTORIA",
+      "nombre_oficial": "Victoria",
+      "id_congreso": "29",
+      "url": "https://www.congreso.gob.gt/perfil_bloques/29",
+      "jefe": {
+        "id": "857",
+        "nombre": "Juan Carlos Rivera Estevez"
+      },
+      "subjefes": [
+        {
+          "id": "885",
+          "nombre": "Randy Araely Coc Figueroa",
+          "cargo": "Subjefe de bloque"
+        }
+      ],
+      "integrantes": [
+        "857",
+        "885"
+      ]
+    },
+    {
+      "bloque": "VOS",
+      "nombre_oficial": "Voluntad, Oportunidad y Solidaridad",
+      "id_congreso": "46",
+      "url": "https://www.congreso.gob.gt/perfil_bloques/46",
+      "jefe": {
+        "id": "61",
+        "nombre": "Jairo Joaquín Flores Divas"
+      },
+      "subjefes": [
+        {
+          "id": "899",
+          "nombre": "José Alberto Chic Cardona",
+          "cargo": "Subjefe de bloque"
+        }
+      ],
+      "integrantes": [
+        "61",
+        "899",
+        "18"
+      ]
+    }
+  ],
+  "cambios": [
+    "2026-12-02: carga inicial desde congreso.gob.gt"
+  ],
+  "pendientes": [
+    "Elefante: los id 932 (Rodrigo Antonio Pellecer Rodriguez, jefe) y 840 (Hellen Magaly Alexándra Ajcip Canel, subjefa) no se leyeron en la página oficial (no eran legibles) y se tomaron de la referencia de congreso.cinco.org.gt, emparejados por nombre. Falta confirmarlos en https://www.congreso.gob.gt/perfil_bloques/40.",
+    "Junta Directiva 2027-2028 (Acuerdo 23-2026, entra en funciones el 14 de enero de 2027): Presidente Luis Alberto Contreras Colíndres (39); Primer Vicepresidente Nery Abilio Ramos Y Ramos (925); Segundo Vicepresidente Elmer Josué Palencia Reyes (919); Tercer Vicepresidente Kevyn Luis Carlo Escobar Castillo (926); Primer Secretario Juan Carlos Rivera Estevez (857); Segundo Secretario Cornelio Gonzalo García García (65); Tercer Secretario Obbed Ediberto Castañasa Mendizábal (905); Cuarto Secretario Orlando Joaquín Blanco Lapola (18); Quinto Secretario Alberto Eduardo De León Benítez (970). No se aplica todavía: el perfil 39 sigue mostrando «Presidente Congreso 2026 - 2027» y los cargos de esa Junta no están confirmados en los perfiles."
+  ]
+}
