@@ -1,27 +1,34 @@
 {
   "version": 2,
-  "actualizado": "2026-12-02T09:57:37-06:00",
+  "actualizado": "2026-12-02T16:46:44+00:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
-    "estado": "convocada",
+    "hora": "10:00",
+    "estado": "programada",
     "inicio": null,
-    "fin": null
+    "fin": null,
+    "fuente": "https://x.com/CongresoGuate/status/2127844501121360346"
   },
   "punto_actual": null,
+  "inicio_punto": null,
   "agenda_modificada": null,
   "agenda": [
     {
       "id": "p1",
       "tipo": "otro",
       "titulo": "Aprobación de actas de sesiones anteriores.",
-      "estado": "pendiente"
+      "estado": "pendiente",
+      "iniciativa": null,
+      "etapa": null
     },
     {
       "id": "p2",
       "tipo": "otro",
       "titulo": "Despacho calificado.",
-      "estado": "pendiente"
+      "estado": "pendiente",
+      "iniciativa": null,
+      "etapa": null
     },
     {
       "id": "p3",
@@ -52,7 +59,9 @@
       "tipo": "otro",
       "titulo": "Objeciones y observaciones al Decreto Número 32-2026, Ley del Presupuesto General de Ingresos y Egresos del Estado para el Ejercicio Fiscal Dos Mil Veintisiete.",
       "estado": "pendiente",
-      "descripcion": "Conocimiento y discusión de las objeciones y observaciones presentadas en contra del Decreto Número 32-2026 del Congreso de la República, Ley del Presupuesto General de Ingresos y Egresos del Estado para el Ejercicio Fiscal Dos Mil Veintisiete."
+      "descripcion": "Conocimiento y discusión de las objeciones y observaciones presentadas en contra del Decreto Número 32-2026 del Congreso de la República, Ley del Presupuesto General de Ingresos y Egresos del Estado para el Ejercicio Fiscal Dos Mil Veintisiete.",
+      "iniciativa": null,
+      "etapa": null
     },
     {
       "id": "p7",
@@ -170,19 +179,25 @@
       "id": "p21",
       "tipo": "otro",
       "titulo": "Elección de dos magistrados titulares de la Corte de Apelaciones y Otros Tribunales Colegiados de Igual Categoría, para completar el período constitucional 2024-2029.",
-      "estado": "pendiente"
+      "estado": "pendiente",
+      "iniciativa": null,
+      "etapa": null
     },
     {
       "id": "p22",
       "tipo": "otro",
       "titulo": "Elección del Secretario Ejecutivo y Subsecretario Ejecutivo del Consejo Nacional de Atención al Migrante de Guatemala -CONAMIGUA-.",
-      "estado": "pendiente"
+      "estado": "pendiente",
+      "iniciativa": null,
+      "etapa": null
     },
     {
       "id": "p23",
       "tipo": "otro",
       "titulo": "Mociones y proposiciones.",
-      "estado": "pendiente"
+      "estado": "pendiente",
+      "iniciativa": null,
+      "etapa": null
     }
   ],
   "eventos": []
