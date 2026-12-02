@@ -1,9 +1,11 @@
 {
  "version": 1,
- "actualizado": "2026-12-02T16:18:27-06:00",
+ "actualizado": "2026-12-02T16:20:13-06:00",
  "nuevas": [],
  "pasos": [],
  "pendientes": [
-  "Primera recolección en curso en congreso.gob.gt (2-dic-2026): las iniciativas registradas desde el 1-dic-2026 y los pasos del trámite se agregan en cuanto se verifiquen sus fuentes."
+  "Revisión del 2-dic-2026: la lista de iniciativas de congreso.gob.gt no muestra ninguna registrada desde el 1-dic-2026 (las más recientes son de noviembre). Se agregarán cuando aparezcan.",
+  "Las fichas de 6824, 6825, 6827, 6661, 6666, 6692 y 6690 (en la agenda de la 4a. sesión extraordinaria) no se encontraron en congreso.gob.gt; sus pasos se registrarán cuando estén publicadas.",
+  "La página de decretos no muestra decretos fechados desde el 1-dic-2026 (el más reciente es 31-2026, del 17-nov-2026)."
  ]
 }
