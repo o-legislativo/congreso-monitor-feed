@@ -1,0 +1,1003 @@
+{
+ "version": 1,
+ "actualizado": "2026-12-02T16:32:10-06:00",
+ "periodo": "2026-2027",
+ "comisiones": [
+  {
+   "nombre": "Comisión de Agricultura, Ganadería y Pesca",
+   "presidente": "887",
+   "vicepresidente": "845",
+   "secretario": "874",
+   "integrantes": [
+    "789",
+    "902",
+    "957",
+    "154",
+    "900",
+    "793",
+    "127",
+    "776",
+    "790",
+    "41",
+    "796",
+    "875",
+    "906",
+    "963",
+    "926",
+    "929",
+    "247"
+   ],
+   "actas": {
+    "total": 66,
+    "ultima": "2026-10-14"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/1/2026/1"
+  },
+  {
+   "nombre": "Comisión del Ambiente, Ecología y Recursos Naturales",
+   "presidente": "885",
+   "vicepresidente": "128",
+   "secretario": "791",
+   "integrantes": [
+    "796",
+    "887",
+    "900",
+    "834",
+    "927",
+    "857",
+    "914",
+    "934",
+    "926",
+    "789",
+    "930",
+    "970",
+    "939",
+    "948",
+    "909",
+    "160",
+    "959",
+    "901"
+   ],
+   "actas": {
+    "total": 73,
+    "ultima": "2026-11-04"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/2/2026/1"
+  },
+  {
+   "nombre": "Comisión de Apoyo Técnico",
+   "presidente": "840",
+   "vicepresidente": "952",
+   "secretario": "947",
+   "integrantes": [
+    "892",
+    "919",
+    "899",
+    "932",
+    "928",
+    "933"
+   ],
+   "actas": {
+    "total": 64,
+    "ultima": "2026-10-26"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/3/2026/1"
+  },
+  {
+   "nombre": "Comisión de Asuntos de Seguridad Nacional",
+   "presidente": "928",
+   "vicepresidente": "932",
+   "secretario": "942",
+   "integrantes": [
+    "54",
+    "95",
+    "925",
+    "909",
+    "801",
+    "947",
+    "893",
+    "927"
+   ],
+   "actas": {
+    "total": 69,
+    "ultima": "2026-09-28"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/4/2026/1"
+  },
+  {
+   "nombre": "Comisión de Asuntos Electorales",
+   "presidente": "861",
+   "vicepresidente": "925",
+   "secretario": "948",
+   "integrantes": [
+    "65",
+    "947",
+    "828",
+    "913",
+    "886",
+    "122",
+    "864",
+    "831",
+    "894",
+    "914",
+    "977",
+    "155"
+   ],
+   "actas": {
+    "total": 63,
+    "ultima": "2026-10-13"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/5/2026/1"
+  },
+  {
+   "nombre": "Comisión de Asuntos Municipales",
+   "presidente": "892",
+   "vicepresidente": "953",
+   "secretario": "924",
+   "integrantes": [
+    "911",
+    "875",
+    "772",
+    "95"
+   ],
+   "actas": {
+    "total": 67,
+    "ultima": "2026-11-17"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/6/2026/1"
+  },
+  {
+   "nombre": "Comisión de Asuntos Sobre Discapacidad",
+   "presidente": "954",
+   "vicepresidente": "940",
+   "secretario": "956",
+   "integrantes": [
+    "774",
+    "973",
+    "776",
+    "962",
+    "896",
+    "964"
+   ],
+   "actas": {
+    "total": 76,
+    "ultima": "2026-11-11"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/7/2026/1"
+  },
+  {
+   "nombre": "Comisión de Comunicaciones, Transporte y Obras Públicas",
+   "presidente": "963",
+   "vicepresidente": "957",
+   "secretario": "99",
+   "integrantes": [
+    "911",
+    "117",
+    "891",
+    "950",
+    "969",
+    "905",
+    "943",
+    "921",
+    "92",
+    "61",
+    "781",
+    "922",
+    "934",
+    "923"
+   ],
+   "actas": {
+    "total": 71,
+    "ultima": "2026-11-04"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/8/2026/1"
+  },
+  {
+   "nombre": "Comisión de Cooperativismo y Organizaciones no Gubernamentales",
+   "presidente": "945",
+   "vicepresidente": "941",
+   "secretario": "923",
+   "integrantes": [
+    "949",
+    "961",
+    "781",
+    "944",
+    "901",
+    "54"
+   ],
+   "actas": {
+    "total": 68,
+    "ultima": "2026-11-16"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/9/2026/1"
+  },
+  {
+   "nombre": "Comisión de Cultura",
+   "presidente": "883",
+   "vicepresidente": "845",
+   "secretario": "967",
+   "integrantes": [
+    "956",
+    "41",
+    "970",
+    "941",
+    "806",
+    "909",
+    "903",
+    "971",
+    "920",
+    "960"
+   ],
+   "actas": {
+    "total": 47,
+    "ultima": "2026-06-09"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/10/2026/1"
+  },
+  {
+   "nombre": "Comisión de Defensa del Consumidor y el Usuario",
+   "presidente": "946",
+   "vicepresidente": "789",
+   "secretario": "924",
+   "integrantes": [
+    "883",
+    "944",
+    "896",
+    "93",
+    "901",
+    "915",
+    "130",
+    "788"
+   ],
+   "actas": {
+    "total": 69,
+    "ultima": "2026-10-15"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/11/2026/1"
+  },
+  {
+   "nombre": "Comisión de Deportes",
+   "presidente": "899",
+   "vicepresidente": "942",
+   "secretario": "135",
+   "integrantes": [
+    "935",
+    "61",
+    "889",
+    "18",
+    "910",
+    "951",
+    "937",
+    "908"
+   ],
+   "actas": {
+    "total": 69,
+    "ultima": "2026-11-10"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/12/2026/1"
+  },
+  {
+   "nombre": "Comisión de Derechos Humanos",
+   "presidente": "939",
+   "vicepresidente": "179",
+   "secretario": "127",
+   "integrantes": [
+    "829",
+    "31",
+    "892",
+    "851",
+    "925",
+    "933",
+    "840",
+    "952",
+    "861",
+    "898",
+    "857",
+    "950",
+    "899"
+   ],
+   "actas": {
+    "total": 59,
+    "ultima": "2026-10-27"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/13/2026/1"
+  },
+  {
+   "nombre": "Comisión de Desarrollo Social",
+   "presidente": "78",
+   "vicepresidente": "65",
+   "secretario": "941",
+   "integrantes": [
+    "884",
+    "822",
+    "776",
+    "953",
+    "934",
+    "851",
+    "955",
+    "940",
+    "788",
+    "93",
+    "944",
+    "787",
+    "782",
+    "100",
+    "777",
+    "896",
+    "943"
+   ],
+   "actas": {
+    "total": 62,
+    "ultima": "2026-08-19"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/14/2026/1"
+  },
+  {
+   "nombre": "Comisión de Descentralización y Desarrollo",
+   "presidente": "829",
+   "vicepresidente": "961",
+   "secretario": "86",
+   "integrantes": [
+    "914",
+    "959",
+    "870",
+    "842",
+    "155",
+    "909",
+    "135",
+    "971",
+    "128",
+    "960"
+   ],
+   "actas": {
+    "total": 73,
+    "ultima": "2026-09-10"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/15/2026/1"
+  },
+  {
+   "nombre": "Comisión de Economía y Comercio Exterior",
+   "presidente": "918",
+   "vicepresidente": null,
+   "secretario": null,
+   "integrantes": [
+    "914",
+    "944",
+    "911",
+    "895",
+    "915",
+    "942",
+    "11",
+    "966",
+    "870",
+    "946",
+    "969",
+    "930",
+    "160",
+    "2",
+    "950",
+    "851",
+    "924",
+    "919",
+    "940"
+   ],
+   "actas": {
+    "total": 67,
+    "ultima": "2026-10-28"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/16/2026/1"
+  },
+  {
+   "nombre": "Comisión de Educación, Ciencia y Tecnología",
+   "presidente": "154",
+   "vicepresidente": "791",
+   "secretario": "884",
+   "integrantes": [
+    "845",
+    "179",
+    "811",
+    "887",
+    "902",
+    "971",
+    "929",
+    "957",
+    "155",
+    "953",
+    "889",
+    "964",
+    "787",
+    "926",
+    "829",
+    "790",
+    "78"
+   ],
+   "actas": {
+    "total": 67,
+    "ultima": "2026-10-14"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/17/2026/1"
+  },
+  {
+   "nombre": "Comisión de Energía y Minas",
+   "presidente": "900",
+   "vicepresidente": "965",
+   "secretario": "950",
+   "integrantes": [
+    "2",
+    "884",
+    "92",
+    "796",
+    "874",
+    "930",
+    "907",
+    "818",
+    "959",
+    "918",
+    "937",
+    "946",
+    "831",
+    "247",
+    "915",
+    "934",
+    "919"
+   ],
+   "actas": {
+    "total": 57,
+    "ultima": "2026-10-21"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/18/2026/1"
+  },
+  {
+   "nombre": "Comisión de Finanzas Públicas y Moneda",
+   "presidente": "957",
+   "vicepresidente": "891",
+   "secretario": "893",
+   "integrantes": [
+    "135",
+    "928",
+    "885",
+    "933",
+    "935",
+    "929",
+    "892",
+    "11",
+    "940",
+    "30",
+    "18",
+    "952",
+    "776",
+    "782",
+    "881",
+    "781",
+    "976",
+    "932"
+   ],
+   "actas": {
+    "total": 78,
+    "ultima": "2026-10-06"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/19/2026/1"
+  },
+  {
+   "nombre": "Comisión de Gobernación",
+   "presidente": "772",
+   "vicepresidente": null,
+   "secretario": null,
+   "integrantes": [
+    "962",
+    "127",
+    "943",
+    "954",
+    "777",
+    "881",
+    "961",
+    "933",
+    "941",
+    "926",
+    "955",
+    "122",
+    "791",
+    "935",
+    "851",
+    "899",
+    "770",
+    "822",
+    "917",
+    "892"
+   ],
+   "actas": {
+    "total": 60,
+    "ultima": "2026-09-08"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/20/2026/1"
+  },
+  {
+   "nombre": "Comisión de Integración Regional",
+   "presidente": "903",
+   "vicepresidente": "955",
+   "secretario": "93",
+   "integrantes": [
+    "41",
+    "917",
+    "941",
+    "890",
+    "920",
+    "937",
+    "971",
+    "834"
+   ],
+   "actas": {
+    "total": 65,
+    "ultima": "2026-11-10"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/21/2026/1"
+  },
+  {
+   "nombre": "Comisión de la Defensa Nacional",
+   "presidente": "902",
+   "vicepresidente": "126",
+   "secretario": "949",
+   "integrantes": [
+    "957",
+    "788",
+    "772",
+    "787",
+    "901",
+    "811",
+    "884",
+    "791",
+    "952",
+    "128",
+    "819",
+    "937",
+    "970",
+    "887",
+    "926",
+    "247",
+    "154",
+    "929"
+   ],
+   "actas": {
+    "total": 65,
+    "ultima": "2026-10-22"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/22/2026/1"
+  },
+  {
+   "nombre": "Comisión de la Juventud",
+   "presidente": "943",
+   "vicepresidente": "940",
+   "secretario": "961",
+   "integrantes": [
+    "979",
+    "955",
+    "915",
+    "923",
+    "897",
+    "941",
+    "970",
+    "953",
+    "826",
+    "885",
+    "901",
+    "870"
+   ],
+   "actas": {
+    "total": 62,
+    "ultima": "2026-10-21"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/23/2026/1"
+  },
+  {
+   "nombre": "Comisión de la Mujer",
+   "presidente": "790",
+   "vicepresidente": "972",
+   "secretario": "964",
+   "integrantes": [
+    "126",
+    "904",
+    "897",
+    "785",
+    "155",
+    "977",
+    "959",
+    "979"
+   ],
+   "actas": {
+    "total": 64,
+    "ultima": "2026-11-19"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/24/2026/1"
+  },
+  {
+   "nombre": "Comisión de Legislación y Puntos Constitucionales",
+   "presidente": "777",
+   "vicepresidente": null,
+   "secretario": null,
+   "integrantes": [
+    "965",
+    "933",
+    "966",
+    "31",
+    "884",
+    "2",
+    "964",
+    "894",
+    "954",
+    "943",
+    "774"
+   ],
+   "actas": {
+    "total": 62,
+    "ultima": "2026-11-10"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/25/2026/1"
+  },
+  {
+   "nombre": "Comisión del Menor y de la Familia",
+   "presidente": "782",
+   "vicepresidente": "965",
+   "secretario": "932",
+   "integrantes": [
+    "776",
+    "842",
+    "977",
+    "894",
+    "966",
+    "785",
+    "897",
+    "774",
+    "973",
+    "770"
+   ],
+   "actas": {
+    "total": 63,
+    "ultima": "2026-09-23"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/26/2026/1"
+  },
+  {
+   "nombre": "Comisión de Migrantes",
+   "presidente": "922",
+   "vicepresidente": "92",
+   "secretario": "793",
+   "integrantes": [
+    "888",
+    "883",
+    "78",
+    "971",
+    "789",
+    "774",
+    "826",
+    "941",
+    "940",
+    "870",
+    "93",
+    "961",
+    "946",
+    "801",
+    "874",
+    "130",
+    "806",
+    "907"
+   ],
+   "actas": {
+    "total": 52,
+    "ultima": "2026-07-08"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/27/2026/1"
+  },
+  {
+   "nombre": "Comisión de Pequeña y Mediana Empresa",
+   "presidente": "971",
+   "vicepresidente": "874",
+   "secretario": "907",
+   "integrantes": [
+    "802",
+    "934",
+    "931",
+    "801",
+    "883",
+    "829",
+    "834",
+    "806",
+    "86",
+    "903",
+    "920"
+   ],
+   "actas": {
+    "total": 54,
+    "ultima": "2026-10-14"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/28/2026/1"
+  },
+  {
+   "nombre": "Comisión de Previsión y Seguridad Social",
+   "presidente": "851",
+   "vicepresidente": "793",
+   "secretario": "957",
+   "integrantes": [
+    "917",
+    "781",
+    "39",
+    "826",
+    "791",
+    "828",
+    "845",
+    "130",
+    "801",
+    "886",
+    "949",
+    "92",
+    "941",
+    "99",
+    "903",
+    "30",
+    "922",
+    "179"
+   ],
+   "actas": {
+    "total": 58,
+    "ultima": "2026-09-22"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/29/2026/1"
+  },
+  {
+   "nombre": "Comisión de Pueblos Indígenas",
+   "presidente": "774",
+   "vicepresidente": "247",
+   "secretario": null,
+   "integrantes": [
+    "776",
+    "780",
+    "782",
+    "954",
+    "962",
+    "822",
+    "100",
+    "777",
+    "889"
+   ],
+   "actas": {
+    "total": 67,
+    "ultima": "2026-09-25"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/30/2026/1"
+  },
+  {
+   "nombre": "Comisión de Reformas al Sector Justicia",
+   "presidente": "11",
+   "vicepresidente": "65",
+   "secretario": "898",
+   "integrantes": [
+    "54",
+    "78",
+    "976",
+    "894",
+    "789",
+    "965",
+    "913",
+    "914",
+    "943",
+    "946",
+    "777",
+    "940",
+    "864"
+   ],
+   "actas": {
+    "total": 73,
+    "ultima": "2026-11-16"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/31/2026/1"
+  },
+  {
+   "nombre": "Comisión de Relaciones Exteriores",
+   "presidente": "818",
+   "vicepresidente": null,
+   "secretario": "966",
+   "integrantes": [
+    "931",
+    "777",
+    "828",
+    "154",
+    "924",
+    "155",
+    "819",
+    "910",
+    "122",
+    "774",
+    "128",
+    "906",
+    "951",
+    "39",
+    "130",
+    "780",
+    "31",
+    "962"
+   ],
+   "actas": {
+    "total": 43,
+    "ultima": "2026-08-19"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/32/2026/1"
+  },
+  {
+   "nombre": "Comisión de Salud y Asistencia Social",
+   "presidente": "905",
+   "vicepresidente": "923",
+   "secretario": "921",
+   "integrantes": [
+    "950",
+    "895",
+    "891",
+    "963",
+    "179",
+    "952",
+    "969",
+    "117",
+    "100",
+    "18",
+    "99",
+    "970",
+    "971",
+    "881",
+    "979"
+   ],
+   "actas": {
+    "total": 67,
+    "ultima": "2026-09-28"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/33/2026/1"
+  },
+  {
+   "nombre": "Comisión de Seguridad Alimentaria",
+   "presidente": "100",
+   "vicepresidente": null,
+   "secretario": "61",
+   "integrantes": [
+    "905",
+    "793",
+    "788",
+    "922",
+    "954",
+    "840",
+    "921",
+    "945",
+    "951",
+    "904",
+    "901",
+    "979"
+   ],
+   "actas": {
+    "total": 65,
+    "ultima": "2026-10-01"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/34/2026/1"
+  },
+  {
+   "nombre": "Comisión de Trabajo",
+   "presidente": "927",
+   "vicepresidente": "893",
+   "secretario": "964",
+   "integrantes": [
+    "65",
+    "2",
+    "826",
+    "828",
+    "831",
+    "928",
+    "777",
+    "949",
+    "86",
+    "864",
+    "976",
+    "908",
+    "787",
+    "897",
+    "967",
+    "834"
+   ],
+   "actas": {
+    "total": 62,
+    "ultima": "2026-10-22"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/35/2026/1"
+  },
+  {
+   "nombre": "Comisión de Transparencia y Probidad",
+   "presidente": "780",
+   "vicepresidente": "791",
+   "secretario": "93",
+   "integrantes": [
+    "915",
+    "890",
+    "912",
+    "802",
+    "100",
+    "958",
+    "899",
+    "796",
+    "971",
+    "30",
+    "913",
+    "774",
+    "95",
+    "864",
+    "960",
+    "942"
+   ],
+   "actas": {
+    "total": 61,
+    "ultima": "2026-09-23"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/36/2026/1"
+  },
+  {
+   "nombre": "Comisión de Turismo",
+   "presidente": "970",
+   "vicepresidente": "949",
+   "secretario": "961",
+   "integrantes": [
+    "910",
+    "957",
+    "943",
+    "884",
+    "811",
+    "926",
+    "966",
+    "929",
+    "845",
+    "888",
+    "875",
+    "912",
+    "941",
+    "921",
+    "796",
+    "959",
+    "122",
+    "31"
+   ],
+   "actas": {
+    "total": 67,
+    "ultima": "2026-10-14"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/37/2026/1"
+  },
+  {
+   "nombre": "Comisión de Vivienda",
+   "presidente": "933",
+   "vicepresidente": "781",
+   "secretario": "965",
+   "integrantes": [
+    "972",
+    "78",
+    "962",
+    "956",
+    "911",
+    "906",
+    "904",
+    "100",
+    "958",
+    "822",
+    "954"
+   ],
+   "actas": {
+    "total": 59,
+    "ultima": "2026-11-10"
+   },
+   "fuente": "https://www.congreso.gob.gt/comisiones/38/2026/1"
+  }
+ ],
+ "cambios": [],
+ "pendientes": [
+  "Comisión de Economía y Comercio Exterior: el sitio no publica vicepresidente.",
+  "Comisión de Economía y Comercio Exterior: el sitio no publica secretario.",
+  "Comisión de Gobernación: el sitio no publica vicepresidente.",
+  "Comisión de Gobernación: el sitio no publica secretario.",
+  "Comisión de Legislación y Puntos Constitucionales: el sitio no publica vicepresidente.",
+  "Comisión de Legislación y Puntos Constitucionales: el sitio no publica secretario.",
+  "Comisión de Pueblos Indígenas: el sitio no publica secretario.",
+  "Comisión de Relaciones Exteriores: el sitio no publica vicepresidente.",
+  "Comisión de Seguridad Alimentaria: el sitio no publica vicepresidente."
+ ]
+}
