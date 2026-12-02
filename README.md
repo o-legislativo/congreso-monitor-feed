@@ -1,53 +1,44 @@
 # Congreso Monitor Feed
 
-Archivo JSON privado con el estado de la sesión del Pleno del Congreso de la República de Guatemala que está en curso o, si aún no empieza, la próxima ya convocada. Lo actualiza el monitor cada vez que hay un cambio real (apertura, quórum, intervención, votación, moción o cierre).
+Archivo JSON público con el estado de la sesión del Pleno del Congreso de la República de Guatemala que está en curso o, si aún no empieza, la próxima ya convocada, más la lista de sesiones siguientes y el historial de las ya levantadas. Lo actualiza el monitor cada vez que hay un cambio real (apertura, quórum, intervención, votación, moción o cierre) y, durante una transmisión, tras cada bloque de captura.
 
-El archivo canónico es `resumenes.json`. Este repositorio debe permanecer **privado**.
+El archivo canónico de la sesión actual es `resumenes.json`. Las sesiones terminadas se archivan en `historial.json`. Este repositorio es **público**.
 
-## Cómo leerlo (solo desde su servidor)
+## Cómo leerlo
 
-No lea este archivo desde el navegador del visitante: un token en una página web queda expuesto. La lectura debe hacerla el servidor del Observatorio, con un token de acceso personal de GitHub de grano fino (*fine-grained personal access token*), limitado a este repositorio y con permiso **Contents: Read-only**.
+El Observatorio puede leer los archivos en crudo, sin token. GitHub puede cachear la URL raw unos cinco minutos.
 
-Dirección de la API:
+```
+https://raw.githubusercontent.com/o-legislativo/congreso-monitor-feed/main/resumenes.json
+https://raw.githubusercontent.com/o-legislativo/congreso-monitor-feed/main/historial.json
+```
+
+También está la API de contenidos (útil si hace falta el SHA o para evitar la caché de raw):
 
 ```
 https://api.github.com/repos/o-legislativo/congreso-monitor-feed/contents/resumenes.json
+https://api.github.com/repos/o-legislativo/congreso-monitor-feed/contents/historial.json
 ```
 
-Cabeceras:
-
-```
-Accept: application/vnd.github.raw+json
-Authorization: Bearer <token>
-```
-
-Ejemplo:
-
-```bash
-curl -sS \
-  -H "Accept: application/vnd.github.raw+json" \
-  -H "Authorization: Bearer $GITHUB_TOKEN" \
-  "https://api.github.com/repos/o-legislativo/congreso-monitor-feed/contents/resumenes.json"
-```
-
-Cómo crear el token (en la cuenta @o-legislativo): Settings → Developer settings → Personal access tokens → Fine-grained tokens. Repositorio: solo `congreso-monitor-feed`. Permiso: Contents = Read-only. Guarde el token en el servidor, no en el código de la página.
+Cabecera recomendada: `Accept: application/vnd.github.raw+json`.
 
 ## Esquema (versión 2)
 
-El esquema copia el de los archivos de ejemplo `ejemplo_en_curso.json` (sesión abierta) y `ejemplo_levantada.json` (sesión cerrada). Un solo objeto describe **una** sesión del Pleno.
+El esquema parte de los archivos de ejemplo `ejemplo_en_curso.json` (sesión abierta) y `ejemplo_levantada.json` (sesión cerrada), con los campos añadidos que pide el Observatorio. El objeto principal de `resumenes.json` describe **una** sesión del Pleno; las demás convocadas van en `proximas`.
 
 Campos de primer nivel:
 
 | Campo | Uso |
 | --- | --- |
 | `version` | Siempre `2`. |
-| `actualizado` | Fecha y hora ISO-8601 de Guatemala (`-06:00`) del último cambio real al archivo. |
-| `sesion` | Identidad y estado de la sesión. |
+| `actualizado` | Fecha y hora ISO-8601 de Guatemala (`-06:00`) del último cambio al archivo. |
+| `sesion` | Identidad y estado de la sesión principal. |
 | `punto_actual` | `id` del punto en discusión, o `null` si no hay uno. |
-| `inicio_punto` | Solo en una sesión `en_curso` cuando ya empezó un punto: hora en que se inició ese punto. Se omite si la sesión está `convocada` o `levantada`. |
+| `inicio_punto` | Hora en que se inició el punto actual, o `null`. |
 | `agenda_modificada` | `null` si el orden del día no ha cambiado. Si una moción lo altera: `{ "hora", "motivo" }`. |
 | `agenda` | Puntos en el orden vigente (el de la convocatoria, o el modificado por moción). |
-| `eventos` | Lista cronológica de lo ocurrido en la sesión. Vacía hasta que la sesión abre. |
+| `eventos` | Lista cronológica de lo ocurrido en la sesión. Vacía hasta que la sesión abre. Nunca se borran eventos anteriores. |
+| `proximas` | Lista de sesiones convocadas que todavía no han ocurrido, además de la principal. |
 | `resumen_cierre` | Solo cuando la sesión está `levantada`: `{ "texto", "puntos_clave" }`. No se incluye antes del cierre. |
 
 ### `sesion`
@@ -56,56 +47,104 @@ Campos de primer nivel:
 {
   "nombre": "4a. sesión extraordinaria",
   "fecha": "2026-12-03",
-  "estado": "convocada",
+  "hora": "10:00",
+  "estado": "programada",
   "inicio": null,
-  "fin": null
+  "fin": null,
+  "transmision": null,
+  "fuente": "https://x.com/CongresoGuate/status/2127844501121360346"
 }
 ```
 
-- `inicio` y `fin` son la hora real de apertura y de levantamiento, no la hora convocada. Mientras la sesión no ha empezado, ambos son `null`.
-- `estado` en los ejemplos de referencia solo admite `en_curso` y `levantada`. Esos dos valores no describen una sesión que aún no comienza. Por eso, **antes de la apertura** este archivo usa el valor adicional `convocada`. No se usan `en_curso` ni `levantada` de forma anticipada. Cuando el Pleno abra, `estado` pasará a `en_curso` y, al levantarse, a `levantada`.
+- `hora` es la hora de la convocatoria (`HH:MM`).
+- `inicio` y `fin` son la hora real de apertura y de levantamiento, en ISO-8601 con `-06:00`. Mientras la sesión no ha empezado, ambos son `null`.
+- `transmision` es el enlace directo a la transmisión en vivo de esa sesión (publicación de X o, si existe, video de YouTube). El Observatorio incrusta un YouTube; un enlace de X aparece como botón. Si aún no hay transmisión, es `null`.
+- `estado` admite `programada`, `en_curso`, `receso`, `suspendida` y `levantada`.
 
 ### Puntos de `agenda`
 
-Dos tipos, como en los ejemplos:
+- `tipo: "iniciativa"`: `id`, `iniciativa` (número en texto), `etapa`, `titulo`, `estado`, y de forma opcional `movido` (si una moción cambió su lugar).
+- `tipo: "otro"`: `id`, `titulo`, `estado`, `iniciativa` y `etapa` en `null`, y de forma opcional `descripcion`.
 
-- `tipo: "iniciativa"`: `id`, `iniciativa` (número en texto), `etapa`, `estado`, y de forma opcional `movido` (si una moción cambió su lugar). Este feed añade el campo opcional `titulo`, tomado del orden del día oficial, para que se pueda mostrar el nombre de la iniciativa y no solo el número.
-- `tipo: "otro"`: `id`, `titulo`, `estado`, y de forma opcional `descripcion`.
-
-`estado` de un punto, según los ejemplos:
+`estado` de un punto:
 
 - `pendiente`
 - `en_discusion`
-- `conocido`
 - `aprobado`
+- `no_aprobado`
+- `conocido`
+- `pospuesto`
+- `retirado`
 
-Otros desenlaces reales (rechazado, devuelto a comisión, etc.) se registrarán con el término que corresponda en la sesión, sin inventar resultados.
+`etapa` de cada iniciativa, copiada del sentido de la agenda publicada, con uno de estos valores (en Guatemala se dice "lectura", no "debate"):
 
-`etapa` reproduce la etapa del orden del día, por ejemplo `presentación al Pleno`, `primer debate`, `segundo debate`, `tercer debate`, `tercer debate por artículos y redacción final`, `discusión por artículos y redacción final`.
+- `presentación al Pleno`
+- `primera lectura`
+- `segunda lectura`
+- `tercera lectura`
+- `tercera lectura por artículos y redacción final`
+- `discusión por artículos y redacción final`
+- `urgencia nacional`
 
 El punto en curso se marca con `punto_actual` (su `id`) y, en la agenda, con `estado: "en_discusion"`.
 
+### `proximas`
+
+Cada elemento:
+
+```json
+{
+  "nombre": "5a. sesión extraordinaria",
+  "fecha": "2026-12-04",
+  "hora": "10:00",
+  "transmision": null,
+  "agenda": [
+    {
+      "id": "s5-p1",
+      "tipo": "otro",
+      "iniciativa": null,
+      "titulo": "Aprobación del acta de la sesión anterior.",
+      "etapa": null
+    }
+  ]
+}
+```
+
+Los `id` de esas agendas son estables y distintos de los de la sesión principal. Cuando una sesión de `proximas` llega a su día, pasa a `sesion` y `agenda` y se quita de esta lista.
+
 ### `eventos`
 
-Cada evento tiene al menos `id` (`e1`, `e2`, …), `hora` (ISO-8601 con `-06:00`) y `tipo`. Campos adicionales según el tipo, igual que en los ejemplos:
+Cada evento tiene al menos `id` (`e1`, `e2`, …), `hora` (ISO-8601 con `-06:00`) y `tipo`. Campos adicionales según el tipo:
 
 | `tipo` | Campos habituales |
 | --- | --- |
 | `inicio` | `texto`, opcional `fuente` |
 | `quorum` | `texto`, `presentes` (número de diputados) |
-| `debate` | `punto` (id del punto), `texto` |
-| `intervencion` | `punto`, `orador` (`nombre`, `bancada`, `postura` = `a_favor` o `en_contra`, a veces `cargo`), `texto`, opcional `fuente` |
+| `debate` | `punto` (id del punto), `texto` (el texto dice "lectura", no "debate") |
+| `intervencion` | `punto`, `orador` (`nombre`, `bancada`, `postura` = `a_favor`, `en_contra` o `neutral`, a veces `cargo`), `texto`, opcional `fuente` |
 | `mocion` | `texto`, `orador` (`nombre`, `bancada`) |
 | `votacion` | `texto`, `votos` (`favor`, `contra`, `ausentes`), `resultado`; `punto` si la votación es de un punto de la agenda |
+| `receso` / `reanudacion` | `texto` |
 | `cierre` | `texto` |
+| `nota` | `texto` (por ejemplo, una sesión `suspendida`) |
 
 No se publican eventos de muestra ni hechos que no hayan ocurrido en la sesión.
 
 ### `resumen_cierre` (solo sesión `levantada`)
 
 - `texto`: un párrafo de 3 a 5 oraciones con lo más importante (qué se aprobó, si cambió la agenda, qué quedó pendiente). Solo hechos de la sesión.
-- `puntos_clave`: lista breve de esos hechos.
+- `puntos_clave`: de 3 a 5 frases cortas con esos hechos.
 
-## Contenido inicial de este archivo
+### `historial.json`
 
-Hoy no hay plenaria. El archivo describe la **4a. sesión extraordinaria** convocada para el jueves 3 de diciembre de 2026 a las 10:00 (hora de Guatemala), con el orden del día publicado por [@CongresoGuate](https://x.com/CongresoGuate/status/2127844501121360346). La agenda está completa y todos los puntos figuran como `pendiente`. `eventos` está vacío. La 5a. sesión extraordinaria (viernes 4 de diciembre, 10:00) se publicará en este mismo archivo cuando corresponda, después de la del jueves o en su lugar si la del jueves ya se levantó.
+Lista de sesiones ya levantadas, la más reciente primero. Cada entrada es una copia de `resumenes.json` en el momento del cierre (`sesion`, `agenda` con los estados finales, `eventos` y `resumen_cierre`). No se borran ni se editan entradas anteriores. Si todavía no hay sesiones archivadas, el archivo es `[]`. El Observatorio lo usa en el tablero "Resúmenes de sesiones anteriores".
+
+```
+https://raw.githubusercontent.com/o-legislativo/congreso-monitor-feed/main/historial.json
+```
+
+## Contenido actual
+
+La sesión principal es la **4a. sesión extraordinaria**, convocada para el jueves 3 de diciembre de 2026 a las 10:00 (hora de Guatemala), con el orden del día de la Circular 42-2026, publicado por [@CongresoGuate](https://x.com/CongresoGuate/status/2127844501121360346). La agenda está completa y todos los puntos figuran como `pendiente`. `eventos` está vacío. `sesion.transmision` es `null` hasta que exista el enlace de la transmisión en vivo.
+
+En `proximas` está la **5a. sesión extraordinaria** del viernes 4 de diciembre de 2026 a las 10:00, con su propio orden del día (ids `s5-p1` en adelante). El día de esa sesión pasará a ser la sesión principal y saldrá de `proximas`.
