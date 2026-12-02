@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "actualizado": "2026-12-02T16:04:27-06:00",
+  "sesiones": [
+    {
+      "nombre": "4a. sesión extraordinaria",
+      "fecha": "2026-12-03",
+      "hora": "10:00",
+      "orden_del_dia_pdf": "https://x.com/CongresoGuate/status/2127844501121360346/photo/1",
+      "puntos_oficiales": 12,
+      "transmision": "",
+      "fuente": "https://x.com/CongresoGuate/status/2127844501121360346",
+      "agenda": [
+        {
+          "tipo": "otro",
+          "titulo": "Aprobación de actas de sesiones anteriores."
+        },
+        {
+          "tipo": "otro",
+          "titulo": "Despacho calificado."
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Iniciativa que dispone aprobar Ley de Remesa Justa para Nuestros Migrantes.",
+          "iniciativa": "6824",
+          "etapa": "presentación al Pleno"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Iniciativa que dispone aprobar Ley del Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente.",
+          "iniciativa": "6825",
+          "etapa": "presentación al Pleno"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Iniciativa que dispone aprobar Ley de Derecho Universal a Cuidados Paliativos en Guatemala.",
+          "iniciativa": "6827",
+          "etapa": "presentación al Pleno"
+        },
+        {
+          "tipo": "otro",
+          "titulo": "Conocimiento y discusión de las objeciones y observaciones presentadas en contra del Decreto Número 32-2026 del Congreso de la República, Ley del Presupuesto General de Ingresos y Egresos del Estado para el Ejercicio Fiscal Dos Mil Veintisiete."
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Dictamen y proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales).",
+          "iniciativa": "6661",
+          "etapa": "primera lectura"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Dictamen y proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales).",
+          "iniciativa": "6666",
+          "etapa": "primera lectura"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Dictamen y proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales).",
+          "iniciativa": "6692",
+          "etapa": "primera lectura"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Dictamen y proyecto de decreto que dispone aprobar Ley Temporal del Rescate Nacional del Deporte Federado guatemalteco.",
+          "iniciativa": "6690",
+          "etapa": "primera lectura"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley Temporal para el Nombramiento de Maestros Catalogados que Ejerzan Actividades de Docencia por Contrato con Cargo a los Renglones de Gasto 021 \"Personal Supernumerario\" o 022 \"Personal por Contrato al Renglón Presupuestario 011 \"Personal Permanente\" del Ministerio de Educación.",
+          "iniciativa": "6833",
+          "etapa": "segunda lectura"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Proyecto de decreto que dispone aprobar reformas al Decreto Número 17-73 del Congreso de la República, Código Penal, y al Decreto Número 57-2008 del Congreso de la República, Ley de Acceso a la Información Pública, para la Transparencia en la Negociación Sindical.",
+          "iniciativa": "6558",
+          "etapa": "segunda lectura"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Proyecto de decreto que dispone aprobar reformas al Decreto Número 63-88 del Congreso de la República, Ley de Clases Pasivas Civiles del Estado.",
+          "iniciativa": "6565",
+          "etapa": "segunda lectura"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Proyecto de decreto que dispone aprobar reformas al Decreto Número 51-92 del Congreso de la República de Guatemala, Código Procesal Penal.",
+          "iniciativa": "6708",
+          "etapa": "segunda lectura"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Discusión en tercer debate del proyecto de decreto que dispone aprobar Ley de Teletrabajo.",
+          "iniciativa": "6556",
+          "etapa": "tercera lectura"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Discusión en tercer debate por artículos y redacción final del proyecto de decreto que dispone exonerar del Impuesto al Valor Agregado -IVA- a la Porción de las Primas Correspondientes a Seguros de Vida.",
+          "iniciativa": "6745",
+          "etapa": "tercera lectura por artículos y redacción final"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Proyecto de decreto que dispone aprobar reformas a la Ley de Protección y Bienestar Animal, Decreto Número 5-2017 del Congreso de la República.",
+          "iniciativa": "6140",
+          "etapa": "discusión por artículos y redacción final"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Proyecto de decreto que dispone aprobar reformas a la Ley de Protección y Bienestar Animal, Decreto Número 5-2017 del Congreso de la República.",
+          "iniciativa": "6460",
+          "etapa": "discusión por artículos y redacción final"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Proyecto de decreto que dispone aprobar reformas a la Ley de Protección y Bienestar Animal, Decreto Número 5-2017 del Congreso de la República.",
+          "iniciativa": "6554",
+          "etapa": "discusión por artículos y redacción final"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Proyecto de decreto que dispone aprobar reformas al Código Civil, Decreto Ley Número 106, sobre la Disolución de los Bienes en Común dentro del Matrimonio, y la Tutela.",
+          "iniciativa": "6518",
+          "etapa": "discusión por artículos y redacción final"
+        },
+        {
+          "tipo": "otro",
+          "titulo": "Elección de dos magistrados titulares de la Corte de Apelaciones y Otros Tribunales Colegiados de Igual Categoría, para completar el período constitucional 2024-2029."
+        },
+        {
+          "tipo": "otro",
+          "titulo": "Elección del Secretario Ejecutivo y Subsecretario Ejecutivo del Consejo Nacional de Atención al Migrante de Guatemala -CONAMIGUA-."
+        },
+        {
+          "tipo": "otro",
+          "titulo": "Mociones y proposiciones."
+        }
+      ]
+    },
+    {
+      "nombre": "5a. sesión extraordinaria",
+      "fecha": "2026-12-04",
+      "hora": "10:00",
+      "orden_del_dia_pdf": "https://x.com/CongresoGuate/status/2127844501121360346/photo/3",
+      "puntos_oficiales": 9,
+      "transmision": "",
+      "fuente": "https://x.com/CongresoGuate/status/2127844501121360346",
+      "agenda": [
+        {
+          "tipo": "otro",
+          "titulo": "Aprobación del acta de la sesión anterior."
+        },
+        {
+          "tipo": "otro",
+          "titulo": "Despacho calificado."
+        },
+        {
+          "tipo": "otro",
+          "titulo": "Iniciativas de ley."
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley para el Fomento de la Donación de Alimentos.",
+          "iniciativa": "6775",
+          "etapa": "segunda lectura"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley de Inembargabilidad de la Pensión Social (Programas Sociales).",
+          "iniciativa": "6758",
+          "etapa": "segunda lectura"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley de Fomento al Empleo de Personas Mayores de 50 años.",
+          "iniciativa": "5837",
+          "etapa": "segunda lectura"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley para la Prevención y Sanción de Comunicaciones Ilícitas en Centros de Privación de Libertad.",
+          "iniciativa": "6746",
+          "etapa": "segunda lectura"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales).",
+          "iniciativa": "6661",
+          "etapa": "segunda lectura"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales).",
+          "iniciativa": "6666",
+          "etapa": "segunda lectura"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales).",
+          "iniciativa": "6692",
+          "etapa": "segunda lectura"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley del Sistema Nacional de Guarderías para el Cuidado Infantil de Madres Trabajadoras.",
+          "iniciativa": "6508",
+          "etapa": "segunda lectura"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley de Protección del Menor y sus Relaciones Paterno-Filiales.",
+          "iniciativa": "6502",
+          "etapa": "tercera lectura por artículos y redacción final"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Proyecto de decreto que dispone aprobar reformas al Decreto Número 63-88 del Congreso de la República, Ley de Clases Pasivas Civiles del Estado.",
+          "iniciativa": "6565",
+          "etapa": "tercera lectura por artículos y redacción final"
+        },
+        {
+          "tipo": "iniciativa",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley Temporal para el Nombramiento de Maestros Catalogados que Ejerzan Actividades de Docencia por Contrato con Cargo a los Renglones de Gasto 021 \"Personal Supernumerario\" o 022 \"Personal por Contrato al Renglón Presupuestario 011 \"Personal Permanente\" del Ministerio de Educación.",
+          "iniciativa": "6833",
+          "etapa": "tercera lectura por artículos y redacción final"
+        },
+        {
+          "tipo": "otro",
+          "titulo": "Elección de dos magistrados titulares de la Corte de Apelaciones y Otros Tribunales Colegiados de Igual Categoría, para completar el período constitucional 2024-2029."
+        },
+        {
+          "tipo": "otro",
+          "titulo": "Elección del Secretario Ejecutivo y Subsecretario Ejecutivo del Consejo Nacional de Atención al Migrante de Guatemala -CONAMIGUA-."
+        },
+        {
+          "tipo": "otro",
+          "titulo": "Elección del diputado representante del Congreso de la República ante el Consejo Nacional de Atención al Migrante de Guatemala -CONAMIGUA-."
+        },
+        {
+          "tipo": "otro",
+          "titulo": "Mociones y proposiciones."
+        }
+      ]
+    }
+  ],
+  "pendientes": [
+    "Punto 3 de la 5a. sesión extraordinaria ('Iniciativas de ley.') viene sin incisos ni números en el orden del día; se registró como tipo 'otro'. Si el Pleno agrega iniciativas (presentación al Pleno) hay que actualizar.",
+    "Punto 5 (inciso a) y 9 (inciso a) de la 4a. y punto 4 (inciso e) de la 5a. traen varios números de iniciativa en un mismo inciso; se generó un elemento por número con el mismo título y etapa.",
+    "'titulo' de los puntos con incisos usa el texto de cada inciso (no el encabezado general) para que cada iniciativa sea identificable; el encabezado general está implícito en la etapa.",
+    "Transmisión aún no anunciada para ninguna de las dos sesiones (transmision vacía). Las 'etapa' se normalizaron de 'debate' a 'lectura' según el spec."
+  ]
+}
