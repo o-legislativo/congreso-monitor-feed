@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-02T10:46:51-06:00",
+  "actualizado": "2026-12-02T12:43:14-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -8,6 +8,7 @@
     "estado": "programada",
     "inicio": null,
     "fin": null,
+    "transmision": null,
     "fuente": "https://x.com/CongresoGuate/status/2127844501121360346"
   },
   "punto_actual": null,
@@ -67,7 +68,7 @@
       "id": "p7",
       "tipo": "iniciativa",
       "iniciativa": "6661",
-      "etapa": "primer debate",
+      "etapa": "primera lectura",
       "estado": "pendiente",
       "titulo": "Dictamen y proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales)."
     },
@@ -75,7 +76,7 @@
       "id": "p8",
       "tipo": "iniciativa",
       "iniciativa": "6666",
-      "etapa": "primer debate",
+      "etapa": "primera lectura",
       "estado": "pendiente",
       "titulo": "Dictamen y proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales)."
     },
@@ -83,7 +84,7 @@
       "id": "p9",
       "tipo": "iniciativa",
       "iniciativa": "6692",
-      "etapa": "primer debate",
+      "etapa": "primera lectura",
       "estado": "pendiente",
       "titulo": "Dictamen y proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales)."
     },
@@ -91,7 +92,7 @@
       "id": "p10",
       "tipo": "iniciativa",
       "iniciativa": "6690",
-      "etapa": "primer debate",
+      "etapa": "primera lectura",
       "estado": "pendiente",
       "titulo": "Dictamen y proyecto de decreto que dispone aprobar Ley Temporal del Rescate Nacional del Deporte Federado guatemalteco."
     },
@@ -99,7 +100,7 @@
       "id": "p11",
       "tipo": "iniciativa",
       "iniciativa": "6833",
-      "etapa": "segundo debate",
+      "etapa": "segunda lectura",
       "estado": "pendiente",
       "titulo": "Proyecto de decreto que dispone aprobar Ley Temporal para el Nombramiento de Maestros Catalogados que Ejerzan Actividades de Docencia por Contrato con Cargo a los Renglones de Gasto 021 \"Personal Supernumerario\" o 022 \"Personal por Contrato al Renglón Presupuestario 011 \"Personal Permanente\" del Ministerio de Educación."
     },
@@ -107,7 +108,7 @@
       "id": "p12",
       "tipo": "iniciativa",
       "iniciativa": "6558",
-      "etapa": "segundo debate",
+      "etapa": "segunda lectura",
       "estado": "pendiente",
       "titulo": "Proyecto de decreto que dispone aprobar reformas al Decreto Número 17-73 del Congreso de la República, Código Penal, y al Decreto Número 57-2008 del Congreso de la República, Ley de Acceso a la Información Pública, para la Transparencia en la Negociación Sindical."
     },
@@ -115,7 +116,7 @@
       "id": "p13",
       "tipo": "iniciativa",
       "iniciativa": "6565",
-      "etapa": "segundo debate",
+      "etapa": "segunda lectura",
       "estado": "pendiente",
       "titulo": "Proyecto de decreto que dispone aprobar reformas al Decreto Número 63-88 del Congreso de la República, Ley de Clases Pasivas Civiles del Estado."
     },
@@ -123,7 +124,7 @@
       "id": "p14",
       "tipo": "iniciativa",
       "iniciativa": "6708",
-      "etapa": "segundo debate",
+      "etapa": "segunda lectura",
       "estado": "pendiente",
       "titulo": "Proyecto de decreto que dispone aprobar reformas al Decreto Número 51-92 del Congreso de la República de Guatemala, Código Procesal Penal."
     },
@@ -131,7 +132,7 @@
       "id": "p15",
       "tipo": "iniciativa",
       "iniciativa": "6556",
-      "etapa": "tercer debate",
+      "etapa": "tercera lectura",
       "estado": "pendiente",
       "titulo": "Proyecto de decreto que dispone aprobar Ley de Teletrabajo."
     },
@@ -139,7 +140,7 @@
       "id": "p16",
       "tipo": "iniciativa",
       "iniciativa": "6745",
-      "etapa": "tercer debate por artículos y redacción final",
+      "etapa": "tercera lectura por artículos y redacción final",
       "estado": "pendiente",
       "titulo": "Proyecto de decreto que dispone exonerar del Impuesto al Valor Agregado -IVA- a la Porción de las Primas Correspondientes a Seguros de Vida."
     },
@@ -200,5 +201,141 @@
       "etapa": null
     }
   ],
-  "eventos": []
+  "eventos": [],
+  "proximas": [
+    {
+      "nombre": "5a. sesión extraordinaria",
+      "fecha": "2026-12-04",
+      "hora": "10:00",
+      "transmision": null,
+      "agenda": [
+        {
+          "id": "s5-p1",
+          "tipo": "otro",
+          "iniciativa": null,
+          "titulo": "Aprobación del acta de la sesión anterior.",
+          "etapa": null
+        },
+        {
+          "id": "s5-p2",
+          "tipo": "otro",
+          "iniciativa": null,
+          "titulo": "Despacho calificado.",
+          "etapa": null
+        },
+        {
+          "id": "s5-p3",
+          "tipo": "otro",
+          "iniciativa": null,
+          "titulo": "Iniciativas de ley.",
+          "etapa": null
+        },
+        {
+          "id": "s5-p4",
+          "tipo": "iniciativa",
+          "iniciativa": "6775",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley para el Fomento de la Donación de Alimentos.",
+          "etapa": "segunda lectura"
+        },
+        {
+          "id": "s5-p5",
+          "tipo": "iniciativa",
+          "iniciativa": "6758",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley de Inembargabilidad de la Pensión Social (Programas Sociales).",
+          "etapa": "segunda lectura"
+        },
+        {
+          "id": "s5-p6",
+          "tipo": "iniciativa",
+          "iniciativa": "5837",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley de Fomento al Empleo de Personas Mayores de 50 años.",
+          "etapa": "segunda lectura"
+        },
+        {
+          "id": "s5-p7",
+          "tipo": "iniciativa",
+          "iniciativa": "6746",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley para la Prevención y Sanción de Comunicaciones Ilícitas en Centros de Privación de Libertad.",
+          "etapa": "segunda lectura"
+        },
+        {
+          "id": "s5-p8",
+          "tipo": "iniciativa",
+          "iniciativa": "6661",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales).",
+          "etapa": "segunda lectura"
+        },
+        {
+          "id": "s5-p9",
+          "tipo": "iniciativa",
+          "iniciativa": "6666",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales).",
+          "etapa": "segunda lectura"
+        },
+        {
+          "id": "s5-p10",
+          "tipo": "iniciativa",
+          "iniciativa": "6692",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales).",
+          "etapa": "segunda lectura"
+        },
+        {
+          "id": "s5-p11",
+          "tipo": "iniciativa",
+          "iniciativa": "6508",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley del Sistema Nacional de Guarderías para el Cuidado Infantil de Madres Trabajadoras.",
+          "etapa": "segunda lectura"
+        },
+        {
+          "id": "s5-p12",
+          "tipo": "iniciativa",
+          "iniciativa": "6502",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley de Protección del Menor y sus Relaciones Paterno-Filiales.",
+          "etapa": "tercera lectura por artículos y redacción final"
+        },
+        {
+          "id": "s5-p13",
+          "tipo": "iniciativa",
+          "iniciativa": "6565",
+          "titulo": "Proyecto de decreto que dispone aprobar reformas al Decreto Número 63-88 del Congreso de la República, Ley de Clases Pasivas Civiles del Estado.",
+          "etapa": "tercera lectura por artículos y redacción final"
+        },
+        {
+          "id": "s5-p14",
+          "tipo": "iniciativa",
+          "iniciativa": "6833",
+          "titulo": "Proyecto de decreto que dispone aprobar Ley Temporal para el Nombramiento de Maestros Catalogados que Ejerzan Actividades de Docencia por Contrato con Cargo a los Renglones de Gasto 021 \"Personal Supernumerario\" o 022 \"Personal por Contrato al Renglón Presupuestario 011 \"Personal Permanente\" del Ministerio de Educación.",
+          "etapa": "tercera lectura por artículos y redacción final"
+        },
+        {
+          "id": "s5-p15",
+          "tipo": "otro",
+          "iniciativa": null,
+          "titulo": "Elección de dos magistrados titulares de la Corte de Apelaciones y Otros Tribunales Colegiados de Igual Categoría, para completar el período constitucional 2024-2029.",
+          "etapa": null
+        },
+        {
+          "id": "s5-p16",
+          "tipo": "otro",
+          "iniciativa": null,
+          "titulo": "Elección del Secretario Ejecutivo y Subsecretario Ejecutivo del Consejo Nacional de Atención al Migrante de Guatemala -CONAMIGUA-.",
+          "etapa": null
+        },
+        {
+          "id": "s5-p17",
+          "tipo": "otro",
+          "iniciativa": null,
+          "titulo": "Elección del diputado representante del Congreso de la República ante el Consejo Nacional de Atención al Migrante de Guatemala -CONAMIGUA-.",
+          "etapa": null
+        },
+        {
+          "id": "s5-p18",
+          "tipo": "otro",
+          "iniciativa": null,
+          "titulo": "Mociones y proposiciones.",
+          "etapa": null
+        }
+      ]
+    }
+  ]
 }
