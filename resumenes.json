@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T15:05:27-06:00",
+  "actualizado": "2026-12-03T15:09:05-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -907,6 +907,18 @@
       "hora": "2026-12-03T15:03:00-06:00",
       "tipo": "nota",
       "texto": "Comienza la lectura de otro escrito de objeciones al Decreto 32-2026, dirigido al Presidente del Congreso. El escrito sostiene que el Ministerio de Ambiente y Recursos Naturales tuvo una disminución de 47.9% de su presupuesto, de Q367 millones en 2026 a Q244.19 millones, y advierte que la reducción afectaría la protección de las áreas protegidas y el combate de los incendios forestales."
+    },
+    {
+      "id": "e83",
+      "hora": "2026-12-03T15:06:00-06:00",
+      "tipo": "nota",
+      "texto": "Termina la lectura del escrito de objeciones al Decreto 32-2026 de la diputada Ana Patricia Orantes Thomas (Independiente), sobre la reducción del presupuesto del Ministerio de Ambiente y Recursos Naturales y del Consejo Nacional de Áreas Protegidas. El escrito pide que el decreto no continúe su trámite legislativo y se archive en la Dirección Legislativa. A continuación la Secretaría lee otro escrito de objeciones de la misma diputada, que señala que la supresión de asignaciones para vivienda popular incumpliría el artículo 119 de la Constitución Política de la República."
+    },
+    {
+      "id": "e84",
+      "hora": "2026-12-03T15:08:00-06:00",
+      "tipo": "nota",
+      "texto": "Comienza la lectura de otro escrito de objeciones al Decreto 32-2026. El escrito señala que el dictamen de la Comisión de Finanzas Públicas y Moneda sobre el presupuesto, de 161 artículos, fue conocido exclusivamente por los miembros de esa comisión, y pide que el decreto no continúe su trámite legislativo y se archive."
     }
   ],
   "pendientes": [
