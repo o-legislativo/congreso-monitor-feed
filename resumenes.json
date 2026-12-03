@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T12:48:04-06:00",
+  "actualizado": "2026-12-03T12:58:23-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -668,6 +668,18 @@
       "hora": "2026-12-03T1247-06:00",
       "tipo": "nota",
       "texto": "La Secretaría lee un cuarto escrito de objeción. Objeta el trámite del dictamen de la Comisión de Finanzas Públicas y Moneda, que según el escrito se votó en reunión virtual sin que todos los integrantes conocieran el texto completo, y objeta los artículos 1 a 6 porque el decreto fija el presupuesto en Q172,420.9 millones, Q19,624.2 millones (10.2%) menos que la propuesta del Ejecutivo, sin justificación técnica por institución. La lectura continúa."
+    },
+    {
+      "id": "e46",
+      "hora": "2026-12-03T1257-06:00",
+      "tipo": "nota",
+      "texto": "Termina la lectura del cuarto escrito de objeción, también firmado por la diputada Mirna Victoria Godoy Palala. Además del trámite del dictamen, detalla recortes frente a la iniciativa 6841, entre ellos Q736.6 millones al Ministerio de Gobernación, la omisión de Q1,000 millones para el fondo para la primera vivienda y de Q10 millones para el Aporte para la Descentralización Cultural (ADESCA); pide que las objeciones se consideren en la redacción final conforme al artículo 125 de la Ley Orgánica del Organismo Legislativo."
+    },
+    {
+      "id": "e47",
+      "hora": "2026-12-03T1258-06:00",
+      "tipo": "nota",
+      "texto": "La Secretaría comienza la lectura de un quinto escrito de objeción, dirigido al presidente Luis Alberto Contreras Colindres."
     }
   ],
   "pendientes": [
