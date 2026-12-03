@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T11:22:05-06:00",
+  "actualizado": "2026-12-03T11:23:56-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -458,6 +458,19 @@
         "postura": "neutral"
       },
       "texto": "Aclaró que las cuestiones previas son un asunto privilegiado y que, según la Ley Orgánica, la limitación de tiempo debería regir solo para discutir la cuestión previa, porque el conocimiento de las objeciones tiene su propio trámite.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e27",
+      "hora": "2026-12-03T11:22:00-06:00",
+      "tipo": "intervencion",
+      "punto": "p6",
+      "orador": {
+        "nombre": "José Carlos Sanabria Arias",
+        "bancada": "INDEPENDIENTE",
+        "postura": "a_favor"
+      },
+      "texto": "En nombre de la bancada Semilla apoyó la cuestión previa: dijo que el presupuesto debe discutirse ampliamente y que la población necesita conocer en detalle las objeciones presentadas contra lo aprobado la semana pasada.",
       "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
     }
   ]
