@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T14:42:42-06:00",
+  "actualizado": "2026-12-03T14:46:08-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -859,6 +859,18 @@
       "hora": "2026-12-03T14:42:00-06:00",
       "tipo": "nota",
       "texto": "La Secretaría comienza la lectura de otro escrito de una diputada, que presenta objeciones y observaciones al Decreto 32-2026 e invoca el artículo 125 de la Ley Orgánica del Organismo Legislativo sobre el plazo de observaciones."
+    },
+    {
+      "id": "e75",
+      "hora": "2026-12-03T14:43:00-06:00",
+      "tipo": "nota",
+      "texto": "Continúa la lectura del escrito de una diputada. Pide precisar qué programas o proyectos se verían afectados por las reducciones, cuál es la justificación para trasladar recursos a la inversión territorial, y distinguir entre la autorización presupuestaria y la disponibilidad real de caja."
+    },
+    {
+      "id": "e76",
+      "hora": "2026-12-03T14:44:00-06:00",
+      "tipo": "nota",
+      "texto": "La Secretaría comienza la lectura de otro escrito, de un diputado, que presenta objeciones y observaciones al Decreto 32-2026 con base en el artículo 125 de la Ley Orgánica del Organismo Legislativo y en el Precedente Legislativo 2-2017."
     }
   ],
   "pendientes": [
