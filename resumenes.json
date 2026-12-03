@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T15:13:00-06:00",
+  "actualizado": "2026-12-03T15:17:40-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -931,6 +931,18 @@
       "hora": "2026-12-03T15:11:00-06:00",
       "tipo": "nota",
       "texto": "Termina la lectura del escrito de la diputada Ana Patricia Orantes Thomas sobre el Fondo de Innovación Tecnológica, que pide que el Decreto 32-2026 no continúe su trámite legislativo y se archive. Comienza la lectura de otro escrito de objeciones al Decreto 32-2026, con base en el artículo 125 de la Ley Orgánica del Organismo Legislativo y el Precedente Legislativo 2-2017, que objeta el artículo 6 en cuanto al presupuesto asignado al Ministerio de Gobernación."
+    },
+    {
+      "id": "e87",
+      "hora": "2026-12-03T15:15:00-06:00",
+      "tipo": "nota",
+      "texto": "Termina la lectura del escrito de objeciones al Decreto 32-2026 firmado por la diputada Andrea María Reyes Zeceña (Independiente), sobre el artículo 6 en cuanto al presupuesto del Ministerio de Gobernación. El escrito señala una disminución de la inversión de ese ministerio de aproximadamente 40% y el desfinanciamiento del bono policial, y solicita al Pleno que acepte las objeciones y que el decreto sea archivado y no se remita al Organismo Ejecutivo."
+    },
+    {
+      "id": "e88",
+      "hora": "2026-12-03T15:16:00-06:00",
+      "tipo": "nota",
+      "texto": "Comienza la lectura de otro escrito de objeciones y observaciones al Decreto 32-2026, de una diputada, con fundamento en los artículos 5 y 125 de la Ley Orgánica del Organismo Legislativo y el Precedente Legislativo 2-2017. El escrito señala que el artículo 6 del decreto aprobado asigna al Ministerio de Educación Q1,760.56 millones menos que la iniciativa 6841 (una reducción de 6.3%) y advierte riesgos para la continuidad y la calidad de la educación."
     }
   ],
   "pendientes": [
