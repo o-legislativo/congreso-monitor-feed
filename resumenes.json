@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T12:11:15-06:00",
+  "actualizado": "2026-12-03T12:25:17-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -620,6 +620,13 @@
       "tipo": "nota",
       "punto": "p6",
       "texto": "El escrito relaciona el recorte de Q60 millones a la oncología pediátrica con 151 asignaciones nuevas a ONG y otras entidades por Q662.4 millones, Q350 millones a la Universidad de San Carlos y el aumento del aporte extraordinario a los consejos de desarrollo. Invoca los artículos 51 y 94 de la Constitución."
+    },
+    {
+      "id": "e41",
+      "hora": "2026-12-03T12:21:00-06:00",
+      "tipo": "nota",
+      "punto": "p6",
+      "texto": "Termina la lectura del primer escrito de objeción, presentado por el diputado José Carlos Sanabria Arias: pide archivar el Decreto 32-2026 y devolverlo a la Comisión de Finanzas Públicas y Moneda para que el punto objetado se dictamine conforme a la Constitución. Comienza la lectura de un segundo escrito, que compara las asignaciones de salud y educación (Educación: Q26,137.5 millones frente a Q27,898 millones de la iniciativa)."
     }
   ],
   "pendientes": [
