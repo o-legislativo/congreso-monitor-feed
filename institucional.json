@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-02T16:16:40-06:00",
+  "actualizado": "2026-12-03T17:41:30+00:00",
   "junta_directiva": {
     "periodo": "2026-2027",
     "fuente": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/acuerdos/bcbd8-9-2025.pdf",
@@ -564,10 +564,10 @@
     }
   ],
   "cambios": [
-    "2026-12-02: carga inicial desde congreso.gob.gt"
+    "2026-12-02: carga inicial desde congreso.gob.gt",
+    "2026-12-03: se confirmaron en https://www.congreso.gob.gt/perfil_bloques/40 los id 932 (jefe) y 840 (subjefa) del bloque Elefante."
   ],
   "pendientes": [
-    "Elefante: los id 932 (Rodrigo Antonio Pellecer Rodriguez, jefe) y 840 (Hellen Magaly Alexándra Ajcip Canel, subjefa) no se leyeron en la página oficial (no eran legibles) y se tomaron de la referencia de congreso.cinco.org.gt, emparejados por nombre. Falta confirmarlos en https://www.congreso.gob.gt/perfil_bloques/40.",
-    "Junta Directiva 2027-2028 (Acuerdo 23-2026, entra en funciones el 14 de enero de 2027): Presidente Luis Alberto Contreras Colíndres (39); Primer Vicepresidente Nery Abilio Ramos Y Ramos (925); Segundo Vicepresidente Elmer Josué Palencia Reyes (919); Tercer Vicepresidente Kevyn Luis Carlo Escobar Castillo (926); Primer Secretario Juan Carlos Rivera Estevez (857); Segundo Secretario Cornelio Gonzalo García García (65); Tercer Secretario Obbed Ediberto Castañasa Mendizábal (905); Cuarto Secretario Orlando Joaquín Blanco Lapola (18); Quinto Secretario Alberto Eduardo De León Benítez (970). No se aplica todavía: el perfil 39 sigue mostrando «Presidente Congreso 2026 - 2027» y los cargos de esa Junta no están confirmados en los perfiles."
+    "Junta Directiva 2027-2028 (Acuerdo 23-2026, entra en funciones el 14 de enero de 2027): Presidente Luis Alberto Contreras Colíndres (39); Primer Vicepresidente Nery Abilio Ramos Y Ramos (925); Segundo Vicepresidente Elmer Josué Palencia Reyes (919); Tercer Vicepresidente Kevyn Luis Carlo Escobar Castillo (926); Primer Secretario Juan Carlos Rivera Estevez (857); Segundo Secretario Cornelio Gonzalo García García (65); Tercer Secretario Obbed Ediberto Castañasa Mendizábal (905); Cuarto Secretario Orlando Joaquín Blanco Lapola (18); Quinto Secretario Alberto Eduardo De León Benítez (970). No se aplica todavía: el perfil 39 sigue mostrando \"Presidente Congreso 2026 - 2027\" y los cargos de esa Junta no están confirmados en los perfiles."
   ]
 }
