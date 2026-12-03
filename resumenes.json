@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T11:23:56-06:00",
+  "actualizado": "2026-12-03T11:27:13-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -473,5 +473,8 @@
       "texto": "En nombre de la bancada Semilla apoyó la cuestión previa: dijo que el presupuesto debe discutirse ampliamente y que la población necesita conocer en detalle las objeciones presentadas contra lo aprobado la semana pasada.",
       "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
     }
+  ],
+  "pendientes": [
+    "Hora exacta de apertura: la transmisión en X arrancó a las 10:50 con la sesión ya abierta; @CongresoGuate reporta el inicio a las 11:12 (https://x.com/CongresoGuate/status/2128537944067620934), pero la votación del orden del día se observó en la transmisión a las 10:59."
   ]
 }
