@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T15:17:40-06:00",
+  "actualizado": "2026-12-03T15:24:50-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -943,6 +943,24 @@
       "hora": "2026-12-03T15:16:00-06:00",
       "tipo": "nota",
       "texto": "Comienza la lectura de otro escrito de objeciones y observaciones al Decreto 32-2026, de una diputada, con fundamento en los artículos 5 y 125 de la Ley Orgánica del Organismo Legislativo y el Precedente Legislativo 2-2017. El escrito señala que el artículo 6 del decreto aprobado asigna al Ministerio de Educación Q1,760.56 millones menos que la iniciativa 6841 (una reducción de 6.3%) y advierte riesgos para la continuidad y la calidad de la educación."
+    },
+    {
+      "id": "e89",
+      "hora": "2026-12-03T15:19:00-06:00",
+      "tipo": "nota",
+      "texto": "Termina la lectura del escrito de objeciones al Decreto 32-2026 firmado por el diputado Raúl Arnulfo Cuá Tumín (Independiente). El escrito objeta la reducción de la asignación del Ministerio de Educación en Q1,760.56 millones y la del Fondo de Desarrollo Indígena Guatemalteco en 89.79% respecto de la iniciativa 6841, y solicita que el Pleno acepte las objeciones y que el decreto no se remita al Organismo Ejecutivo y se archive."
+    },
+    {
+      "id": "e90",
+      "hora": "2026-12-03T15:19:00-06:00",
+      "tipo": "nota",
+      "texto": "Comienza la lectura de otro escrito de objeciones al Decreto 32-2026, con fundamento en el artículo 125 de la Ley Orgánica del Organismo Legislativo y el Precedente Legislativo 2-2017. El escrito señala que el artículo 225 ordena a tres ministerios readecuar su presupuesto para ejecutar 97 proyectos por Q4,620.1 millones sin indicar el origen de los recursos, y que los artículos 67 y 153 regulan de forma distinta los saldos de caja sin precisar cuál prevalece."
+    },
+    {
+      "id": "e91",
+      "hora": "2026-12-03T15:23:00-06:00",
+      "tipo": "nota",
+      "texto": "Termina la lectura del escrito de objeciones al Decreto 32-2026 de un diputado por Quiché. El escrito señala que Quiché, con 86.4% de pobreza, recibe 502 quetzales por habitante menos que el promedio nacional, y que el último párrafo del artículo 19 permite reorientar los Q107 millones asignados a la reparación de comunidades afectadas por la hidroeléctrica Chixoy. Pide que cada objeción se someta a votación por separado y que el decreto no se remita al Organismo Ejecutivo si el Pleno acepta una o más objeciones. A continuación comienza la lectura de otro escrito de objeciones y observaciones al Decreto 32-2026."
     }
   ],
   "pendientes": [
