@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T12:25:17-06:00",
+  "actualizado": "2026-12-03T12:30:03-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -256,6 +256,7 @@
       "hora": "2026-12-03T10:54:00-06:00",
       "tipo": "intervencion",
       "orador": {
+        "id": "861",
         "nombre": "Sonia Marina Gutierrez Raguay",
         "bancada": "WINAQ-URNG-MAIZ",
         "postura": "en_contra"
@@ -267,6 +268,7 @@
       "hora": "2026-12-03T10:56:00-06:00",
       "tipo": "mocion",
       "orador": {
+        "id": "861",
         "nombre": "Sonia Marina Gutierrez Raguay",
         "bancada": "WINAQ-URNG-MAIZ"
       },
@@ -392,6 +394,7 @@
       "tipo": "mocion",
       "punto": "p6",
       "orador": {
+        "id": "897",
         "nombre": "Elena Sofia Motta Kolleff",
         "bancada": "INDEPENDIENTE"
       },
@@ -403,6 +406,7 @@
       "tipo": "intervencion",
       "punto": "p6",
       "orador": {
+        "id": "897",
         "nombre": "Elena Sofia Motta Kolleff",
         "bancada": "INDEPENDIENTE",
         "cargo": "ponente",
@@ -416,6 +420,7 @@
       "tipo": "intervencion",
       "punto": "p6",
       "orador": {
+        "id": "31",
         "nombre": "Sergio Leonel Celis Navas",
         "bancada": "CABAL",
         "postura": "en_contra"
@@ -428,6 +433,7 @@
       "tipo": "mocion",
       "punto": "p6",
       "orador": {
+        "id": "31",
         "nombre": "Sergio Leonel Celis Navas",
         "bancada": "CABAL"
       },
@@ -460,6 +466,7 @@
       "tipo": "intervencion",
       "punto": "p6",
       "orador": {
+        "id": "894",
         "nombre": "Raúl Amilcar Barrera Robles",
         "bancada": "INDEPENDIENTE",
         "postura": "neutral"
@@ -472,6 +479,7 @@
       "tipo": "intervencion",
       "punto": "p6",
       "orador": {
+        "id": "914",
         "nombre": "José Carlos Sanabria Arias",
         "bancada": "INDEPENDIENTE",
         "postura": "a_favor"
@@ -484,6 +492,7 @@
       "tipo": "intervencion",
       "punto": "p6",
       "orador": {
+        "id": "895",
         "nombre": "Laura Fabiola Marroquín Cordón",
         "bancada": "INDEPENDIENTE",
         "postura": "a_favor"
@@ -496,6 +505,7 @@
       "tipo": "intervencion",
       "punto": "p6",
       "orador": {
+        "id": "934",
         "nombre": "Manfredo Duvalier Castañón González",
         "bancada": "INDEPENDIENTE",
         "postura": "a_favor"
@@ -508,6 +518,7 @@
       "tipo": "intervencion",
       "punto": "p6",
       "orador": {
+        "id": "913",
         "nombre": "Andrea María Reyes Zeceña",
         "bancada": "INDEPENDIENTE",
         "postura": "a_favor"
@@ -520,6 +531,7 @@
       "tipo": "intervencion",
       "punto": "p6",
       "orador": {
+        "id": "909",
         "nombre": "Mirna Victoria Godoy Palala",
         "bancada": "INDEPENDIENTE",
         "postura": "a_favor"
@@ -532,6 +544,7 @@
       "tipo": "intervencion",
       "punto": "p6",
       "orador": {
+        "id": "896",
         "nombre": "Brenda Marleny Mejía López",
         "bancada": "INDEPENDIENTE",
         "postura": "a_favor"
@@ -544,6 +557,7 @@
       "tipo": "intervencion",
       "punto": "p6",
       "orador": {
+        "id": "935",
         "nombre": "Alma Luz Guerrero De La Cruz",
         "bancada": "INDEPENDIENTE",
         "postura": "a_favor"
@@ -556,6 +570,7 @@
       "tipo": "intervencion",
       "punto": "p6",
       "orador": {
+        "id": "834",
         "nombre": "Samuel Andrés Pérez Alvarez",
         "bancada": "INDEPENDIENTE",
         "postura": "a_favor"
@@ -568,6 +583,7 @@
       "tipo": "intervencion",
       "punto": "p6",
       "orador": {
+        "id": "155",
         "nombre": "Andrea Beatríz Villagrán Antón De Pantoja",
         "bancada": "INDEPENDIENTE",
         "postura": "a_favor"
@@ -601,6 +617,7 @@
       "tipo": "intervencion",
       "punto": "p6",
       "orador": {
+        "id": "909",
         "nombre": "Mirna Victoria Godoy Palala",
         "bancada": "INDEPENDIENTE",
         "postura": "a_favor"
