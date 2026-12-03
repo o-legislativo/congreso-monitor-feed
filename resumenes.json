@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T13:20:58-06:00",
+  "actualizado": "2026-12-03T13:22:07-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -721,6 +721,13 @@
       "tipo": "nota",
       "punto": "p6",
       "texto": "Termina la lectura del escrito sobre el aporte a la Universidad de San Carlos de Guatemala, firmado por la diputada Brenda Marleny Mejía López (Independiente). Comienza la lectura de otro escrito de una diputada, que objeta la fila del artículo 6 del Decreto 32-2026 que incorpora el mismo aporte extraordinario de Q350 millones."
+    },
+    {
+      "id": "e53",
+      "hora": "2026-12-03T13:21:00-06:00",
+      "tipo": "nota",
+      "punto": "p6",
+      "texto": "El escrito en lectura señala que la iniciativa 6841 del Organismo Ejecutivo no contenía el aporte extraordinario de Q350 millones a la Universidad de San Carlos de Guatemala, que apareció como una fila nueva del artículo 6 en el dictamen de la Comisión de Finanzas Públicas y Moneda del 24 de noviembre de 2026. Agrega que, según el cálculo del Ministerio de Finanzas Públicas, el decreto deja una brecha de Q179 millones en el aporte constitucional ordinario a la universidad."
     }
   ],
   "pendientes": [
