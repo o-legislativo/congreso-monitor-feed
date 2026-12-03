@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T15:40:31-06:00",
+  "actualizado": "2026-12-03T15:44:27-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
     "hora": "10:00",
-    "estado": "en_curso",
+    "estado": "levantada",
     "inicio": "2026-12-03T10:50:00-06:00",
-    "fin": null,
+    "fin": "2026-12-03T15:42:00-06:00",
     "transmision": "https://x.com/CongresoGuate/status/2128532219849310689",
     "orden_del_dia_pdf": "https://x.com/CongresoGuate/status/2127844501121360346/photo/1",
     "puntos_oficiales": 12,
     "fuente": "https://x.com/CongresoGuate/status/2127844501121360346"
   },
-  "punto_actual": "p6",
+  "punto_actual": null,
   "inicio_punto": "2026-12-03T11:10:00-06:00",
   "agenda_modificada": null,
   "agenda": [
@@ -1005,9 +1005,38 @@
       },
       "resultado": "no_aprobado",
       "texto": "El Pleno no acepta las objeciones y observaciones presentadas al Decreto 32-2026, Ley del Presupuesto General de Ingresos y Egresos del Estado para el Ejercicio Fiscal 2027, por haber obtenido minoría: 20 votos a favor, 98 en contra y 42 ausentes. Las objeciones quedan rechazadas."
+    },
+    {
+      "id": "e98",
+      "hora": "2026-12-03T15:41:00-06:00",
+      "tipo": "intervencion",
+      "punto": "p6",
+      "texto": "Al razonar su voto, en nombre de la bancada Semilla, dijo que su bancada votó a favor de que el Congreso aceptara las objeciones presentadas contra el presupuesto y que la mayoría del Pleno las rechazó. Pidió revisar el cuórum, porque el tablero reflejaba la cantidad de diputados presentes."
+    },
+    {
+      "id": "e99",
+      "hora": "2026-12-03T15:42:00-06:00",
+      "tipo": "quorum",
+      "texto": "A solicitud de un diputado, la Presidencia ordena a Secretaría poner el tablero en cero y se procede a la revisión de cuórum. La Presidencia informa que no existe el cuórum necesario para continuar y levanta la sesión."
+    },
+    {
+      "id": "e100",
+      "hora": "2026-12-03T15:42:00-06:00",
+      "tipo": "cierre",
+      "texto": "Se levanta la 4a. sesión extraordinaria por falta de cuórum. Los puntos siguientes del orden del día, a partir de la primera lectura de los dictámenes sobre las iniciativas 6661, 6666 y 6692, no se conocieron."
     }
   ],
   "pendientes": [
     "Hora exacta de apertura: la transmisión en X arrancó a las 10:50 con la sesión ya abierta; @CongresoGuate reporta el inicio a las 11:12 (https://x.com/CongresoGuate/status/2128537944067620934), pero la votación del orden del día se observó en la transmisión a las 10:59."
-  ]
+  ],
+  "resumen_cierre": {
+    "texto": "La 4a. sesión extraordinaria del Pleno se levantó a las 15:42 por falta de cuórum, tras una revisión solicitada por un diputado. El Pleno aprobó el orden del día y las actas de sesiones anteriores, y conoció las iniciativas 6824, 6825 y 6827, que fueron remitidas a comisión. En el punto de objeciones y observaciones al Decreto 32-2026, Ley del Presupuesto General de Ingresos y Egresos del Estado para el Ejercicio Fiscal 2027, la Secretaría dio lectura a los escritos presentados por diputadas y diputados. A las 15:38 el Pleno no aceptó las objeciones, con 20 votos a favor, 98 en contra y 42 ausentes, por lo que quedaron rechazadas. Los puntos siguientes del orden del día no se conocieron.",
+    "puntos_clave": [
+      "El Pleno rechazó las objeciones y observaciones al Decreto 32-2026 (20 votos a favor, 98 en contra, 42 ausentes).",
+      "Se rechazó la moción de orden para incluir la iniciativa 6694 (54 a favor, 57 en contra).",
+      "Se rechazó la cuestión previa para votar cada objeción por separado (28 a favor, 98 en contra).",
+      "Las iniciativas 6824, 6825 y 6827 se conocieron y pasaron a comisión.",
+      "La sesión se levantó por falta de cuórum a las 15:42; los puntos restantes quedaron pendientes."
+    ]
+  }
 }
