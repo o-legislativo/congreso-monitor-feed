@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T11:44:58-06:00",
+  "actualizado": "2026-12-03T11:50:12-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -536,7 +536,19 @@
         "bancada": "INDEPENDIENTE",
         "postura": "a_favor"
       },
-      "texto": "Defendió conocer cada objeción por separado y afirmó que el presupuesto 2027 aprobado por la mayoría daña al país, porque determina su desarrollo durante un año; dijo que la discusión aún no ha terminado."
+      "texto": "Defendió conocer cada objeción por separado y afirmó que el presupuesto 2027 aprobado por la mayoría daña al país, porque determina su desarrollo durante un año; dijo que la discusión aún no ha terminado. Sostuvo que escuchar y votar cada objeción es una muestra de madurez democrática."
+    },
+    {
+      "id": "e33",
+      "hora": "2026-12-03T11:49:00-06:00",
+      "tipo": "intervencion",
+      "punto": "p6",
+      "orador": {
+        "nombre": "Alma Luz Guerrero De La Cruz",
+        "bancada": "INDEPENDIENTE",
+        "postura": "a_favor"
+      },
+      "texto": "Cuestionó que diputados se opongan a la educación, la salud y la protección social, y criticó que el presupuesto priorice 149 ONG por unos Q3,600 millones y 97 proyectos de preinversión. La Presidencia pidió orden ante gritos en el hemiciclo."
     }
   ],
   "pendientes": [
