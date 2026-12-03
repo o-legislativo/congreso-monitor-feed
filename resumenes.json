@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T11:27:13-06:00",
+  "actualizado": "2026-12-03T11:32:40-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -470,7 +470,33 @@
         "bancada": "INDEPENDIENTE",
         "postura": "a_favor"
       },
-      "texto": "En nombre de la bancada Semilla apoyó la cuestión previa: dijo que el presupuesto debe discutirse ampliamente y que la población necesita conocer en detalle las objeciones presentadas contra lo aprobado la semana pasada.",
+      "texto": "En nombre de la bancada Semilla apoyó la cuestión previa: dijo que el presupuesto debe discutirse ampliamente y que la población necesita conocer en detalle las objeciones presentadas contra lo aprobado la semana pasada. Pidió votar cada objeción por separado y archivar el decreto.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e28",
+      "hora": "2026-12-03T11:27:00-06:00",
+      "tipo": "intervencion",
+      "punto": "p6",
+      "orador": {
+        "nombre": "Laura Fabiola Marroquín Cordón",
+        "bancada": "INDEPENDIENTE",
+        "postura": "a_favor"
+      },
+      "texto": "Respaldó la cuestión previa: dijo que el Congreso pretende leer en un solo acto los 34 documentos de objeciones presentados y abrir una sola discusión, aunque cada uno trata aspectos técnicos distintos; afirmó que el presupuesto aprobado busca financiar campañas electorales.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e29",
+      "hora": "2026-12-03T11:31:00-06:00",
+      "tipo": "intervencion",
+      "punto": "p6",
+      "orador": {
+        "nombre": "Manfredo Duvalier Castañón González",
+        "bancada": "INDEPENDIENTE",
+        "postura": "a_favor"
+      },
+      "texto": "En nombre de la bancada Semilla apoyó la cuestión previa para discutir y votar cada objeción por separado; criticó el presupuesto aprobado de más de Q172 mil millones y dijo que más de Q3 mil millones se destinan a ONG cuestionadas en lugar de atender la desnutrición crónica.",
       "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
     }
   ],
