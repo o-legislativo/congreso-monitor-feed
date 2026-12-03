@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T13:15:56-06:00",
+  "actualizado": "2026-12-03T13:20:58-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -647,51 +647,80 @@
     },
     {
       "id": "e42",
-      "hora": "2026-12-03T1234-06:00",
+      "hora": "2026-12-03T12:34:00-06:00",
       "tipo": "nota",
-      "texto": "Termina la lectura del segundo escrito de objeción, también firmado por el diputado José Carlos Sanabria Arias. Objeta la incorporación de nuevas ONG sin relación verificable con los servicios ni con las partidas que deberán readecuarse, y cuestiona recortes a SEGEPLAN y a ambiente frente a la iniciativa 6841; pide que se ponga en conocimiento de la Junta Directiva y el Pleno."
+      "texto": "Termina la lectura del segundo escrito de objeción, también firmado por el diputado José Carlos Sanabria Arias. Objeta la incorporación de nuevas ONG sin relación verificable con los servicios ni con las partidas que deberán readecuarse, y cuestiona recortes a SEGEPLAN y a ambiente frente a la iniciativa 6841; pide que se ponga en conocimiento de la Junta Directiva y el Pleno.",
+      "punto": "p6"
     },
     {
       "id": "e43",
-      "hora": "2026-12-03T1242-06:00",
+      "hora": "2026-12-03T12:42:00-06:00",
       "tipo": "nota",
-      "texto": "La Secretaría lee un tercer escrito de objeción. Sostiene que el Decreto 32-2026 reduce en tres cuartas partes, frente a la iniciativa 6849, los recursos de las dependencias públicas que atienden a los pueblos indígenas, incluida la Dirección General de Educación Bilingüe Intercultural, y que eleva el aporte a los consejos departamentales de desarrollo. La lectura continúa."
+      "texto": "La Secretaría lee un tercer escrito de objeción. Sostiene que el Decreto 32-2026 reduce en tres cuartas partes, frente a la iniciativa 6849, los recursos de las dependencias públicas que atienden a los pueblos indígenas, incluida la Dirección General de Educación Bilingüe Intercultural, y que eleva el aporte a los consejos departamentales de desarrollo. La lectura continúa.",
+      "punto": "p6"
     },
     {
       "id": "e44",
-      "hora": "2026-12-03T1245-06:00",
+      "hora": "2026-12-03T12:45:00-06:00",
       "tipo": "nota",
-      "texto": "Termina la lectura del tercer escrito de objeción, firmado por la diputada Mirna Victoria Godoy Palala (Independiente). Sostiene que los recortes a las instituciones que atienden a pueblos indígenas contravienen los artículos 4, 46, 58, 66, 76 y 237 de la Constitución, el Convenio 169 de la OIT y los Acuerdos de Paz; pide que, de ser acogida, el Decreto 32-2026 se archive y vuelva a la Comisión de Finanzas Públicas y Moneda."
+      "texto": "Termina la lectura del tercer escrito de objeción, firmado por la diputada Mirna Victoria Godoy Palala (Independiente). Sostiene que los recortes a las instituciones que atienden a pueblos indígenas contravienen los artículos 4, 46, 58, 66, 76 y 237 de la Constitución, el Convenio 169 de la OIT y los Acuerdos de Paz; pide que, de ser acogida, el Decreto 32-2026 se archive y vuelva a la Comisión de Finanzas Públicas y Moneda.",
+      "punto": "p6"
     },
     {
       "id": "e45",
-      "hora": "2026-12-03T1247-06:00",
+      "hora": "2026-12-03T12:47:00-06:00",
       "tipo": "nota",
-      "texto": "La Secretaría lee un cuarto escrito de objeción. Objeta el trámite del dictamen de la Comisión de Finanzas Públicas y Moneda, que según el escrito se votó en reunión virtual sin que todos los integrantes conocieran el texto completo, y objeta los artículos 1 a 6 porque el decreto fija el presupuesto en Q172,420.9 millones, Q19,624.2 millones (10.2%) menos que la propuesta del Ejecutivo, sin justificación técnica por institución. La lectura continúa."
+      "texto": "La Secretaría lee un cuarto escrito de objeción. Objeta el trámite del dictamen de la Comisión de Finanzas Públicas y Moneda, que según el escrito se votó en reunión virtual sin que todos los integrantes conocieran el texto completo, y objeta los artículos 1 a 6 porque el decreto fija el presupuesto en Q172,420.9 millones, Q19,624.2 millones (10.2%) menos que la propuesta del Ejecutivo, sin justificación técnica por institución. La lectura continúa.",
+      "punto": "p6"
     },
     {
       "id": "e46",
-      "hora": "2026-12-03T1257-06:00",
+      "hora": "2026-12-03T12:57:00-06:00",
       "tipo": "nota",
-      "texto": "Termina la lectura del cuarto escrito de objeción, también firmado por la diputada Mirna Victoria Godoy Palala. Además del trámite del dictamen, detalla recortes frente a la iniciativa 6841, entre ellos Q736.6 millones al Ministerio de Gobernación, la omisión de Q1,000 millones para el fondo para la primera vivienda y de Q10 millones para el Aporte para la Descentralización Cultural (ADESCA); pide que las objeciones se consideren en la redacción final conforme al artículo 125 de la Ley Orgánica del Organismo Legislativo."
+      "texto": "Termina la lectura del cuarto escrito de objeción, también firmado por la diputada Mirna Victoria Godoy Palala. Además del trámite del dictamen, detalla recortes frente a la iniciativa 6841, entre ellos Q736.6 millones al Ministerio de Gobernación, la omisión de Q1,000 millones para el fondo para la primera vivienda y de Q10 millones para el Aporte para la Descentralización Cultural (ADESCA); pide que las objeciones se consideren en la redacción final conforme al artículo 125 de la Ley Orgánica del Organismo Legislativo.",
+      "punto": "p6"
     },
     {
       "id": "e47",
-      "hora": "2026-12-03T1258-06:00",
+      "hora": "2026-12-03T12:58:00-06:00",
       "tipo": "nota",
-      "texto": "La Secretaría comienza la lectura de un quinto escrito de objeción, dirigido al presidente Luis Alberto Contreras Colindres."
+      "texto": "La Secretaría comienza la lectura de un quinto escrito de objeción, dirigido al presidente Luis Alberto Contreras Colindres.",
+      "punto": "p6"
     },
     {
       "id": "e48",
-      "hora": "2026-12-03T1301-06:00",
+      "hora": "2026-12-03T13:01:00-06:00",
       "tipo": "nota",
-      "texto": "Termina la lectura del quinto escrito de objeción, firmado por el diputado Raúl Amílcar Barrera Robles (Independiente, según congreso.gob.gt; Distrito Central). Objeta la supresión de Q250 millones para el Fondo Nacional de Becas previstos en la iniciativa 6841, el recorte a educación, salud y desarrollo social y el aumento del aporte extraordinario a municipios; pide el archivo del Decreto 32-2026."
+      "texto": "Termina la lectura del quinto escrito de objeción, firmado por el diputado Raúl Amílcar Barrera Robles (Independiente, según congreso.gob.gt; Distrito Central). Objeta la supresión de Q250 millones para el Fondo Nacional de Becas previstos en la iniciativa 6841, el recorte a educación, salud y desarrollo social y el aumento del aporte extraordinario a municipios; pide el archivo del Decreto 32-2026.",
+      "punto": "p6"
     },
     {
       "id": "e49",
-      "hora": "2026-12-03T1303-06:00",
+      "hora": "2026-12-03T13:03:00-06:00",
       "tipo": "nota",
-      "texto": "La Secretaría lee un sexto escrito de objeción, contra el artículo 6 del Decreto 32-2026 por la reducción simultánea de recursos de la Secretaría de Seguridad Alimentaria y Nutricional y del Ministerio de Desarrollo Social destinados a la desnutrición crónica. Un reinicio del equipo de seguimiento interrumpió la captura entre las 13:05 y las 13:13 aproximadamente."
+      "texto": "La Secretaría lee un sexto escrito de objeción, contra el artículo 6 del Decreto 32-2026 por la reducción simultánea de recursos de la Secretaría de Seguridad Alimentaria y Nutricional y del Ministerio de Desarrollo Social destinados a la desnutrición crónica. Un reinicio del equipo de seguimiento interrumpió la captura entre las 13:05 y las 13:13 aproximadamente.",
+      "punto": "p6"
+    },
+    {
+      "id": "e50",
+      "hora": "2026-12-03T13:14:00-06:00",
+      "tipo": "nota",
+      "punto": "p6",
+      "texto": "Termina la lectura de un escrito de objeción firmado por la diputada Olga Isabel Villalta Pereira (Independiente). Pide que se examinen la justificación y la viabilidad técnica, financiera y programática de las modificaciones que reducen asignaciones de instituciones del Organismo Ejecutivo e incrementan los recursos de los consejos departamentales de desarrollo, y que el Decreto 32-2026 se archive en la Dirección Legislativa. La captura no registró el inicio de este escrito (interrupción entre las 13:05 y las 13:13), por lo que no se puede confirmar si es el mismo sexto escrito."
+    },
+    {
+      "id": "e51",
+      "hora": "2026-12-03T13:15:00-06:00",
+      "tipo": "nota",
+      "punto": "p6",
+      "texto": "La Secretaría lee otro escrito de objeción, contra el aporte extraordinario de Q350 millones a la Universidad de San Carlos de Guatemala, adicional a la asignación constitucional del artículo 84 de la Constitución. El escrito aclara que no objeta el financiamiento constitucional de la universidad, sino la falta de justificación técnica, trazabilidad y rendición de cuentas de ese aporte, y lo contrasta con la eliminación de Q250 millones del Fondo Nacional de Becas."
+    },
+    {
+      "id": "e52",
+      "hora": "2026-12-03T13:19:00-06:00",
+      "tipo": "nota",
+      "punto": "p6",
+      "texto": "Termina la lectura del escrito sobre el aporte a la Universidad de San Carlos de Guatemala, firmado por la diputada Brenda Marleny Mejía López (Independiente). Comienza la lectura de otro escrito de una diputada, que objeta la fila del artículo 6 del Decreto 32-2026 que incorpora el mismo aporte extraordinario de Q350 millones."
     }
   ],
   "pendientes": [
