@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T11:50:12-06:00",
+  "actualizado": "2026-12-03T11:55:35-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -548,7 +548,19 @@
         "bancada": "INDEPENDIENTE",
         "postura": "a_favor"
       },
-      "texto": "Cuestionó que diputados se opongan a la educación, la salud y la protección social, y criticó que el presupuesto priorice 149 ONG por unos Q3,600 millones y 97 proyectos de preinversión. La Presidencia pidió orden ante gritos en el hemiciclo."
+      "texto": "Cuestionó que diputados se opongan a la educación, la salud y la protección social, y criticó que el presupuesto priorice 149 ONG por unos Q3,600 millones y 97 proyectos de preinversión. La Presidencia pidió orden ante gritos en el hemiciclo. Señaló un recorte de Q725 millones a seguridad."
+    },
+    {
+      "id": "e34",
+      "hora": "2026-12-03T11:53:00-06:00",
+      "tipo": "intervencion",
+      "punto": "p6",
+      "orador": {
+        "nombre": "Samuel Andrés Pérez Alvarez",
+        "bancada": "INDEPENDIENTE",
+        "postura": "a_favor"
+      },
+      "texto": "Pidió leer y votar cada objeción y calificó la jornada como día de vergüenza nacional. Dijo que el grupo Raíces presentó objeciones, criticó el presupuesto como de campaña y recordó propuestas rechazadas, como el bono escolar de Q500, la baja al precio de la luz, la ley de aguas y eliminar el aumento salarial de los diputados."
     }
   ],
   "pendientes": [
