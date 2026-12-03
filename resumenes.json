@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T11:55:35-06:00",
+  "actualizado": "2026-12-03T12:00:33-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -561,6 +561,25 @@
         "postura": "a_favor"
       },
       "texto": "Pidió leer y votar cada objeción y calificó la jornada como día de vergüenza nacional. Dijo que el grupo Raíces presentó objeciones, criticó el presupuesto como de campaña y recordó propuestas rechazadas, como el bono escolar de Q500, la baja al precio de la luz, la ley de aguas y eliminar el aumento salarial de los diputados."
+    },
+    {
+      "id": "e35",
+      "hora": "2026-12-03T11:56:00-06:00",
+      "tipo": "intervencion",
+      "punto": "p6",
+      "orador": {
+        "nombre": "Andrea Beatríz Villagrán Antón De Pantoja",
+        "bancada": "INDEPENDIENTE",
+        "postura": "a_favor"
+      },
+      "texto": "Afirmó que esta sería probablemente la última sesión con actividad de la legislatura antes de las campañas electorales y calificó la aprobación del presupuesto en la madrugada como un asalto al dinero de la población."
+    },
+    {
+      "id": "e36",
+      "hora": "2026-12-03T12:00:00-06:00",
+      "tipo": "nota",
+      "punto": "p6",
+      "texto": "Concluye la discusión de la cuestión previa. Se abre la votación."
     }
   ],
   "pendientes": [
