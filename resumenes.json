@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T14:49:35-06:00",
+  "actualizado": "2026-12-03T14:53:10-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -877,6 +877,12 @@
       "hora": "2026-12-03T14:48:00-06:00",
       "tipo": "nota",
       "texto": "Termina la lectura del escrito sobre el artículo 6 del Decreto 32-2026, que pide que el Pleno conozca y resuelva expresamente cada planteamiento, incluidos los señalados sobre el procedimiento legislativo. Comienza la lectura de otro escrito de objeción que señala que el decreto no asigna financiamiento a los programas de becas pese a que el Congreso aprobó una ley que les da certeza jurídica."
+    },
+    {
+      "id": "e78",
+      "hora": "2026-12-03T14:52:00-06:00",
+      "tipo": "nota",
+      "texto": "Continúa la lectura del escrito sobre becas y educación, que sostiene que un presupuesto menor al del año anterior afecta la disponibilidad de centros educativos, docentes y materiales. Luego comienza la lectura de otro escrito de objeciones al Decreto 32-2026, de un diputado, que cuestiona que una asignación no alcance ni para la preinversión de un sistema de agua potable y alcantarillado."
     }
   ],
   "pendientes": [
