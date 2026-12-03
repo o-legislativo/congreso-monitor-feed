@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T14:56:39-06:00",
+  "actualizado": "2026-12-03T15:00:10-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -889,6 +889,12 @@
       "hora": "2026-12-03T14:55:00-06:00",
       "tipo": "nota",
       "texto": "Termina la lectura del escrito de objeciones al Decreto 32-2026 firmado por el diputado José Diego Toledo Cruz. El escrito cuestiona la distribución de asignaciones para estudios y obras en varios municipios, con montos de estudios que comparó con el costo de ejecución. A continuación la Secretaría comienza a leer un escrito de objeciones y alteraciones al texto aprobado en redacción final, presentado por los diputados Mynor Francisco Rivera Salazar y Ervin Adim Maldonado Molina, con base en el artículo 125 de la Ley Orgánica del Organismo Legislativo."
+    },
+    {
+      "id": "e80",
+      "hora": "2026-12-03T14:59:00-06:00",
+      "tipo": "nota",
+      "texto": "Continúa la lectura del escrito de objeciones y alteraciones presentado por los diputados Mynor Francisco Rivera Salazar (UNE) y Ervin Adim Maldonado Molina (Independiente). El escrito sostiene que los proyectos financiados con aportes extraordinarios deben cumplir con la programación, la planificación y la publicación en Guatecompras, y cita las atribuciones del Congreso sobre el presupuesto previstas en la Constitución."
     }
   ],
   "pendientes": [
