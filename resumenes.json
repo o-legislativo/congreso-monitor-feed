@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T15:29:49-06:00",
+  "actualizado": "2026-12-03T15:40:31-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -62,7 +62,7 @@
       "tipo": "otro",
       "iniciativa": null,
       "etapa": null,
-      "estado": "en_discusion",
+      "estado": "no_aprobado",
       "titulo": "Objeciones y observaciones al Decreto Número 32-2026, Ley del Presupuesto General de Ingresos y Egresos del Estado para el Ejercicio Fiscal Dos Mil Veintisiete."
     },
     {
@@ -967,6 +967,44 @@
       "hora": "2026-12-03T15:28:00-06:00",
       "tipo": "nota",
       "texto": "Continúa la lectura de un escrito de objeciones y observaciones al Decreto 32-2026. El escrito analiza los artículos 11 y 15 sobre anticipos de recursos, registro de compromisos y transferencias a organizaciones no gubernamentales, la concordancia del artículo 15 con las asignaciones del artículo 28, y una excepción al último párrafo del artículo 61 de la Ley Orgánica del Presupuesto. También se refiere a las reglas de reprogramación de obras de los Consejos Departamentales de Desarrollo y a los proyectos de agua potable y saneamiento."
+    },
+    {
+      "id": "e93",
+      "hora": "2026-12-03T15:33:00-06:00",
+      "tipo": "nota",
+      "texto": "Termina la lectura del escrito de objeciones al Decreto 32-2026 firmado por el diputado Carlos Napoleon Rojas Alarcón (VAMOS), fechado el 2 de diciembre de 2026. El escrito se refiere a los artículos 147 y 156 sobre dictámenes y avales de obras de los Consejos Departamentales de Desarrollo y pide que se corrijan los errores materiales o discordancias de la redacción final sin enmiendas sustantivas y que se le extienda constancia del texto final remitido al Organismo Ejecutivo."
+    },
+    {
+      "id": "e94",
+      "hora": "2026-12-03T15:33:00-06:00",
+      "tipo": "nota",
+      "texto": "Comienza la lectura de otro escrito de objeciones a la redacción final del Decreto 32-2026, con fundamento en los artículos 176 y 237 de la Constitución Política de la República, el artículo 125 de la Ley Orgánica del Organismo Legislativo y el Precedente Legislativo 2-2017. El escrito señala que los recursos de inversión ejecutados por instancias territoriales superan en más de diez veces la inversión directa del Ministerio de Salud Pública y Asistencia Social, y que no se establecen mecanismos para articular esas inversiones con la planificación sanitaria nacional."
+    },
+    {
+      "id": "e95",
+      "hora": "2026-12-03T15:36:00-06:00",
+      "tipo": "nota",
+      "texto": "Termina la lectura del escrito de objeciones al Decreto 32-2026 firmado por la diputada Laura Fabiola Marroquín Cordón (Independiente), que objeta los artículos 106 y 107 por la ausencia de una metodología técnica explícita y verificable para la distribución territorial de las asignaciones y por el riesgo de utilización discrecional de los recursos en un año electoral."
+    },
+    {
+      "id": "e96",
+      "hora": "2026-12-03T15:36:00-06:00",
+      "tipo": "nota",
+      "punto": "p6",
+      "texto": "La Presidencia somete a discusión las objeciones y observaciones leídas por Secretaría. No habiendo discusión, se abre la votación sobre si se aceptan las objeciones y observaciones al Decreto 32-2026."
+    },
+    {
+      "id": "e97",
+      "hora": "2026-12-03T15:38:00-06:00",
+      "tipo": "votacion",
+      "punto": "p6",
+      "votos": {
+        "favor": 20,
+        "contra": 98,
+        "ausentes": 42
+      },
+      "resultado": "no_aprobado",
+      "texto": "El Pleno no acepta las objeciones y observaciones presentadas al Decreto 32-2026, Ley del Presupuesto General de Ingresos y Egresos del Estado para el Ejercicio Fiscal 2027, por haber obtenido minoría: 20 votos a favor, 98 en contra y 42 ausentes. Las objeciones quedan rechazadas."
     }
   ],
   "pendientes": [
