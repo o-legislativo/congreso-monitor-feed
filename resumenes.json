@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T14:46:08-06:00",
+  "actualizado": "2026-12-03T14:49:35-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -871,6 +871,12 @@
       "hora": "2026-12-03T14:44:00-06:00",
       "tipo": "nota",
       "texto": "La Secretaría comienza la lectura de otro escrito, de un diputado, que presenta objeciones y observaciones al Decreto 32-2026 con base en el artículo 125 de la Ley Orgánica del Organismo Legislativo y en el Precedente Legislativo 2-2017."
+    },
+    {
+      "id": "e77",
+      "hora": "2026-12-03T14:48:00-06:00",
+      "tipo": "nota",
+      "texto": "Termina la lectura del escrito sobre el artículo 6 del Decreto 32-2026, que pide que el Pleno conozca y resuelva expresamente cada planteamiento, incluidos los señalados sobre el procedimiento legislativo. Comienza la lectura de otro escrito de objeción que señala que el decreto no asigna financiamiento a los programas de becas pese a que el Congreso aprobó una ley que les da certeza jurídica."
     }
   ],
   "pendientes": [
