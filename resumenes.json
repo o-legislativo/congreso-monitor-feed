@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T12:02:17-06:00",
+  "actualizado": "2026-12-03T12:06:06-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -594,6 +594,25 @@
       },
       "resultado": "no_aprobado",
       "texto": "Se rechaza la cuestión previa para conocer y votar individualmente cada objeción al Decreto 32-2026."
+    },
+    {
+      "id": "e38",
+      "hora": "2026-12-03T12:02:00-06:00",
+      "tipo": "intervencion",
+      "punto": "p6",
+      "orador": {
+        "nombre": "Mirna Victoria Godoy Palala",
+        "bancada": "INDEPENDIENTE",
+        "postura": "a_favor"
+      },
+      "texto": "Al razonar su voto a favor de la cuestión previa, en nombre de la bancada Semilla, dijo que la votación confirma la opacidad del presupuesto. Criticó el seguro médico privado de los diputados frente al recorte a salud, el recorte de Q5 millones a la unidad de bienestar animal, Q1,700 millones menos para educación y Q350 millones extraordinarios a la Universidad de San Carlos."
+    },
+    {
+      "id": "e39",
+      "hora": "2026-12-03T12:04:00-06:00",
+      "tipo": "nota",
+      "punto": "p6",
+      "texto": "La Secretaría comienza a leer los documentos de objeciones dirigidos al presidente del Congreso, Luis Alberto Contreras Colindres. Antes hubo un momento confuso en el hemiciclo, con peticiones de palabra y de revisión que el audio no permite precisar."
     }
   ],
   "pendientes": [
