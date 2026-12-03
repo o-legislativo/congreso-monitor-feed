@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T14:32:10-06:00",
+  "actualizado": "2026-12-03T14:39:09-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -823,6 +823,30 @@
       "hora": "2026-12-03T14:31:00-06:00",
       "tipo": "nota",
       "texto": "Continúa la lectura de un escrito de objeción al Decreto 32-2026 sobre el sector salud. Sostiene que la reducción del techo presupuestario del Ministerio de Salud Pública y Asistencia Social, de Q2,132.7 millones respecto de la propuesta del Ejecutivo, limita la cobertura sanitaria en 2027, y que el aumento de otras asignaciones se hizo sin fuente de financiamiento."
+    },
+    {
+      "id": "e69",
+      "hora": "2026-12-03T14:33:00-06:00",
+      "tipo": "nota",
+      "texto": "Termina la lectura del escrito sobre salud, que pide al Pleno aceptar la objeción y establecer una partida específica para cubrir el aporte del Estado al Instituto Guatemalteco de Seguridad Social por la atención de trabajadores estatales."
+    },
+    {
+      "id": "e70",
+      "hora": "2026-12-03T14:35:00-06:00",
+      "tipo": "nota",
+      "texto": "La Secretaría lee otro escrito de objeción al Decreto 32-2026 que cuestiona la supresión de recursos para la política de movilidad eléctrica, entre ellos el complemento financiero para pequeños transportistas, con base en los artículos 181 y 237 de la Constitución."
+    },
+    {
+      "id": "e71",
+      "hora": "2026-12-03T14:37:00-06:00",
+      "tipo": "nota",
+      "texto": "Continúa y termina la lectura de un escrito de objeción al Decreto 32-2026. Objeta las condiciones en que se conoció el dictamen en la segunda sesión ordinaria adicional del 24 de noviembre, que se recibió con más de dos horas de retraso respecto de la hora de convocatoria, y el aporte previsto en el artículo 28 para un centro educativo. Pide que el decreto no se remita al Organismo Ejecutivo y se archive. El nombre de la firmante no pudo confirmarse en la transmisión."
+    },
+    {
+      "id": "e72",
+      "hora": "2026-12-03T14:38:00-06:00",
+      "tipo": "nota",
+      "texto": "La Secretaría comienza la lectura de otro escrito de objeciones al Decreto 32-2026, con fundamento en los artículos 176 y 237 de la Constitución Política de la República y en la Ley Orgánica del Organismo Legislativo."
     }
   ],
   "pendientes": [
