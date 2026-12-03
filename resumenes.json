@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T11:09:54-06:00",
+  "actualizado": "2026-12-03T11:11:42-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -13,8 +13,8 @@
     "puntos_oficiales": 12,
     "fuente": "https://x.com/CongresoGuate/status/2127844501121360346"
   },
-  "punto_actual": "p5",
-  "inicio_punto": "2026-12-03T11:07:00-06:00",
+  "punto_actual": "p6",
+  "inicio_punto": "2026-12-03T11:10:00-06:00",
   "agenda_modificada": null,
   "agenda": [
     {
@@ -54,7 +54,7 @@
       "tipo": "iniciativa",
       "iniciativa": "6827",
       "etapa": "presentación al Pleno",
-      "estado": "en_discusion",
+      "estado": "conocido",
       "titulo": "Iniciativa que dispone aprobar Ley de Derecho Universal a Cuidados Paliativos en Guatemala."
     },
     {
@@ -62,7 +62,7 @@
       "tipo": "otro",
       "iniciativa": null,
       "etapa": null,
-      "estado": "pendiente",
+      "estado": "en_discusion",
       "titulo": "Objeciones y observaciones al Decreto Número 32-2026, Ley del Presupuesto General de Ingresos y Egresos del Estado para el Ejercicio Fiscal Dos Mil Veintisiete."
     },
     {
@@ -356,6 +356,22 @@
       "tipo": "debate",
       "punto": "p5",
       "texto": "Punto 3c: presentación al Pleno de la iniciativa 6827, Ley de Derecho Universal a Cuidados Paliativos en Guatemala. La exposición de motivos destaca la atención a pacientes con enfermedades avanzadas, en línea con la Organización Mundial de la Salud.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e18",
+      "hora": "2026-12-03T11:09:00-06:00",
+      "tipo": "nota",
+      "punto": "p5",
+      "texto": "Iniciativa 6827, ponentes Obbed Ediberto Castañasa Mendizábal, Edin Alexander De Jesús Mejía y Jeovanni Omar Dominguez Orozco (VIVA) y compañeros. Trámite: pasa a la Comisión de Salud y Asistencia Social para su estudio y dictamen.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e19",
+      "hora": "2026-12-03T11:10:00-06:00",
+      "tipo": "debate",
+      "punto": "p6",
+      "texto": "Punto 4: conocimiento y discusión de las objeciones y observaciones presentadas en contra del Decreto 32-2026, Ley del Presupuesto General de Ingresos y Egresos del Estado para 2027. La Secretaría da lectura a una cuestión previa que pide discutir y votar individualmente cada objeción y observación.",
       "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
     }
   ]
