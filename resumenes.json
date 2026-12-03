@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T12:58:23-06:00",
+  "actualizado": "2026-12-03T13:13:16-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -680,6 +680,18 @@
       "hora": "2026-12-03T1258-06:00",
       "tipo": "nota",
       "texto": "La Secretaría comienza la lectura de un quinto escrito de objeción, dirigido al presidente Luis Alberto Contreras Colindres."
+    },
+    {
+      "id": "e48",
+      "hora": "2026-12-03T1301-06:00",
+      "tipo": "nota",
+      "texto": "Termina la lectura del quinto escrito de objeción, firmado por el diputado Raúl Amílcar Barrera Robles (Semilla, Distrito Central). Objeta la supresión de Q250 millones para el Fondo Nacional de Becas previstos en la iniciativa 6841, el recorte a educación, salud y desarrollo social y el aumento del aporte extraordinario a municipios; pide el archivo del Decreto 32-2026."
+    },
+    {
+      "id": "e49",
+      "hora": "2026-12-03T1303-06:00",
+      "tipo": "nota",
+      "texto": "La Secretaría lee un sexto escrito de objeción, contra el artículo 6 del Decreto 32-2026 por la reducción simultánea de recursos de la Secretaría de Seguridad Alimentaria y Nutricional y del Ministerio de Desarrollo Social destinados a la desnutrición crónica. Un reinicio del equipo de seguimiento interrumpió la captura entre las 13:05 y las 13:13 aproximadamente."
     }
   ],
   "pendientes": [
