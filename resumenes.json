@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T12:06:06-06:00",
+  "actualizado": "2026-12-03T12:11:15-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -613,6 +613,13 @@
       "tipo": "nota",
       "punto": "p6",
       "texto": "La Secretaría comienza a leer los documentos de objeciones dirigidos al presidente del Congreso, Luis Alberto Contreras Colindres. Antes hubo un momento confuso en el hemiciclo, con peticiones de palabra y de revisión que el audio no permite precisar."
+    },
+    {
+      "id": "e40",
+      "hora": "2026-12-03T12:08:00-06:00",
+      "tipo": "nota",
+      "punto": "p6",
+      "texto": "El escrito relaciona el recorte de Q60 millones a la oncología pediátrica con 151 asignaciones nuevas a ONG y otras entidades por Q662.4 millones, Q350 millones a la Universidad de San Carlos y el aumento del aporte extraordinario a los consejos de desarrollo. Invoca los artículos 51 y 94 de la Constitución."
     }
   ],
   "pendientes": [
