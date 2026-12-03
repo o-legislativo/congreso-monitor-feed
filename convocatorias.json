@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-03T11:40:03-06:00",
+  "actualizado": "2026-12-03T11:40:43-06:00",
   "sesiones": [
     {
       "nombre": "4a. sesión extraordinaria",
@@ -45,7 +45,7 @@
         {
           "tipo": "objeciones",
           "decreto": "32-2026",
-          "iniciativa": "6841",
+          "iniciativa": "",
           "titulo": "Conocimiento y discusión de las objeciones y observaciones presentadas en contra del Decreto Número 32-2026 del Congreso de la República, Ley del Presupuesto General de Ingresos y Egresos del Estado para el Ejercicio Fiscal Dos Mil Veintisiete.",
           "descripcion": ""
         },
@@ -289,6 +289,7 @@
     }
   ],
   "pendientes": [
+    "Punto 4 de la 4a. sesión extraordinaria (objeciones al Decreto 32-2026, Ley del Presupuesto 2027): la iniciativa de origen queda vacía porque no se pudo confirmar en congreso.gob.gt (la página de decretos está bloqueada para la consulta automática). Fuente del punto: https://x.com/CongresoGuate/status/2127844501121360346",
     "Punto 3 de la 5a. sesión extraordinaria ('Iniciativas de ley.') viene sin incisos ni números en el orden del día; se registró como tipo 'otro'. Si el Pleno agrega iniciativas (presentación al Pleno) hay que actualizar. Fuente: https://x.com/CongresoGuate/status/2127844501121360346",
     "Transmisión aún no anunciada para la 5a. sesión extraordinaria (transmision vacía). La de la 4a. se anunció en https://x.com/CongresoGuate/status/2128512082156879872 (EnVivo por la multiplataforma informativa del Congreso, desde las 10:00).",
     "Órdenes del día transcritos desde las imágenes del post oficial de @CongresoGuate (sin OCR); confirmar números de iniciativa si se publica el PDF oficial. Fuente: https://x.com/CongresoGuate/status/2127844501121360346"
