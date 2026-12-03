@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T11:39:59-06:00",
+  "actualizado": "2026-12-03T11:44:58-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -513,6 +513,30 @@
         "postura": "a_favor"
       },
       "texto": "Anunció el voto a favor de la cuestión previa del grupo legislativo Raíces: dijo que el presupuesto se aprobó de madrugada, sobre un dictamen enviado al Pleno 15 minutos antes, y que las objeciones deben discutirse a fondo por su efecto en educación, salud, niñez y seguridad."
+    },
+    {
+      "id": "e31",
+      "hora": "2026-12-03T11:39:00-06:00",
+      "tipo": "intervencion",
+      "punto": "p6",
+      "orador": {
+        "nombre": "Mirna Victoria Godoy Palala",
+        "bancada": "INDEPENDIENTE",
+        "postura": "a_favor"
+      },
+      "texto": "Apoyó votar las objeciones una por una. Mencionó recortes, como Q60 millones para la atención de niños con cáncer, el subsidio a la energía eléctrica de 2.3 millones de familias (más de Q900 millones), 17 comedores y la tarjeta de alimentación de más de 77 mil familias en el departamento de Guatemala. También señaló recortes en educación por Q1,700 millones y la asignación de recursos a ONG y consejos de desarrollo."
+    },
+    {
+      "id": "e32",
+      "hora": "2026-12-03T11:43:00-06:00",
+      "tipo": "intervencion",
+      "punto": "p6",
+      "orador": {
+        "nombre": "Brenda Marleny Mejía López",
+        "bancada": "INDEPENDIENTE",
+        "postura": "a_favor"
+      },
+      "texto": "Defendió conocer cada objeción por separado y afirmó que el presupuesto 2027 aprobado por la mayoría daña al país, porque determina su desarrollo durante un año; dijo que la discusión aún no ha terminado."
     }
   ],
   "pendientes": [
