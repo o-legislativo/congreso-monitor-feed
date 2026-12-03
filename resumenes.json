@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T11:16:54-06:00",
+  "actualizado": "2026-12-03T11:20:52-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -411,6 +411,26 @@
         "postura": "en_contra"
       },
       "texto": "Pidió discutir con altura y sin narrativas, recordó que el presupuesto se aprobó con una amplia votación y que quienes hoy lo adversan también votaron el presupuesto vigente a altas horas de la noche.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e23",
+      "hora": "2026-12-03T11:19:00-06:00",
+      "tipo": "mocion",
+      "punto": "p6",
+      "orador": {
+        "nombre": "Sergio Leonel Celis Navas",
+        "bancada": "CABAL"
+      },
+      "texto": "Pide limitar el tiempo de intervención a cinco minutos por diputado y por una sola vez, y aplicar el artículo 125 de la Ley Orgánica del Organismo Legislativo a las objeciones. Anuncia que la bancada CABAL votará en contra de las objeciones.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e24",
+      "hora": "2026-12-03T11:19:00-06:00",
+      "tipo": "nota",
+      "punto": "p6",
+      "texto": "Tras una intervención a favor y otra en contra, la Presidencia invoca un artículo de la Ley Orgánica, que el audio no permite precisar, y llama a votación. El audio de este momento es confuso.",
       "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
     }
   ]
