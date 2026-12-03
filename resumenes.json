@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T13:22:07-06:00",
+  "actualizado": "2026-12-03T13:27:23-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -728,6 +728,20 @@
       "tipo": "nota",
       "punto": "p6",
       "texto": "El escrito en lectura señala que la iniciativa 6841 del Organismo Ejecutivo no contenía el aporte extraordinario de Q350 millones a la Universidad de San Carlos de Guatemala, que apareció como una fila nueva del artículo 6 en el dictamen de la Comisión de Finanzas Públicas y Moneda del 24 de noviembre de 2026. Agrega que, según el cálculo del Ministerio de Finanzas Públicas, el decreto deja una brecha de Q179 millones en el aporte constitucional ordinario a la universidad."
+    },
+    {
+      "id": "e54",
+      "hora": "2026-12-03T13:26:00-06:00",
+      "tipo": "nota",
+      "punto": "p6",
+      "texto": "Termina la lectura del segundo escrito sobre el aporte extraordinario de Q350 millones a la Universidad de San Carlos de Guatemala, también firmado por la diputada Brenda Marleny Mejía López (Independiente). Invoca los artículos 84, 232, 237 y 240 de la Constitución y el artículo 8 de la Ley Orgánica del Presupuesto; pide suprimir esa fila del artículo 6 y devolver los Q350 millones a los fondos de becas y de primera vivienda y a la Unidad Nacional de Oncología Pediátrica, y que, de ser acogida, el Decreto 32-2026 se archive y vuelva a la Comisión de Finanzas Públicas y Moneda."
+    },
+    {
+      "id": "e55",
+      "hora": "2026-12-03T13:27:00-06:00",
+      "tipo": "nota",
+      "punto": "p6",
+      "texto": "La Secretaría comienza la lectura de otro escrito de objeción de una diputada, referido a la asignación del Ministerio de Educación en el Decreto 32-2026."
     }
   ],
   "pendientes": [
