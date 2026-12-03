@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T11:13:24-06:00",
+  "actualizado": "2026-12-03T11:15:13-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -380,9 +380,24 @@
       "tipo": "mocion",
       "punto": "p6",
       "orador": {
-        "nombre": "Elena Motta"
+        "nombre": "Elena Sofia Motta Kolleff",
+        "bancada": "INDEPENDIENTE"
       },
       "texto": "Cuestión previa para que cada objeción y observación al Decreto 32-2026 se conozca, discuta y vote de forma individual e independiente, invocando la Ley Orgánica del Organismo Legislativo y el precedente legislativo 2-2017.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e21",
+      "hora": "2026-12-03T11:13:00-06:00",
+      "tipo": "intervencion",
+      "punto": "p6",
+      "orador": {
+        "nombre": "Elena Sofia Motta Kolleff",
+        "bancada": "INDEPENDIENTE",
+        "cargo": "ponente",
+        "postura": "a_favor"
+      },
+      "texto": "Defendió su cuestión previa para discutir y votar cada objeción por separado; dijo que su grupo legislativo presentó alrededor de 60 objeciones y que unos 39 diputados presentaron objeciones. Criticó con dureza la aprobación nocturna del presupuesto por recortes a salud, educación y mujeres, y la Presidencia le pidió referirse al tema.",
       "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
     }
   ]
