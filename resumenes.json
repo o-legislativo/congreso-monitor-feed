@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T15:44:27-06:00",
+  "actualizado": "2026-12-03T16:47:31-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -39,7 +39,8 @@
       "iniciativa": "6824",
       "etapa": "presentación al Pleno",
       "estado": "conocido",
-      "titulo": "Iniciativa que dispone aprobar Ley de Remesa Justa para Nuestros Migrantes."
+      "titulo": "Iniciativa que dispone aprobar Ley de Remesa Justa para Nuestros Migrantes.",
+      "comision": "Finanzas Públicas y Moneda"
     },
     {
       "id": "p4",
@@ -47,7 +48,8 @@
       "iniciativa": "6825",
       "etapa": "presentación al Pleno",
       "estado": "conocido",
-      "titulo": "Iniciativa que dispone aprobar Ley del Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente."
+      "titulo": "Iniciativa que dispone aprobar Ley del Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente.",
+      "comision": "Asuntos de Seguridad Nacional"
     },
     {
       "id": "p5",
@@ -55,7 +57,8 @@
       "iniciativa": "6827",
       "etapa": "presentación al Pleno",
       "estado": "conocido",
-      "titulo": "Iniciativa que dispone aprobar Ley de Derecho Universal a Cuidados Paliativos en Guatemala."
+      "titulo": "Iniciativa que dispone aprobar Ley de Derecho Universal a Cuidados Paliativos en Guatemala.",
+      "comision": "Salud y Asistencia Social"
     },
     {
       "id": "p6",
@@ -1037,6 +1040,8 @@
       "Se rechazó la cuestión previa para votar cada objeción por separado (28 a favor, 98 en contra).",
       "Las iniciativas 6824, 6825 y 6827 se conocieron y pasaron a comisión.",
       "La sesión se levantó por falta de cuórum a las 15:42; los puntos restantes quedaron pendientes."
-    ]
+    ],
+    "titular": "El Congreso rechaza las objeciones al presupuesto 2027",
+    "nota": "El Pleno no aceptó las objeciones al presupuesto 2027, con 20 votos a favor, 98 en contra y 42 ausentes. También se conocieron y pasaron a comisión la ley de remesas, la Ley del Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente y la Ley de Derecho Universal a Cuidados Paliativos. La sesión se levantó por falta de cuórum y el resto de la agenda quedó pendiente."
   }
 }
