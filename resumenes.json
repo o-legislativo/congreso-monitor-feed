@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T14:07:40-06:00",
+  "actualizado": "2026-12-03T14:14:31-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -763,6 +763,18 @@
       "tipo": "nota",
       "punto": "p6",
       "texto": "Continúa la lectura del escrito sobre el Ministerio de Salud Pública y Asistencia Social. Con base en la iniciativa 6841 y en los artículos 93 a 95 de la Constitución, el escrito sostiene que no se acreditó cómo se mantendrán los servicios de salud con la asignación aprobada, y cuestiona la falta de créditos para medidas como mejoras salariales, reclasificaciones y traslados de personal temporal al renglón 011, así como las transferencias a entidades externas sin control técnico previo."
+    },
+    {
+      "id": "e59",
+      "hora": "2026-12-03T14:10:00-06:00",
+      "tipo": "nota",
+      "texto": "Continúa la lectura del escrito de objeción sobre el Ministerio de Salud Pública y Asistencia Social: la autora plantea que la responsabilidad pública exige distinguir competencias, que la transparencia presupuestaria debe permitir relacionar lo financiado con los resultados, y que debe preservarse el financiamiento de los servicios esenciales de salud. Se presenta una tabla de objeciones y alternativas por artículo del Decreto 32-2026."
+    },
+    {
+      "id": "e60",
+      "hora": "2026-12-03T14:14:00-06:00",
+      "tipo": "nota",
+      "texto": "La Secretaría llega a la parte final del escrito de objeción sobre el Ministerio de Salud Pública y Asistencia Social. El escrito pide que se tengan por presentadas las observaciones y objeciones al Decreto 32-2026, que el Pleno las conozca y las acepte, y que el decreto no sea remitido al Organismo Ejecutivo para su sanción y se ordene su archivo."
     }
   ],
   "pendientes": [
