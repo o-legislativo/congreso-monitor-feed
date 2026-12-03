@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T14:18:09-06:00",
+  "actualizado": "2026-12-03T14:21:35-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -787,6 +787,12 @@
       "hora": "2026-12-03T14:17:00-06:00",
       "tipo": "nota",
       "texto": "La Secretaría comienza la lectura de otro escrito de objeción al Decreto 32-2026, que se refiere al efecto de la reducción de asignaciones en educación, gobernación, comunicaciones, infraestructura, vivienda y desarrollo social, y a partidas omitidas para adaptación climática, recuperación de bosques e innovación tecnológica."
+    },
+    {
+      "id": "e63",
+      "hora": "2026-12-03T14:21:00-06:00",
+      "tipo": "nota",
+      "texto": "Continúa la lectura del escrito sobre el efecto de la reducción de asignaciones del artículo 6 del Decreto 32-2026. El escrito compara los montos propuestos en la iniciativa 6841 con los aprobados para educación, gobernación, comunicaciones, infraestructura, vivienda y desarrollo social, y plantea que debe identificarse qué prestaciones, coberturas y obras podrán sostenerse con los fondos aprobados."
     }
   ],
   "pendientes": [
