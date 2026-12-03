@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T11:06:29-06:00",
+  "actualizado": "2026-12-03T11:08:11-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -13,8 +13,8 @@
     "puntos_oficiales": 12,
     "fuente": "https://x.com/CongresoGuate/status/2127844501121360346"
   },
-  "punto_actual": "p4",
-  "inicio_punto": "2026-12-03T11:04:00-06:00",
+  "punto_actual": "p5",
+  "inicio_punto": "2026-12-03T11:07:00-06:00",
   "agenda_modificada": null,
   "agenda": [
     {
@@ -46,7 +46,7 @@
       "tipo": "iniciativa",
       "iniciativa": "6825",
       "etapa": "presentación al Pleno",
-      "estado": "en_discusion",
+      "estado": "conocido",
       "titulo": "Iniciativa que dispone aprobar Ley del Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente."
     },
     {
@@ -54,7 +54,7 @@
       "tipo": "iniciativa",
       "iniciativa": "6827",
       "etapa": "presentación al Pleno",
-      "estado": "pendiente",
+      "estado": "en_discusion",
       "titulo": "Iniciativa que dispone aprobar Ley de Derecho Universal a Cuidados Paliativos en Guatemala."
     },
     {
@@ -340,6 +340,22 @@
       "tipo": "debate",
       "punto": "p4",
       "texto": "Punto 3b: presentación al Pleno de la iniciativa 6825, Ley del Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente. La exposición de motivos plantea una plataforma nacional interoperable de videovigilancia pública y privada, con supervisión humana del uso de inteligencia artificial.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e16",
+      "hora": "2026-12-03T11:06:00-06:00",
+      "tipo": "nota",
+      "punto": "p4",
+      "texto": "Iniciativa 6825, ponente Jorge Mario Villagran Álvarez. Trámite: pasa a la Comisión de Asuntos de Seguridad Nacional para su estudio y dictamen.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e17",
+      "hora": "2026-12-03T11:07:00-06:00",
+      "tipo": "debate",
+      "punto": "p5",
+      "texto": "Punto 3c: presentación al Pleno de la iniciativa 6827, Ley de Derecho Universal a Cuidados Paliativos en Guatemala. La exposición de motivos destaca la atención a pacientes con enfermedades avanzadas, en línea con la Organización Mundial de la Salud.",
       "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
     }
   ]
