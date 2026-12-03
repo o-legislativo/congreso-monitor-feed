@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T13:37:44-06:00",
+  "actualizado": "2026-12-03T14:07:40-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -756,6 +756,13 @@
       "tipo": "nota",
       "punto": "p6",
       "texto": "La Secretaría comienza la lectura de otro escrito de objeción de una diputada, referido a la asignación del Ministerio de Salud Pública y Asistencia Social en el Decreto 32-2026."
+    },
+    {
+      "id": "e58",
+      "hora": "2026-12-03T14:05:00-06:00",
+      "tipo": "nota",
+      "punto": "p6",
+      "texto": "Continúa la lectura del escrito sobre el Ministerio de Salud Pública y Asistencia Social. Con base en la iniciativa 6841 y en los artículos 93 a 95 de la Constitución, el escrito sostiene que no se acreditó cómo se mantendrán los servicios de salud con la asignación aprobada, y cuestiona la falta de créditos para medidas como mejoras salariales, reclasificaciones y traslados de personal temporal al renglón 011, así como las transferencias a entidades externas sin control técnico previo."
     }
   ],
   "pendientes": [
