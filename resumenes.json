@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T12:00:33-06:00",
+  "actualizado": "2026-12-03T12:02:17-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -83,7 +83,7 @@
       "titulo": "Que cada objeción y observación al Decreto 32-2026 se conozca, discuta y vote de forma individual e independiente.",
       "proponente": "Elena Sofia Motta Kolleff",
       "hora": "2026-12-03T11:12:00-06:00",
-      "estado": "en_discusion"
+      "estado": "no_aprobado"
     },
     {
       "id": "m3",
@@ -580,6 +580,20 @@
       "tipo": "nota",
       "punto": "p6",
       "texto": "Concluye la discusión de la cuestión previa. Se abre la votación."
+    },
+    {
+      "id": "e37",
+      "hora": "2026-12-03T12:01:00-06:00",
+      "tipo": "votacion",
+      "punto": "p6",
+      "mocion": "m2",
+      "votos": {
+        "favor": 28,
+        "contra": 98,
+        "ausentes": 34
+      },
+      "resultado": "no_aprobado",
+      "texto": "Se rechaza la cuestión previa para conocer y votar individualmente cada objeción al Decreto 32-2026."
     }
   ],
   "pendientes": [
