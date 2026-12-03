@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T11:37:58-06:00",
+  "actualizado": "2026-12-03T11:39:59-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -64,6 +64,36 @@
       "etapa": null,
       "estado": "en_discusion",
       "titulo": "Objeciones y observaciones al Decreto Número 32-2026, Ley del Presupuesto General de Ingresos y Egresos del Estado para el Ejercicio Fiscal Dos Mil Veintisiete."
+    },
+    {
+      "id": "m1",
+      "tipo": "mocion",
+      "padre": "p6",
+      "clase": "Moción de orden",
+      "titulo": "Modificar el orden del día para incluir la iniciativa 6694 (pensiones del IGSS) después del punto 4.",
+      "proponente": "Sonia Marina Gutierrez Raguay",
+      "hora": "2026-12-03T10:56:00-06:00",
+      "estado": "no_aprobado"
+    },
+    {
+      "id": "m2",
+      "tipo": "mocion",
+      "padre": "p6",
+      "clase": "Cuestión previa",
+      "titulo": "Que cada objeción y observación al Decreto 32-2026 se conozca, discuta y vote de forma individual e independiente.",
+      "proponente": "Elena Sofia Motta Kolleff",
+      "hora": "2026-12-03T11:12:00-06:00",
+      "estado": "en_discusion"
+    },
+    {
+      "id": "m3",
+      "tipo": "mocion",
+      "padre": "p6",
+      "clase": "Moción",
+      "titulo": "Limitar a cinco minutos por diputado, y por una sola vez, el uso de la palabra en la discusión.",
+      "proponente": "Sergio Leonel Celis Navas",
+      "hora": "2026-12-03T11:19:00-06:00",
+      "estado": "aprobado"
     },
     {
       "id": "p7",
@@ -207,22 +237,19 @@
       "id": "e1",
       "hora": "2026-12-03T10:50:00-06:00",
       "tipo": "inicio",
-      "texto": "Inicia la transmisión de la 4a. sesión extraordinaria del Pleno. Al conectarse, la sesión ya estaba abierta; la hora exacta de apertura no se captó en la transmisión.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Inicia la transmisión de la 4a. sesión extraordinaria del Pleno. Al conectarse, la sesión ya estaba abierta; la hora exacta de apertura no se captó en la transmisión."
     },
     {
       "id": "e2",
       "hora": "2026-12-03T10:51:00-06:00",
       "tipo": "nota",
-      "texto": "Un secretario de Junta Directiva, sin nombre en pantalla, da lectura al proyecto de orden del día: objeciones al Decreto 32-2026 (Presupuesto 2027), iniciativas en primera, segunda y tercera lectura, y elecciones.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Un secretario de Junta Directiva, sin nombre en pantalla, da lectura al proyecto de orden del día: objeciones al Decreto 32-2026 (Presupuesto 2027), iniciativas en primera, segunda y tercera lectura, y elecciones."
     },
     {
       "id": "e3",
       "hora": "2026-12-03T10:53:00-06:00",
       "tipo": "debate",
-      "texto": "Se somete a discusión el proyecto de orden del día leído por la Secretaría.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Se somete a discusión el proyecto de orden del día leído por la Secretaría."
     },
     {
       "id": "e4",
@@ -233,8 +260,7 @@
         "bancada": "WINAQ-URNG-MAIZ",
         "postura": "en_contra"
       },
-      "texto": "Lamentó que la Comisión Permanente no incluyera la iniciativa 6694 (incremento y dignificación de las pensiones del IGSS y cumplimiento del aporte estatal) y propuso agregarla al orden del día, por justicia social hacia los sectores más vulnerables.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Lamentó que la Comisión Permanente no incluyera la iniciativa 6694 (incremento y dignificación de las pensiones del IGSS y cumplimiento del aporte estatal) y propuso agregarla al orden del día, por justicia social hacia los sectores más vulnerables."
     },
     {
       "id": "e5",
@@ -244,8 +270,7 @@
         "nombre": "Sonia Marina Gutierrez Raguay",
         "bancada": "WINAQ-URNG-MAIZ"
       },
-      "texto": "Propuesta de modificación del orden del día: incluir la iniciativa 6694 (pensiones del IGSS) después del punto 4, de objeciones al presupuesto. Se abre la votación.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Moción de orden: propuesta de modificación del orden del día: incluir la iniciativa 6694 (pensiones del IGSS) después del punto 4, de objeciones al presupuesto. Se abre la votación."
     },
     {
       "id": "e6",
@@ -258,14 +283,13 @@
       },
       "resultado": "no_aprobado",
       "texto": "Se rechaza la propuesta de modificar el orden del día para incluir la iniciativa 6694.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "mocion": "m1"
     },
     {
       "id": "e7",
       "hora": "2026-12-03T10:58:00-06:00",
       "tipo": "nota",
-      "texto": "Se abre la votación del orden del día.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Se abre la votación del orden del día."
     },
     {
       "id": "e8",
@@ -277,16 +301,14 @@
         "ausentes": 46
       },
       "resultado": "aprobado",
-      "texto": "Se aprueba el orden del día.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Se aprueba el orden del día."
     },
     {
       "id": "e9",
       "hora": "2026-12-03T11:00:00-06:00",
       "tipo": "debate",
       "punto": "p1",
-      "texto": "Punto 1: aprobación de actas de sesiones anteriores; la Secretaría indica que fueron distribuidas con anticipación (los números de sesión no se entienden con claridad en el audio). Se abre la votación.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Punto 1: aprobación de actas de sesiones anteriores; la Secretaría indica que fueron distribuidas con anticipación (los números de sesión no se entienden con claridad en el audio). Se abre la votación."
     },
     {
       "id": "e10",
@@ -299,80 +321,70 @@
         "ausentes": 45
       },
       "resultado": "aprobado",
-      "texto": "Se aprueban las actas de sesiones anteriores.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Se aprueban las actas de sesiones anteriores."
     },
     {
       "id": "e11",
       "hora": "2026-12-03T11:02:00-06:00",
       "tipo": "debate",
       "punto": "p2",
-      "texto": "Punto 2: despacho calificado.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Punto 2: despacho calificado."
     },
     {
       "id": "e12",
       "hora": "2026-12-03T11:02:00-06:00",
       "tipo": "nota",
       "punto": "p2",
-      "texto": "La Secretaría informa que no hay despacho calificado para la presente sesión.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "La Secretaría informa que no hay despacho calificado para la presente sesión."
     },
     {
       "id": "e13",
       "hora": "2026-12-03T11:03:00-06:00",
       "tipo": "debate",
       "punto": "p3",
-      "texto": "Punto 3a: presentación al Pleno de la iniciativa 6824, Ley de Remesa Justa para Nuestros Migrantes. La Secretaría da lectura a la exposición de motivos: las remesas pagadas en quetzales deberían liquidarse con el tipo de cambio de referencia del Banco de Guatemala, sin diferenciales cambiarios a favor de la entidad pagadora.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Punto 3a: presentación al Pleno de la iniciativa 6824, Ley de Remesa Justa para Nuestros Migrantes. La Secretaría da lectura a la exposición de motivos: las remesas pagadas en quetzales deberían liquidarse con el tipo de cambio de referencia del Banco de Guatemala, sin diferenciales cambiarios a favor de la entidad pagadora."
     },
     {
       "id": "e14",
       "hora": "2026-12-03T11:04:00-06:00",
       "tipo": "nota",
       "punto": "p3",
-      "texto": "Trámite de la iniciativa 6824: pasa a la Comisión de Finanzas Públicas y Moneda para su estudio y dictamen.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Trámite de la iniciativa 6824: pasa a la Comisión de Finanzas Públicas y Moneda para su estudio y dictamen."
     },
     {
       "id": "e15",
       "hora": "2026-12-03T11:05:00-06:00",
       "tipo": "debate",
       "punto": "p4",
-      "texto": "Punto 3b: presentación al Pleno de la iniciativa 6825, Ley del Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente. La exposición de motivos plantea una plataforma nacional interoperable de videovigilancia pública y privada, con supervisión humana del uso de inteligencia artificial.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Punto 3b: presentación al Pleno de la iniciativa 6825, Ley del Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente. La exposición de motivos plantea una plataforma nacional interoperable de videovigilancia pública y privada, con supervisión humana del uso de inteligencia artificial."
     },
     {
       "id": "e16",
       "hora": "2026-12-03T11:06:00-06:00",
       "tipo": "nota",
       "punto": "p4",
-      "texto": "Iniciativa 6825, ponente Jorge Mario Villagrán Alvarez (AZUL). Trámite: pasa a la Comisión de Asuntos de Seguridad Nacional para su estudio y dictamen.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Iniciativa 6825, ponente Jorge Mario Villagrán Alvarez (AZUL). Trámite: pasa a la Comisión de Asuntos de Seguridad Nacional para su estudio y dictamen."
     },
     {
       "id": "e17",
       "hora": "2026-12-03T11:07:00-06:00",
       "tipo": "debate",
       "punto": "p5",
-      "texto": "Punto 3c: presentación al Pleno de la iniciativa 6827, Ley de Derecho Universal a Cuidados Paliativos en Guatemala. La exposición de motivos destaca la atención a pacientes con enfermedades avanzadas, en línea con la Organización Mundial de la Salud.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Punto 3c: presentación al Pleno de la iniciativa 6827, Ley de Derecho Universal a Cuidados Paliativos en Guatemala. La exposición de motivos destaca la atención a pacientes con enfermedades avanzadas, en línea con la Organización Mundial de la Salud."
     },
     {
       "id": "e18",
       "hora": "2026-12-03T11:09:00-06:00",
       "tipo": "nota",
       "punto": "p5",
-      "texto": "Iniciativa 6827, ponentes Obbed Ediberto Castañasa Mendizábal, Edin Alexander De Jesús Mejía y Jeovanni Omar Dominguez Orozco (VIVA) y compañeros. Trámite: pasa a la Comisión de Salud y Asistencia Social para su estudio y dictamen.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Iniciativa 6827, ponentes Obbed Ediberto Castañasa Mendizábal, Edin Alexander De Jesús Mejía y Jeovanni Omar Dominguez Orozco (VIVA) y compañeros. Trámite: pasa a la Comisión de Salud y Asistencia Social para su estudio y dictamen."
     },
     {
       "id": "e19",
       "hora": "2026-12-03T11:10:00-06:00",
       "tipo": "debate",
       "punto": "p6",
-      "texto": "Punto 4: conocimiento y discusión de las objeciones y observaciones presentadas en contra del Decreto 32-2026, Ley del Presupuesto General de Ingresos y Egresos del Estado para 2027. La Secretaría da lectura a una cuestión previa que pide discutir y votar individualmente cada objeción y observación.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Punto 4: conocimiento y discusión de las objeciones y observaciones presentadas en contra del Decreto 32-2026, Ley del Presupuesto General de Ingresos y Egresos del Estado para 2027. La Secretaría da lectura a una cuestión previa que pide discutir y votar individualmente cada objeción y observación."
     },
     {
       "id": "e20",
@@ -383,8 +395,7 @@
         "nombre": "Elena Sofia Motta Kolleff",
         "bancada": "INDEPENDIENTE"
       },
-      "texto": "Cuestión previa para que cada objeción y observación al Decreto 32-2026 se conozca, discuta y vote de forma individual e independiente, invocando la Ley Orgánica del Organismo Legislativo y el precedente legislativo 2-2017.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Cuestión previa para que cada objeción y observación al Decreto 32-2026 se conozca, discuta y vote de forma individual e independiente, invocando la Ley Orgánica del Organismo Legislativo y el precedente legislativo 2-2017."
     },
     {
       "id": "e21",
@@ -397,8 +408,7 @@
         "cargo": "ponente",
         "postura": "a_favor"
       },
-      "texto": "Defendió su cuestión previa para discutir y votar cada objeción por separado; dijo que su grupo legislativo presentó alrededor de 60 objeciones y que unos 39 diputados presentaron objeciones. Criticó con dureza la aprobación nocturna del presupuesto por recortes a salud, educación y mujeres, y la Presidencia le pidió referirse al tema.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Defendió su cuestión previa para discutir y votar cada objeción por separado; dijo que su grupo legislativo presentó alrededor de 60 objeciones y que unos 39 diputados presentaron objeciones. Criticó con dureza la aprobación nocturna del presupuesto por recortes a salud, educación y mujeres, y la Presidencia le pidió referirse al tema."
     },
     {
       "id": "e22",
@@ -410,8 +420,7 @@
         "bancada": "CABAL",
         "postura": "en_contra"
       },
-      "texto": "Pidió discutir con altura y sin narrativas, recordó que el presupuesto se aprobó con una amplia votación y que quienes hoy lo adversan también votaron el presupuesto vigente a altas horas de la noche.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Pidió discutir con altura y sin narrativas, recordó que el presupuesto se aprobó con una amplia votación y que quienes hoy lo adversan también votaron el presupuesto vigente a altas horas de la noche."
     },
     {
       "id": "e23",
@@ -422,16 +431,14 @@
         "nombre": "Sergio Leonel Celis Navas",
         "bancada": "CABAL"
       },
-      "texto": "Pide limitar el tiempo de intervención a cinco minutos por diputado y por una sola vez, y aplicar el artículo 125 de la Ley Orgánica del Organismo Legislativo a las objeciones. Anuncia que la bancada CABAL votará en contra de las objeciones.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Pide limitar el tiempo de intervención a cinco minutos por diputado y por una sola vez, y aplicar el artículo 125 de la Ley Orgánica del Organismo Legislativo a las objeciones. Anuncia que la bancada CABAL votará en contra de las objeciones."
     },
     {
       "id": "e24",
       "hora": "2026-12-03T11:19:00-06:00",
       "tipo": "nota",
       "punto": "p6",
-      "texto": "Tras una intervención a favor y otra en contra, la Presidencia invoca un artículo de la Ley Orgánica, que el audio no permite precisar, y llama a votación. El audio de este momento es confuso.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Tras una intervención a favor y otra en contra, la Presidencia invoca un artículo de la Ley Orgánica, que el audio no permite precisar, y llama a votación. El audio de este momento es confuso."
     },
     {
       "id": "e25",
@@ -445,7 +452,7 @@
       },
       "resultado": "aprobado",
       "texto": "Se aprueba limitar a cinco minutos el uso de la palabra para la discusión de todo el asunto.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "mocion": "m3"
     },
     {
       "id": "e26",
@@ -457,8 +464,7 @@
         "bancada": "INDEPENDIENTE",
         "postura": "neutral"
       },
-      "texto": "Aclaró que las cuestiones previas son un asunto privilegiado y que, según la Ley Orgánica, la limitación de tiempo debería regir solo para discutir la cuestión previa, porque el conocimiento de las objeciones tiene su propio trámite.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Aclaró que las cuestiones previas son un asunto privilegiado y que, según la Ley Orgánica, la limitación de tiempo debería regir solo para discutir la cuestión previa, porque el conocimiento de las objeciones tiene su propio trámite."
     },
     {
       "id": "e27",
@@ -470,8 +476,7 @@
         "bancada": "INDEPENDIENTE",
         "postura": "a_favor"
       },
-      "texto": "En nombre de la bancada Semilla apoyó la cuestión previa: dijo que el presupuesto debe discutirse ampliamente y que la población necesita conocer en detalle las objeciones presentadas contra lo aprobado la semana pasada. Pidió votar cada objeción por separado y archivar el decreto.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "En nombre de la bancada Semilla apoyó la cuestión previa: dijo que el presupuesto debe discutirse ampliamente y que la población necesita conocer en detalle las objeciones presentadas contra lo aprobado la semana pasada. Pidió votar cada objeción por separado y archivar el decreto."
     },
     {
       "id": "e28",
@@ -483,8 +488,7 @@
         "bancada": "INDEPENDIENTE",
         "postura": "a_favor"
       },
-      "texto": "Respaldó la cuestión previa: dijo que el Congreso pretende leer en un solo acto los 34 documentos de objeciones presentados y abrir una sola discusión, aunque cada uno trata aspectos técnicos distintos; afirmó que el presupuesto aprobado busca financiar campañas electorales.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Respaldó la cuestión previa: dijo que el Congreso pretende leer en un solo acto los 34 documentos de objeciones presentados y abrir una sola discusión, aunque cada uno trata aspectos técnicos distintos; afirmó que el presupuesto aprobado busca financiar campañas electorales."
     },
     {
       "id": "e29",
@@ -496,8 +500,7 @@
         "bancada": "INDEPENDIENTE",
         "postura": "a_favor"
       },
-      "texto": "En nombre de la bancada Semilla apoyó la cuestión previa para discutir y votar cada objeción por separado; criticó el presupuesto aprobado de más de Q172 mil millones y dijo que más de Q3 mil millones se destinan a ONG cuestionadas en lugar de atender la desnutrición crónica.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "En nombre de la bancada Semilla apoyó la cuestión previa para discutir y votar cada objeción por separado; criticó el presupuesto aprobado de más de Q172 mil millones y dijo que más de Q3 mil millones se destinan a ONG cuestionadas en lugar de atender la desnutrición crónica."
     },
     {
       "id": "e30",
@@ -509,8 +512,7 @@
         "bancada": "INDEPENDIENTE",
         "postura": "a_favor"
       },
-      "texto": "Anunció el voto a favor de la cuestión previa del grupo legislativo Raíces: dijo que el presupuesto se aprobó de madrugada, sobre un dictamen enviado al Pleno 15 minutos antes, y que las objeciones deben discutirse a fondo por su efecto en educación, salud, niñez y seguridad.",
-      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+      "texto": "Anunció el voto a favor de la cuestión previa del grupo legislativo Raíces: dijo que el presupuesto se aprobó de madrugada, sobre un dictamen enviado al Pleno 15 minutos antes, y que las objeciones deben discutirse a fondo por su efecto en educación, salud, niñez y seguridad."
     }
   ],
   "pendientes": [
