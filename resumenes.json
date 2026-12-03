@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T15:24:50-06:00",
+  "actualizado": "2026-12-03T15:29:49-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -961,6 +961,12 @@
       "hora": "2026-12-03T15:23:00-06:00",
       "tipo": "nota",
       "texto": "Termina la lectura del escrito de objeciones al Decreto 32-2026 de un diputado por Quiché. El escrito señala que Quiché, con 86.4% de pobreza, recibe 502 quetzales por habitante menos que el promedio nacional, y que el último párrafo del artículo 19 permite reorientar los Q107 millones asignados a la reparación de comunidades afectadas por la hidroeléctrica Chixoy. Pide que cada objeción se someta a votación por separado y que el decreto no se remita al Organismo Ejecutivo si el Pleno acepta una o más objeciones. A continuación comienza la lectura de otro escrito de objeciones y observaciones al Decreto 32-2026."
+    },
+    {
+      "id": "e92",
+      "hora": "2026-12-03T15:28:00-06:00",
+      "tipo": "nota",
+      "texto": "Continúa la lectura de un escrito de objeciones y observaciones al Decreto 32-2026. El escrito analiza los artículos 11 y 15 sobre anticipos de recursos, registro de compromisos y transferencias a organizaciones no gubernamentales, la concordancia del artículo 15 con las asignaciones del artículo 28, y una excepción al último párrafo del artículo 61 de la Ley Orgánica del Presupuesto. También se refiere a las reglas de reprogramación de obras de los Consejos Departamentales de Desarrollo y a los proyectos de agua potable y saneamiento."
     }
   ],
   "pendientes": [
