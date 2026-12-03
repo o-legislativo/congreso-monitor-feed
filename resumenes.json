@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T11:02:48-06:00",
+  "actualizado": "2026-12-03T11:04:41-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -13,8 +13,8 @@
     "puntos_oficiales": 12,
     "fuente": "https://x.com/CongresoGuate/status/2127844501121360346"
   },
-  "punto_actual": "p2",
-  "inicio_punto": "2026-12-03T11:02:00-06:00",
+  "punto_actual": "p3",
+  "inicio_punto": "2026-12-03T11:03:00-06:00",
   "agenda_modificada": null,
   "agenda": [
     {
@@ -30,7 +30,7 @@
       "tipo": "otro",
       "iniciativa": null,
       "etapa": null,
-      "estado": "en_discusion",
+      "estado": "conocido",
       "titulo": "Despacho calificado."
     },
     {
@@ -38,7 +38,7 @@
       "tipo": "iniciativa",
       "iniciativa": "6824",
       "etapa": "presentación al Pleno",
-      "estado": "pendiente",
+      "estado": "en_discusion",
       "titulo": "Iniciativa que dispone aprobar Ley de Remesa Justa para Nuestros Migrantes."
     },
     {
@@ -308,6 +308,22 @@
       "tipo": "debate",
       "punto": "p2",
       "texto": "Punto 2: despacho calificado.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e12",
+      "hora": "2026-12-03T11:02:00-06:00",
+      "tipo": "nota",
+      "punto": "p2",
+      "texto": "La Secretaría informa que no hay despacho calificado para la presente sesión.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e13",
+      "hora": "2026-12-03T11:03:00-06:00",
+      "tipo": "debate",
+      "punto": "p3",
+      "texto": "Punto 3a: presentación al Pleno de la iniciativa 6824, Ley de Remesa Justa para Nuestros Migrantes. La Secretaría da lectura a la exposición de motivos: las remesas pagadas en quetzales deberían liquidarse con el tipo de cambio de referencia del Banco de Guatemala, sin diferenciales cambiarios a favor de la entidad pagadora.",
       "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
     }
   ]
