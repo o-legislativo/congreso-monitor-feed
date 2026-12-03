@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-02T16:15:39-06:00",
+  "actualizado": "2026-12-03T09:50:10-06:00",
   "sesiones": [
     {
       "nombre": "4a. sesión extraordinaria",
@@ -8,7 +8,7 @@
       "hora": "10:00",
       "orden_del_dia_pdf": "https://x.com/CongresoGuate/status/2127844501121360346/photo/1",
       "puntos_oficiales": 12,
-      "transmision": "",
+      "transmision": "https://x.com/CongresoGuate/status/2128512082156879872",
       "fuente": "https://x.com/CongresoGuate/status/2127844501121360346",
       "agenda": [
         {
@@ -247,7 +247,7 @@
   ],
   "pendientes": [
     "Punto 3 de la 5a. sesión extraordinaria ('Iniciativas de ley.') viene sin incisos ni números en el orden del día; se registró como tipo 'otro'. Si el Pleno agrega iniciativas (presentación al Pleno) hay que actualizar. Fuente: https://x.com/CongresoGuate/status/2127844501121360346",
-    "Transmisión aún no anunciada para la 4a. ni la 5a. sesión extraordinaria (transmision vacía).",
+    "Transmisión aún no anunciada para la 5a. sesión extraordinaria (transmision vacía). La de la 4a. se anunció en https://x.com/CongresoGuate/status/2128512082156879872 (EnVivo por la multiplataforma informativa del Congreso, desde las 10:00).",
     "Órdenes del día transcritos desde las imágenes del post oficial de @CongresoGuate (sin OCR); confirmar números de iniciativa si se publica el PDF oficial. Fuente: https://x.com/CongresoGuate/status/2127844501121360346"
   ]
 }
