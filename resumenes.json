@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T11:20:52-06:00",
+  "actualizado": "2026-12-03T11:22:05-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -431,6 +431,33 @@
       "tipo": "nota",
       "punto": "p6",
       "texto": "Tras una intervención a favor y otra en contra, la Presidencia invoca un artículo de la Ley Orgánica, que el audio no permite precisar, y llama a votación. El audio de este momento es confuso.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e25",
+      "hora": "2026-12-03T11:21:00-06:00",
+      "tipo": "votacion",
+      "punto": "p6",
+      "votos": {
+        "favor": 92,
+        "contra": 30,
+        "ausentes": 38
+      },
+      "resultado": "aprobado",
+      "texto": "Se aprueba limitar a cinco minutos el uso de la palabra para la discusión de todo el asunto.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e26",
+      "hora": "2026-12-03T11:21:00-06:00",
+      "tipo": "intervencion",
+      "punto": "p6",
+      "orador": {
+        "nombre": "Raúl Amilcar Barrera Robles",
+        "bancada": "INDEPENDIENTE",
+        "postura": "neutral"
+      },
+      "texto": "Aclaró que las cuestiones previas son un asunto privilegiado y que, según la Ley Orgánica, la limitación de tiempo debería regir solo para discutir la cuestión previa, porque el conocimiento de las objeciones tiene su propio trámite.",
       "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
     }
   ]
