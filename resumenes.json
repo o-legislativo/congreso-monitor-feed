@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T11:11:42-06:00",
+  "actualizado": "2026-12-03T11:13:24-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -372,6 +372,17 @@
       "tipo": "debate",
       "punto": "p6",
       "texto": "Punto 4: conocimiento y discusión de las objeciones y observaciones presentadas en contra del Decreto 32-2026, Ley del Presupuesto General de Ingresos y Egresos del Estado para 2027. La Secretaría da lectura a una cuestión previa que pide discutir y votar individualmente cada objeción y observación.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e20",
+      "hora": "2026-12-03T11:12:00-06:00",
+      "tipo": "mocion",
+      "punto": "p6",
+      "orador": {
+        "nombre": "Elena Motta"
+      },
+      "texto": "Cuestión previa para que cada objeción y observación al Decreto 32-2026 se conozca, discuta y vote de forma individual e independiente, invocando la Ley Orgánica del Organismo Legislativo y el precedente legislativo 2-2017.",
       "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
     }
   ]
