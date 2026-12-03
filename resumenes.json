@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T11:32:40-06:00",
+  "actualizado": "2026-12-03T11:37:58-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -497,6 +497,19 @@
         "postura": "a_favor"
       },
       "texto": "En nombre de la bancada Semilla apoyó la cuestión previa para discutir y votar cada objeción por separado; criticó el presupuesto aprobado de más de Q172 mil millones y dijo que más de Q3 mil millones se destinan a ONG cuestionadas en lugar de atender la desnutrición crónica.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e30",
+      "hora": "2026-12-03T11:36:00-06:00",
+      "tipo": "intervencion",
+      "punto": "p6",
+      "orador": {
+        "nombre": "Andrea María Reyes Zeceña",
+        "bancada": "INDEPENDIENTE",
+        "postura": "a_favor"
+      },
+      "texto": "Anunció el voto a favor de la cuestión previa del grupo legislativo Raíces: dijo que el presupuesto se aprobó de madrugada, sobre un dictamen enviado al Pleno 15 minutos antes, y que las objeciones deben discutirse a fondo por su efecto en educación, salud, niñez y seguridad.",
       "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
     }
   ],
