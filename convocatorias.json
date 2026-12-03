@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-03T11:40:43-06:00",
+  "actualizado": "2026-12-03T17:18:09-06:00",
   "sesiones": [
     {
       "nombre": "4a. sesión extraordinaria",
@@ -11,6 +11,11 @@
       "transmision": "https://x.com/i/broadcasts/2evZYAvnpQBJKL",
       "fuente": "https://x.com/CongresoGuate/status/2127844501121360346",
       "agenda": [
+        {
+          "tipo": "otro",
+          "titulo": "Aprobación del orden del día.",
+          "agregado": true
+        },
         {
           "tipo": "otro",
           "titulo": "Aprobación de actas de sesiones anteriores.",
@@ -173,6 +178,11 @@
       "transmision": "",
       "fuente": "https://x.com/CongresoGuate/status/2127844501121360346",
       "agenda": [
+        {
+          "tipo": "otro",
+          "titulo": "Aprobación del orden del día.",
+          "agregado": true
+        },
         {
           "tipo": "otro",
           "titulo": "Aprobación del acta de la sesión anterior.",
