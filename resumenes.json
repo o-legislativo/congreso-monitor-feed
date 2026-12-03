@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T11:04:41-06:00",
+  "actualizado": "2026-12-03T11:06:29-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -13,8 +13,8 @@
     "puntos_oficiales": 12,
     "fuente": "https://x.com/CongresoGuate/status/2127844501121360346"
   },
-  "punto_actual": "p3",
-  "inicio_punto": "2026-12-03T11:03:00-06:00",
+  "punto_actual": "p4",
+  "inicio_punto": "2026-12-03T11:04:00-06:00",
   "agenda_modificada": null,
   "agenda": [
     {
@@ -38,7 +38,7 @@
       "tipo": "iniciativa",
       "iniciativa": "6824",
       "etapa": "presentación al Pleno",
-      "estado": "en_discusion",
+      "estado": "conocido",
       "titulo": "Iniciativa que dispone aprobar Ley de Remesa Justa para Nuestros Migrantes."
     },
     {
@@ -46,7 +46,7 @@
       "tipo": "iniciativa",
       "iniciativa": "6825",
       "etapa": "presentación al Pleno",
-      "estado": "pendiente",
+      "estado": "en_discusion",
       "titulo": "Iniciativa que dispone aprobar Ley del Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente."
     },
     {
@@ -324,6 +324,22 @@
       "tipo": "debate",
       "punto": "p3",
       "texto": "Punto 3a: presentación al Pleno de la iniciativa 6824, Ley de Remesa Justa para Nuestros Migrantes. La Secretaría da lectura a la exposición de motivos: las remesas pagadas en quetzales deberían liquidarse con el tipo de cambio de referencia del Banco de Guatemala, sin diferenciales cambiarios a favor de la entidad pagadora.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e14",
+      "hora": "2026-12-03T11:04:00-06:00",
+      "tipo": "nota",
+      "punto": "p3",
+      "texto": "Trámite de la iniciativa 6824: pasa a la Comisión de Finanzas Públicas y Moneda para su estudio y dictamen.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e15",
+      "hora": "2026-12-03T11:05:00-06:00",
+      "tipo": "debate",
+      "punto": "p4",
+      "texto": "Punto 3b: presentación al Pleno de la iniciativa 6825, Ley del Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente. La exposición de motivos plantea una plataforma nacional interoperable de videovigilancia pública y privada, con supervisión humana del uso de inteligencia artificial.",
       "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
     }
   ]
