@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T14:28:38-06:00",
+  "actualizado": "2026-12-03T14:32:10-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -810,13 +810,19 @@
       "id": "e66",
       "hora": "2026-12-03T14:27:00-06:00",
       "tipo": "nota",
-      "texto": "Termina la lectura de un escrito de objeción al Decreto 32-2026 que sostiene que la asignación del Ministerio de Gobernación es insuficiente para la seguridad del país y critica el aumento de las asignaciones a los Consejos Departamentales de Desarrollo. Pide que el decreto no continúe su trámite y se archive. La transcripción atribuye la firma a la diputada Ana Luz Guerrero de la Cruz; el nombre queda por confirmar."
+      "texto": "Termina la lectura de un escrito de objeción al Decreto 32-2026 que sostiene que la asignación del Ministerio de Gobernación es insuficiente para la seguridad del país y critica el aumento de las asignaciones a los Consejos Departamentales de Desarrollo. Pide que el decreto no continúe su trámite y se archive. El escrito está firmado por la diputada Alma Luz Guerrero De La Cruz."
     },
     {
       "id": "e67",
       "hora": "2026-12-03T14:28:00-06:00",
       "tipo": "nota",
       "texto": "La Secretaría comienza la lectura de otro escrito de objeciones y observaciones al Decreto 32-2026, con fundamento en el artículo 125 de la Ley Orgánica del Organismo Legislativo."
+    },
+    {
+      "id": "e68",
+      "hora": "2026-12-03T14:31:00-06:00",
+      "tipo": "nota",
+      "texto": "Continúa la lectura de un escrito de objeción al Decreto 32-2026 sobre el sector salud. Sostiene que la reducción del techo presupuestario del Ministerio de Salud Pública y Asistencia Social, de Q2,132.7 millones respecto de la propuesta del Ejecutivo, limita la cobertura sanitaria en 2027, y que el aumento de otras asignaciones se hizo sin fuente de financiamiento."
     }
   ],
   "pendientes": [
