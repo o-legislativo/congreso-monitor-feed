@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T11:01:01-06:00",
+  "actualizado": "2026-12-03T11:02:48-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -13,8 +13,8 @@
     "puntos_oficiales": 12,
     "fuente": "https://x.com/CongresoGuate/status/2127844501121360346"
   },
-  "punto_actual": "p1",
-  "inicio_punto": "2026-12-03T11:00:00-06:00",
+  "punto_actual": "p2",
+  "inicio_punto": "2026-12-03T11:02:00-06:00",
   "agenda_modificada": null,
   "agenda": [
     {
@@ -22,7 +22,7 @@
       "tipo": "otro",
       "iniciativa": null,
       "etapa": null,
-      "estado": "en_discusion",
+      "estado": "aprobado",
       "titulo": "Aprobación de actas de sesiones anteriores."
     },
     {
@@ -30,7 +30,7 @@
       "tipo": "otro",
       "iniciativa": null,
       "etapa": null,
-      "estado": "pendiente",
+      "estado": "en_discusion",
       "titulo": "Despacho calificado."
     },
     {
@@ -286,6 +286,28 @@
       "tipo": "debate",
       "punto": "p1",
       "texto": "Punto 1: aprobación de actas de sesiones anteriores; la Secretaría indica que fueron distribuidas con anticipación (los números de sesión no se entienden con claridad en el audio). Se abre la votación.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e10",
+      "hora": "2026-12-03T11:01:00-06:00",
+      "tipo": "votacion",
+      "punto": "p1",
+      "votos": {
+        "favor": 82,
+        "contra": 33,
+        "ausentes": 45
+      },
+      "resultado": "aprobado",
+      "texto": "Se aprueban las actas de sesiones anteriores.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e11",
+      "hora": "2026-12-03T11:02:00-06:00",
+      "tipo": "debate",
+      "punto": "p2",
+      "texto": "Punto 2: despacho calificado.",
       "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
     }
   ]
