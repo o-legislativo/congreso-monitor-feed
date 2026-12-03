@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T10:57:33-06:00",
+  "actualizado": "2026-12-03T10:59:13-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -245,6 +245,26 @@
         "bancada": "WINAQ-URNG-MAIZ"
       },
       "texto": "Propuesta de modificación del orden del día: incluir la iniciativa 6694 (pensiones del IGSS) después del punto 4, de objeciones al presupuesto. Se abre la votación.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e6",
+      "hora": "2026-12-03T10:58:00-06:00",
+      "tipo": "votacion",
+      "votos": {
+        "favor": 54,
+        "contra": 57,
+        "ausentes": 49
+      },
+      "resultado": "no_aprobado",
+      "texto": "Se rechaza la propuesta de modificar el orden del día para incluir la iniciativa 6694.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e7",
+      "hora": "2026-12-03T10:58:00-06:00",
+      "tipo": "nota",
+      "texto": "Se abre la votación del orden del día.",
       "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
     }
   ]
