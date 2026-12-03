@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T15:00:10-06:00",
+  "actualizado": "2026-12-03T15:05:27-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -895,6 +895,18 @@
       "hora": "2026-12-03T14:59:00-06:00",
       "tipo": "nota",
       "texto": "Continúa la lectura del escrito de objeciones y alteraciones presentado por los diputados Mynor Francisco Rivera Salazar (UNE) y Ervin Adim Maldonado Molina (Independiente). El escrito sostiene que los proyectos financiados con aportes extraordinarios deben cumplir con la programación, la planificación y la publicación en Guatecompras, y cita las atribuciones del Congreso sobre el presupuesto previstas en la Constitución."
+    },
+    {
+      "id": "e81",
+      "hora": "2026-12-03T15:02:00-06:00",
+      "tipo": "nota",
+      "texto": "Termina la lectura del escrito de objeciones y observaciones al Decreto 32-2026 firmado por el diputado Byron Alesky Obregón Castañeda. El escrito cuestiona la reducción de la asignación del Ministerio de Educación en más de Q1,760 millones respecto de la propuesta del Ejecutivo, la ampliación del financiamiento extraordinario de los Consejos Departamentales de Desarrollo y la supresión de la asignación para el Fondo para la Adquisición de Primera Vivienda (FAPRIVI). Pide que el Pleno acepte las objeciones y que el decreto no se remita al Organismo Ejecutivo y se archive."
+    },
+    {
+      "id": "e82",
+      "hora": "2026-12-03T15:03:00-06:00",
+      "tipo": "nota",
+      "texto": "Comienza la lectura de otro escrito de objeciones al Decreto 32-2026, dirigido al Presidente del Congreso. El escrito sostiene que el Ministerio de Ambiente y Recursos Naturales tuvo una disminución de 47.9% de su presupuesto, de Q367 millones en 2026 a Q244.19 millones, y advierte que la reducción afectaría la protección de las áreas protegidas y el combate de los incendios forestales."
     }
   ],
   "pendientes": [
