@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T10:55:57-06:00",
+  "actualizado": "2026-12-03T10:57:33-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -234,6 +234,17 @@
         "postura": "en_contra"
       },
       "texto": "Lamentó que la Comisión Permanente no incluyera la iniciativa 6694 (incremento y dignificación de las pensiones del IGSS y cumplimiento del aporte estatal) y propuso agregarla al orden del día, por justicia social hacia los sectores más vulnerables.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e5",
+      "hora": "2026-12-03T10:56:00-06:00",
+      "tipo": "mocion",
+      "orador": {
+        "nombre": "Sonia Marina Gutierrez Raguay",
+        "bancada": "WINAQ-URNG-MAIZ"
+      },
+      "texto": "Propuesta de modificación del orden del día: incluir la iniciativa 6694 (pensiones del IGSS) después del punto 4, de objeciones al presupuesto. Se abre la votación.",
       "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
     }
   ]
