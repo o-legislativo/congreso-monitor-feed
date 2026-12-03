@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T10:52:59-06:00",
+  "actualizado": "2026-12-03T10:55:57-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -215,6 +215,25 @@
       "hora": "2026-12-03T10:51:00-06:00",
       "tipo": "nota",
       "texto": "Un secretario de Junta Directiva, sin nombre en pantalla, da lectura al proyecto de orden del día: objeciones al Decreto 32-2026 (Presupuesto 2027), iniciativas en primera, segunda y tercera lectura, y elecciones.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e3",
+      "hora": "2026-12-03T10:53:00-06:00",
+      "tipo": "debate",
+      "texto": "Se somete a discusión el proyecto de orden del día leído por la Secretaría.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e4",
+      "hora": "2026-12-03T10:54:00-06:00",
+      "tipo": "intervencion",
+      "orador": {
+        "nombre": "Sonia Marina Gutierrez Raguay",
+        "bancada": "WINAQ-URNG-MAIZ",
+        "postura": "en_contra"
+      },
+      "texto": "Lamentó que la Comisión Permanente no incluyera la iniciativa 6694 (incremento y dignificación de las pensiones del IGSS y cumplimiento del aporte estatal) y propuso agregarla al orden del día, por justicia social hacia los sectores más vulnerables.",
       "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
     }
   ]
