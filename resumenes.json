@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T10:50:27-06:00",
+  "actualizado": "2026-12-03T10:52:59-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
     "hora": "10:00",
-    "estado": "programada",
-    "inicio": null,
+    "estado": "en_curso",
+    "inicio": "2026-12-03T10:50:00-06:00",
     "fin": null,
     "transmision": "https://x.com/CongresoGuate/status/2128532219849310689",
     "orden_del_dia_pdf": "https://x.com/CongresoGuate/status/2127844501121360346/photo/1",
@@ -202,5 +202,20 @@
       "titulo": "Mociones y proposiciones."
     }
   ],
-  "eventos": []
+  "eventos": [
+    {
+      "id": "e1",
+      "hora": "2026-12-03T10:50:00-06:00",
+      "tipo": "inicio",
+      "texto": "Inicia la transmisión de la 4a. sesión extraordinaria del Pleno. Al conectarse, la sesión ya estaba abierta; la hora exacta de apertura no se captó en la transmisión.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    },
+    {
+      "id": "e2",
+      "hora": "2026-12-03T10:51:00-06:00",
+      "tipo": "nota",
+      "texto": "Un secretario de Junta Directiva, sin nombre en pantalla, da lectura al proyecto de orden del día: objeciones al Decreto 32-2026 (Presupuesto 2027), iniciativas en primera, segunda y tercera lectura, y elecciones.",
+      "fuente": "https://x.com/CongresoGuate/status/2128532219849310689"
+    }
+  ]
 }
