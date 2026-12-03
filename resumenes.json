@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T12:30:03-06:00",
+  "actualizado": "2026-12-03T12:42:54-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -644,6 +644,18 @@
       "tipo": "nota",
       "punto": "p6",
       "texto": "Termina la lectura del primer escrito de objeción, presentado por el diputado José Carlos Sanabria Arias: pide archivar el Decreto 32-2026 y devolverlo a la Comisión de Finanzas Públicas y Moneda para que el punto objetado se dictamine conforme a la Constitución. Comienza la lectura de un segundo escrito, que compara las asignaciones de salud y educación (Educación: Q26,137.5 millones frente a Q27,898 millones de la iniciativa)."
+    },
+    {
+      "id": "e42",
+      "hora": "2026-12-03T1234-06:00",
+      "tipo": "nota",
+      "texto": "Termina la lectura del segundo escrito de objeción, también firmado por el diputado José Carlos Sanabria Arias (Semilla). Objeta la incorporación de nuevas ONG sin relación verificable con los servicios ni con las partidas que deberán readecuarse, y cuestiona recortes a SEGEPLAN y a ambiente frente a la iniciativa 6841; pide que se ponga en conocimiento de la Junta Directiva y el Pleno."
+    },
+    {
+      "id": "e43",
+      "hora": "2026-12-03T1242-06:00",
+      "tipo": "nota",
+      "texto": "La Secretaría lee un tercer escrito de objeción. Sostiene que el Decreto 32-2026 reduce en tres cuartas partes, frente a la iniciativa 6849, los recursos de las dependencias públicas que atienden a los pueblos indígenas, incluida la Dirección General de Educación Bilingüe Intercultural, y que eleva el aporte a los consejos departamentales de desarrollo. La lectura continúa."
     }
   ],
   "pendientes": [
