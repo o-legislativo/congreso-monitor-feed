@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T14:14:31-06:00",
+  "actualizado": "2026-12-03T14:18:09-06:00",
   "sesion": {
     "nombre": "4a. sesión extraordinaria",
     "fecha": "2026-12-03",
@@ -775,6 +775,18 @@
       "hora": "2026-12-03T14:14:00-06:00",
       "tipo": "nota",
       "texto": "La Secretaría llega a la parte final del escrito de objeción sobre el Ministerio de Salud Pública y Asistencia Social. El escrito pide que se tengan por presentadas las observaciones y objeciones al Decreto 32-2026, que el Pleno las conozca y las acepte, y que el decreto no sea remitido al Organismo Ejecutivo para su sanción y se ordene su archivo."
+    },
+    {
+      "id": "e61",
+      "hora": "2026-12-03T14:16:00-06:00",
+      "tipo": "nota",
+      "texto": "Termina la lectura del escrito de objeción sobre el Ministerio de Salud Pública y Asistencia Social, firmado por la diputada Brenda Marleny Mejía López (Independiente). Pide que el Pleno acepte las objeciones, que el Decreto 32-2026 no se remita al Organismo Ejecutivo y que se ordene su archivo mediante acuerdo legislativo."
+    },
+    {
+      "id": "e62",
+      "hora": "2026-12-03T14:17:00-06:00",
+      "tipo": "nota",
+      "texto": "La Secretaría comienza la lectura de otro escrito de objeción al Decreto 32-2026, que se refiere al efecto de la reducción de asignaciones en educación, gobernación, comunicaciones, infraestructura, vivienda y desarrollo social, y a partidas omitidas para adaptación climática, recuperación de bosques e innovación tecnológica."
     }
   ],
   "pendientes": [
