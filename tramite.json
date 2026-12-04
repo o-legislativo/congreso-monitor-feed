@@ -1,11 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-02T16:20:13-06:00",
+ "actualizado": "2026-12-04T07:55:00-06:00",
  "nuevas": [],
  "pasos": [],
  "pendientes": [
-  "Revisión del 2-dic-2026: la lista de iniciativas de congreso.gob.gt no muestra ninguna registrada desde el 1-dic-2026 (las más recientes son de noviembre). Se agregarán cuando aparezcan.",
-  "Las fichas de 6824, 6825, 6827, 6661, 6666, 6692 y 6690 (en la agenda de la 4a. sesión extraordinaria) no se encontraron en congreso.gob.gt; sus pasos se registrarán cuando estén publicadas.",
-  "La página de decretos no muestra decretos fechados desde el 1-dic-2026 (el más reciente es 31-2026, del 17-nov-2026)."
+  "Revisión del 4-dic-2026: congreso.gob.gt no muestra iniciativas registradas desde el 1-dic-2026 (la ficha más reciente es la de la iniciativa 6888, registrada el 17-11-2026). Se agregarán cuando aparezcan.",
+  "Iniciativas 6824, 6825 y 6827: según la transmisión de la 4a. sesión extraordinaria del 3-dic-2026, el Pleno las conoció y las trasladó a la Comisión de Finanzas Públicas y Moneda, a la Comisión de Asuntos de Seguridad Nacional y a la Comisión de Salud y Asistencia Social, respectivamente. congreso.gob.gt aún no publica sus fichas; el paso \"conocida\" se registrará cuando se confirme ahí.",
+  "Decreto 32-2026 (Ley del Presupuesto General de Ingresos y Egresos del Estado para el Ejercicio Fiscal 2027, iniciativa 6841): no aparece en la página de decretos y la ficha de la iniciativa 6841 muestra como último paso el dictamen de comisión del 24-11-2026. Los pasos decreto y envio_ejecutivo quedan pendientes hasta que se publique la ficha del decreto.",
+  "3-dic-2026: la votación nominal \"Aceptación de las objeciones y observaciones presentadas al Decreto 32-2026\" (https://www.congreso.gob.gt/detalle_de_votacion/51965/41410) registra 20 votos a favor y las objeciones no fueron aceptadas. Los escritos de objeción leídos en la sesión fueron presentados por diputados, no por el Organismo Ejecutivo, y la página no publica votos en contra; por eso no se registró un paso objeciones, objeciones_aceptadas ni objeciones_rechazadas.",
+  "Decretos 27-2026, 28-2026, 30-2026 y 31-2026: congreso.gob.gt indica fecha de publicación 1-dic-2026. Faltan la edición y la página del Diario de Centro América para registrar los pasos de sanción, publicación y vigencia."
  ]
 }
