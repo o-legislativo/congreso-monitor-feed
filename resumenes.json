@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-04T10:38:35-06:00",
+  "actualizado": "2026-12-04T12:56:23-06:00",
   "sesion": {
     "nombre": "5a. sesión extraordinaria",
     "fecha": "2026-12-04",
@@ -256,7 +256,8 @@
       "El acta de la sesión anterior quedó para una próxima reunión porque está en proceso de elaboración.",
       "La sesión se levantó a las 10:23 por falta de cuórum, al anunciarse la primera lectura de la ley de los derechos de los jubilados del Estado."
     ],
-    "titular": "El Pleno aprueba el orden del día y se levanta sin cuórum",
-    "nota": "El Pleno aprobó el orden del día de la 5a. sesión extraordinaria con 40 votos a favor, 11 en contra y 109 ausentes, y levantó la sesión a las 10:23 por falta de cuórum. La primera lectura de la ley de los derechos de los jubilados del Estado y los demás puntos de la agenda quedaron pendientes. El acta de la sesión anterior se discutirá en una próxima reunión, porque está en proceso de elaboración."
+    "titular": "El Congreso se queda sin quórum y no avanza ninguna ley",
+    "nota": "La sesión extraordinaria se levantó por falta de diputados: apenas 51 votaron el orden del día, lejos de los 81 que exige el quórum. Quedaron sin conocer todos los puntos de fondo, entre ellos la ley de los derechos de los jubilados del Estado y la elección de magistrados de la Corte de Apelaciones.",
+    "motivo": "falta_quorum"
   }
 }
