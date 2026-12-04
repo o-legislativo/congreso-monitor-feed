@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-04T12:56:23-06:00",
+  "actualizado": "2026-12-04T15:59:47-06:00",
   "sesion": {
     "nombre": "5a. sesión extraordinaria",
     "fecha": "2026-12-04",
@@ -23,7 +23,8 @@
       "iniciativa": null,
       "etapa": null,
       "estado": "aprobado",
-      "titulo": "Aprobación del orden del día."
+      "titulo": "Aprobación del orden del día.",
+      "corto": "Aprobación del orden del día"
     },
     {
       "id": "p2",
@@ -31,7 +32,8 @@
       "iniciativa": null,
       "etapa": null,
       "estado": "pospuesto",
-      "titulo": "Aprobación del acta de la sesión anterior."
+      "titulo": "Aprobación del acta de la sesión anterior.",
+      "corto": "Aprobación del acta"
     },
     {
       "id": "p3",
@@ -39,7 +41,8 @@
       "iniciativa": null,
       "etapa": null,
       "estado": "conocido",
-      "titulo": "Despacho calificado."
+      "titulo": "Despacho calificado.",
+      "corto": "Despacho calificado"
     },
     {
       "id": "p4",
@@ -47,7 +50,8 @@
       "iniciativa": null,
       "etapa": null,
       "estado": "conocido",
-      "titulo": "Iniciativas de ley."
+      "titulo": "Iniciativas de ley.",
+      "corto": "Iniciativas de ley"
     },
     {
       "id": "p5",
@@ -55,7 +59,8 @@
       "iniciativa": "6775",
       "etapa": "segunda lectura",
       "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar Ley para el Fomento de la Donación de Alimentos."
+      "titulo": "Proyecto de decreto que dispone aprobar Ley para el Fomento de la Donación de Alimentos.",
+      "corto": "Ley de donación de alimentos"
     },
     {
       "id": "p6",
@@ -63,7 +68,8 @@
       "iniciativa": "6758",
       "etapa": "segunda lectura",
       "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar Ley de Inembargabilidad de la Pensión Social (Programas Sociales)."
+      "titulo": "Proyecto de decreto que dispone aprobar Ley de Inembargabilidad de la Pensión Social (Programas Sociales).",
+      "corto": "Inembargabilidad de la pensión social"
     },
     {
       "id": "p7",
@@ -71,7 +77,8 @@
       "iniciativa": "5837",
       "etapa": "segunda lectura",
       "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar Ley de Fomento al Empleo de Personas Mayores de 50 años."
+      "titulo": "Proyecto de decreto que dispone aprobar Ley de Fomento al Empleo de Personas Mayores de 50 años.",
+      "corto": "Empleo para mayores de 50 años"
     },
     {
       "id": "p8",
@@ -79,7 +86,8 @@
       "iniciativa": "6746",
       "etapa": "segunda lectura",
       "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar Ley para la Prevención y Sanción de Comunicaciones Ilícitas en Centros de Privación de Libertad."
+      "titulo": "Proyecto de decreto que dispone aprobar Ley para la Prevención y Sanción de Comunicaciones Ilícitas en Centros de Privación de Libertad.",
+      "corto": "Comunicaciones ilícitas en cárceles"
     },
     {
       "id": "p9",
@@ -87,7 +95,8 @@
       "iniciativa": "6661",
       "etapa": "segunda lectura",
       "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales)."
+      "titulo": "Proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales).",
+      "corto": "Derechos de los jubilados del Estado"
     },
     {
       "id": "p10",
@@ -95,7 +104,8 @@
       "iniciativa": "6666",
       "etapa": "segunda lectura",
       "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales)."
+      "titulo": "Proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales).",
+      "corto": "Derechos de los jubilados del Estado"
     },
     {
       "id": "p11",
@@ -103,7 +113,8 @@
       "iniciativa": "6692",
       "etapa": "segunda lectura",
       "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales)."
+      "titulo": "Proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales).",
+      "corto": "Derechos de los jubilados del Estado"
     },
     {
       "id": "p12",
@@ -111,7 +122,8 @@
       "iniciativa": "6508",
       "etapa": "segunda lectura",
       "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar Ley del Sistema Nacional de Guarderías para el Cuidado Infantil de Madres Trabajadoras."
+      "titulo": "Proyecto de decreto que dispone aprobar Ley del Sistema Nacional de Guarderías para el Cuidado Infantil de Madres Trabajadoras.",
+      "corto": "Sistema Nacional de Guarderías"
     },
     {
       "id": "p13",
@@ -119,7 +131,8 @@
       "iniciativa": "6502",
       "etapa": "tercera lectura por artículos y redacción final",
       "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar Ley de Protección del Menor y sus Relaciones Paterno-Filiales."
+      "titulo": "Proyecto de decreto que dispone aprobar Ley de Protección del Menor y sus Relaciones Paterno-Filiales.",
+      "corto": "Ley de Protección del Menor"
     },
     {
       "id": "p14",
@@ -127,7 +140,8 @@
       "iniciativa": "6565",
       "etapa": "tercera lectura por artículos y redacción final",
       "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar reformas al Decreto Número 63-88 del Congreso de la República, Ley de Clases Pasivas Civiles del Estado."
+      "titulo": "Proyecto de decreto que dispone aprobar reformas al Decreto Número 63-88 del Congreso de la República, Ley de Clases Pasivas Civiles del Estado.",
+      "corto": "Reformas a la Ley de Clases Pasivas"
     },
     {
       "id": "p15",
@@ -135,7 +149,8 @@
       "iniciativa": "6833",
       "etapa": "tercera lectura por artículos y redacción final",
       "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar Ley Temporal para el Nombramiento de Maestros Catalogados que Ejerzan Actividades de Docencia por Contrato con Cargo a los Renglones de Gasto 021 \"Personal Supernumerario\" o 022 \"Personal por Contrato al Renglón Presupuestario 011 \"Personal Permanente\" del Ministerio de Educación."
+      "titulo": "Proyecto de decreto que dispone aprobar Ley Temporal para el Nombramiento de Maestros Catalogados que Ejerzan Actividades de Docencia por Contrato con Cargo a los Renglones de Gasto 021 \"Personal Supernumerario\" o 022 \"Personal por Contrato al Renglón Presupuestario 011 \"Personal Permanente\" del Ministerio de Educación.",
+      "corto": "Nombramiento de maestros por contrato"
     },
     {
       "id": "p16",
@@ -143,7 +158,8 @@
       "iniciativa": null,
       "etapa": null,
       "estado": "pendiente",
-      "titulo": "Elección de dos magistrados titulares de la Corte de Apelaciones y Otros Tribunales Colegiados de Igual Categoría, para completar el período constitucional 2024-2029."
+      "titulo": "Elección de dos magistrados titulares de la Corte de Apelaciones y Otros Tribunales Colegiados de Igual Categoría, para completar el período constitucional 2024-2029.",
+      "corto": "Elección de magistrados de Apelaciones"
     },
     {
       "id": "p17",
@@ -151,7 +167,8 @@
       "iniciativa": null,
       "etapa": null,
       "estado": "pendiente",
-      "titulo": "Elección del Secretario Ejecutivo y Subsecretario Ejecutivo del Consejo Nacional de Atención al Migrante de Guatemala -CONAMIGUA-."
+      "titulo": "Elección del Secretario Ejecutivo y Subsecretario Ejecutivo del Consejo Nacional de Atención al Migrante de Guatemala -CONAMIGUA-.",
+      "corto": "Elección de autoridades de CONAMIGUA"
     },
     {
       "id": "p18",
@@ -159,7 +176,8 @@
       "iniciativa": null,
       "etapa": null,
       "estado": "pendiente",
-      "titulo": "Elección del diputado representante del Congreso de la República ante el Consejo Nacional de Atención al Migrante de Guatemala -CONAMIGUA-."
+      "titulo": "Elección del diputado representante del Congreso de la República ante el Consejo Nacional de Atención al Migrante de Guatemala -CONAMIGUA-.",
+      "corto": "Representante del Congreso ante CONAMIGUA"
     },
     {
       "id": "p19",
@@ -167,7 +185,8 @@
       "iniciativa": null,
       "etapa": null,
       "estado": "pendiente",
-      "titulo": "Mociones y proposiciones."
+      "titulo": "Mociones y proposiciones.",
+      "corto": "Mociones y proposiciones"
     }
   ],
   "eventos": [
@@ -181,7 +200,8 @@
       "id": "e2",
       "hora": "2026-12-04T10:15:00-06:00",
       "tipo": "nota",
-      "texto": "La Secretaría da lectura al orden del día. La Presidencia indica que el orden del día leído por la Secretaría está actualizado, porque en la sesión anterior no se conocieron tres trámites, y lo somete a discusión."
+      "texto": "La Secretaría da lectura al orden del día. La Presidencia indica que el orden del día leído por la Secretaría está actualizado, porque en la sesión anterior no se conocieron tres trámites, y lo somete a discusión.",
+      "punto": "p1"
     },
     {
       "id": "e3",
@@ -193,13 +213,15 @@
         "bancada": "VOS",
         "postura": "a_favor"
       },
-      "texto": "Propuso incluir en el orden del día la iniciativa 6694, relativa a las pensiones del Instituto Guatemalteco de Seguridad Social, para su segunda lectura. Señaló que la iniciativa cuenta con dictamen favorable y que ya fue aprobada en primera lectura."
+      "texto": "Propuso incluir en el orden del día la iniciativa 6694, relativa a las pensiones del Instituto Guatemalteco de Seguridad Social, para su segunda lectura. Señaló que la iniciativa cuenta con dictamen favorable y que ya fue aprobada en primera lectura.",
+      "punto": "p1"
     },
     {
       "id": "e4",
       "hora": "2026-12-04T10:20:00-06:00",
       "tipo": "nota",
-      "texto": "En respuesta a la propuesta, se indica que para modificar el orden del día se requieren 81 votos y que no puede hacerse con un cuórum reducido por tratarse del período extraordinario, con referencia al artículo 75 de la Ley Orgánica del Organismo Legislativo. La propuesta no se sometió a votación."
+      "texto": "En respuesta a la propuesta, se indica que para modificar el orden del día se requieren 81 votos y que no puede hacerse con un cuórum reducido por tratarse del período extraordinario, con referencia al artículo 75 de la Ley Orgánica del Organismo Legislativo. La propuesta no se sometió a votación.",
+      "punto": "p1"
     },
     {
       "id": "e5",
@@ -218,19 +240,22 @@
       "id": "e6",
       "hora": "2026-12-04T10:22:00-06:00",
       "tipo": "nota",
-      "texto": "Punto primero del orden del día, aprobación del acta de la sesión anterior: la Secretaría informa que el acta está en proceso de elaboración, por lo que se discutirá en una próxima reunión."
+      "texto": "Punto primero del orden del día, aprobación del acta de la sesión anterior: la Secretaría informa que el acta está en proceso de elaboración, por lo que se discutirá en una próxima reunión.",
+      "punto": "p2"
     },
     {
       "id": "e7",
       "hora": "2026-12-04T10:22:00-06:00",
       "tipo": "nota",
-      "texto": "Punto segundo, despacho calificado, y punto tercero, iniciativas de ley: la Secretaría informa que no hay despacho calificado ni iniciativas de ley previstas para la presente sesión."
+      "texto": "Punto segundo, despacho calificado, y punto tercero, iniciativas de ley: la Secretaría informa que no hay despacho calificado ni iniciativas de ley previstas para la presente sesión.",
+      "punto": "p3"
     },
     {
       "id": "e8",
       "hora": "2026-12-04T10:23:00-06:00",
       "tipo": "nota",
-      "texto": "Punto cuarto, discusión en primera lectura del la ley que declara la inembargabilidad e imprescriptibilidad de los derechos de los jubilados del Estado (iniciativas 6661, 6666 y 6692): la Presidencia indica que para continuar se necesita la mayoría absoluta del total de diputados y pide a los jefes de bloque llamar a sus diputados."
+      "texto": "Punto cuarto, discusión en primera lectura del la ley que declara la inembargabilidad e imprescriptibilidad de los derechos de los jubilados del Estado (iniciativas 6661, 6666 y 6692): la Presidencia indica que para continuar se necesita la mayoría absoluta del total de diputados y pide a los jefes de bloque llamar a sus diputados.",
+      "punto": "p9"
     },
     {
       "id": "e9",
