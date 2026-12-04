@@ -1,20 +1,20 @@
 {
   "version": 2,
-  "actualizado": "2026-12-03T16:47:31-06:00",
+  "actualizado": "2026-12-03T18:17:19-06:00",
   "sesion": {
-    "nombre": "4a. sesión extraordinaria",
-    "fecha": "2026-12-03",
+    "nombre": "5a. sesión extraordinaria",
+    "fecha": "2026-12-04",
     "hora": "10:00",
-    "estado": "levantada",
-    "inicio": "2026-12-03T10:50:00-06:00",
-    "fin": "2026-12-03T15:42:00-06:00",
-    "transmision": "https://x.com/CongresoGuate/status/2128532219849310689",
-    "orden_del_dia_pdf": "https://x.com/CongresoGuate/status/2127844501121360346/photo/1",
-    "puntos_oficiales": 12,
+    "estado": "programada",
+    "inicio": null,
+    "fin": null,
+    "transmision": null,
+    "orden_del_dia_pdf": "https://x.com/CongresoGuate/status/2127844501121360346/photo/3",
+    "puntos_oficiales": 9,
     "fuente": "https://x.com/CongresoGuate/status/2127844501121360346"
   },
   "punto_actual": null,
-  "inicio_punto": "2026-12-03T11:10:00-06:00",
+  "inicio_punto": null,
   "agenda_modificada": null,
   "agenda": [
     {
@@ -22,196 +22,123 @@
       "tipo": "otro",
       "iniciativa": null,
       "etapa": null,
-      "estado": "aprobado",
-      "titulo": "Aprobación de actas de sesiones anteriores."
+      "estado": "pendiente",
+      "titulo": "Aprobación del orden del día."
     },
     {
       "id": "p2",
       "tipo": "otro",
       "iniciativa": null,
       "etapa": null,
-      "estado": "conocido",
-      "titulo": "Despacho calificado."
+      "estado": "pendiente",
+      "titulo": "Aprobación del acta de la sesión anterior."
     },
     {
       "id": "p3",
-      "tipo": "iniciativa",
-      "iniciativa": "6824",
-      "etapa": "presentación al Pleno",
-      "estado": "conocido",
-      "titulo": "Iniciativa que dispone aprobar Ley de Remesa Justa para Nuestros Migrantes.",
-      "comision": "Finanzas Públicas y Moneda"
+      "tipo": "otro",
+      "iniciativa": null,
+      "etapa": null,
+      "estado": "pendiente",
+      "titulo": "Despacho calificado."
     },
     {
       "id": "p4",
-      "tipo": "iniciativa",
-      "iniciativa": "6825",
-      "etapa": "presentación al Pleno",
-      "estado": "conocido",
-      "titulo": "Iniciativa que dispone aprobar Ley del Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente.",
-      "comision": "Asuntos de Seguridad Nacional"
+      "tipo": "otro",
+      "iniciativa": null,
+      "etapa": null,
+      "estado": "pendiente",
+      "titulo": "Iniciativas de ley."
     },
     {
       "id": "p5",
       "tipo": "iniciativa",
-      "iniciativa": "6827",
-      "etapa": "presentación al Pleno",
-      "estado": "conocido",
-      "titulo": "Iniciativa que dispone aprobar Ley de Derecho Universal a Cuidados Paliativos en Guatemala.",
-      "comision": "Salud y Asistencia Social"
+      "iniciativa": "6775",
+      "etapa": "segunda lectura",
+      "estado": "pendiente",
+      "titulo": "Proyecto de decreto que dispone aprobar Ley para el Fomento de la Donación de Alimentos."
     },
     {
       "id": "p6",
-      "tipo": "otro",
-      "iniciativa": null,
-      "etapa": null,
-      "estado": "no_aprobado",
-      "titulo": "Objeciones y observaciones al Decreto Número 32-2026, Ley del Presupuesto General de Ingresos y Egresos del Estado para el Ejercicio Fiscal Dos Mil Veintisiete."
-    },
-    {
-      "id": "m1",
-      "tipo": "mocion",
-      "padre": "p6",
-      "clase": "Moción de orden",
-      "titulo": "Modificar el orden del día para incluir la iniciativa 6694 (pensiones del IGSS) después del punto 4.",
-      "proponente": "Sonia Marina Gutierrez Raguay",
-      "hora": "2026-12-03T10:56:00-06:00",
-      "estado": "no_aprobado"
-    },
-    {
-      "id": "m2",
-      "tipo": "mocion",
-      "padre": "p6",
-      "clase": "Cuestión previa",
-      "titulo": "Que cada objeción y observación al Decreto 32-2026 se conozca, discuta y vote de forma individual e independiente.",
-      "proponente": "Elena Sofia Motta Kolleff",
-      "hora": "2026-12-03T11:12:00-06:00",
-      "estado": "no_aprobado"
-    },
-    {
-      "id": "m3",
-      "tipo": "mocion",
-      "padre": "p6",
-      "clase": "Moción",
-      "titulo": "Limitar a cinco minutos por diputado, y por una sola vez, el uso de la palabra en la discusión.",
-      "proponente": "Sergio Leonel Celis Navas",
-      "hora": "2026-12-03T11:19:00-06:00",
-      "estado": "aprobado"
+      "tipo": "iniciativa",
+      "iniciativa": "6758",
+      "etapa": "segunda lectura",
+      "estado": "pendiente",
+      "titulo": "Proyecto de decreto que dispone aprobar Ley de Inembargabilidad de la Pensión Social (Programas Sociales)."
     },
     {
       "id": "p7",
       "tipo": "iniciativa",
-      "iniciativa": "6661",
-      "etapa": "primera lectura",
+      "iniciativa": "5837",
+      "etapa": "segunda lectura",
       "estado": "pendiente",
-      "titulo": "Dictamen y proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales)."
+      "titulo": "Proyecto de decreto que dispone aprobar Ley de Fomento al Empleo de Personas Mayores de 50 años."
     },
     {
       "id": "p8",
       "tipo": "iniciativa",
-      "iniciativa": "6666",
-      "etapa": "primera lectura",
+      "iniciativa": "6746",
+      "etapa": "segunda lectura",
       "estado": "pendiente",
-      "titulo": "Dictamen y proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales)."
+      "titulo": "Proyecto de decreto que dispone aprobar Ley para la Prevención y Sanción de Comunicaciones Ilícitas en Centros de Privación de Libertad."
     },
     {
       "id": "p9",
       "tipo": "iniciativa",
-      "iniciativa": "6692",
-      "etapa": "primera lectura",
+      "iniciativa": "6661",
+      "etapa": "segunda lectura",
       "estado": "pendiente",
-      "titulo": "Dictamen y proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales)."
+      "titulo": "Proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales)."
     },
     {
       "id": "p10",
       "tipo": "iniciativa",
-      "iniciativa": "6690",
-      "etapa": "primera lectura",
+      "iniciativa": "6666",
+      "etapa": "segunda lectura",
       "estado": "pendiente",
-      "titulo": "Dictamen y proyecto de decreto que dispone aprobar Ley Temporal del Rescate Nacional del Deporte Federado guatemalteco."
+      "titulo": "Proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales)."
     },
     {
       "id": "p11",
       "tipo": "iniciativa",
-      "iniciativa": "6833",
+      "iniciativa": "6692",
       "etapa": "segunda lectura",
       "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar Ley Temporal para el Nombramiento de Maestros Catalogados que Ejerzan Actividades de Docencia por Contrato con Cargo a los Renglones de Gasto 021 \"Personal Supernumerario\" o 022 \"Personal por Contrato al Renglón Presupuestario 011 \"Personal Permanente\" del Ministerio de Educación."
+      "titulo": "Proyecto de decreto que dispone aprobar Ley que declara la Inembargabilidad e Imprescriptibilidad de los Derechos de los Jubilados del Estado (Ley del Salario Mínimo y de los Derechos Previsionales)."
     },
     {
       "id": "p12",
       "tipo": "iniciativa",
-      "iniciativa": "6558",
+      "iniciativa": "6508",
       "etapa": "segunda lectura",
       "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar reformas al Decreto Número 17-73 del Congreso de la República, Código Penal, y al Decreto Número 57-2008 del Congreso de la República, Ley de Acceso a la Información Pública, para la Transparencia en la Negociación Sindical."
+      "titulo": "Proyecto de decreto que dispone aprobar Ley del Sistema Nacional de Guarderías para el Cuidado Infantil de Madres Trabajadoras."
     },
     {
       "id": "p13",
       "tipo": "iniciativa",
-      "iniciativa": "6565",
-      "etapa": "segunda lectura",
+      "iniciativa": "6502",
+      "etapa": "tercera lectura por artículos y redacción final",
       "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar reformas al Decreto Número 63-88 del Congreso de la República, Ley de Clases Pasivas Civiles del Estado."
+      "titulo": "Proyecto de decreto que dispone aprobar Ley de Protección del Menor y sus Relaciones Paterno-Filiales."
     },
     {
       "id": "p14",
       "tipo": "iniciativa",
-      "iniciativa": "6708",
-      "etapa": "segunda lectura",
+      "iniciativa": "6565",
+      "etapa": "tercera lectura por artículos y redacción final",
       "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar reformas al Decreto Número 51-92 del Congreso de la República de Guatemala, Código Procesal Penal."
+      "titulo": "Proyecto de decreto que dispone aprobar reformas al Decreto Número 63-88 del Congreso de la República, Ley de Clases Pasivas Civiles del Estado."
     },
     {
       "id": "p15",
       "tipo": "iniciativa",
-      "iniciativa": "6556",
-      "etapa": "tercera lectura",
+      "iniciativa": "6833",
+      "etapa": "tercera lectura por artículos y redacción final",
       "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar Ley de Teletrabajo."
+      "titulo": "Proyecto de decreto que dispone aprobar Ley Temporal para el Nombramiento de Maestros Catalogados que Ejerzan Actividades de Docencia por Contrato con Cargo a los Renglones de Gasto 021 \"Personal Supernumerario\" o 022 \"Personal por Contrato al Renglón Presupuestario 011 \"Personal Permanente\" del Ministerio de Educación."
     },
     {
       "id": "p16",
-      "tipo": "iniciativa",
-      "iniciativa": "6745",
-      "etapa": "tercera lectura por artículos y redacción final",
-      "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone exonerar del Impuesto al Valor Agregado -IVA- a la Porción de las Primas Correspondientes a Seguros de Vida."
-    },
-    {
-      "id": "p17",
-      "tipo": "iniciativa",
-      "iniciativa": "6140",
-      "etapa": "discusión por artículos y redacción final",
-      "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar reformas a la Ley de Protección y Bienestar Animal, Decreto Número 5-2017 del Congreso de la República."
-    },
-    {
-      "id": "p18",
-      "tipo": "iniciativa",
-      "iniciativa": "6460",
-      "etapa": "discusión por artículos y redacción final",
-      "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar reformas a la Ley de Protección y Bienestar Animal, Decreto Número 5-2017 del Congreso de la República."
-    },
-    {
-      "id": "p19",
-      "tipo": "iniciativa",
-      "iniciativa": "6554",
-      "etapa": "discusión por artículos y redacción final",
-      "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar reformas a la Ley de Protección y Bienestar Animal, Decreto Número 5-2017 del Congreso de la República."
-    },
-    {
-      "id": "p20",
-      "tipo": "iniciativa",
-      "iniciativa": "6518",
-      "etapa": "discusión por artículos y redacción final",
-      "estado": "pendiente",
-      "titulo": "Proyecto de decreto que dispone aprobar reformas al Código Civil, Decreto Ley Número 106, sobre la Disolución de los Bienes en Común dentro del Matrimonio, y la Tutela."
-    },
-    {
-      "id": "p21",
       "tipo": "otro",
       "iniciativa": null,
       "etapa": null,
@@ -219,7 +146,7 @@
       "titulo": "Elección de dos magistrados titulares de la Corte de Apelaciones y Otros Tribunales Colegiados de Igual Categoría, para completar el período constitucional 2024-2029."
     },
     {
-      "id": "p22",
+      "id": "p17",
       "tipo": "otro",
       "iniciativa": null,
       "etapa": null,
@@ -227,7 +154,15 @@
       "titulo": "Elección del Secretario Ejecutivo y Subsecretario Ejecutivo del Consejo Nacional de Atención al Migrante de Guatemala -CONAMIGUA-."
     },
     {
-      "id": "p23",
+      "id": "p18",
+      "tipo": "otro",
+      "iniciativa": null,
+      "etapa": null,
+      "estado": "pendiente",
+      "titulo": "Elección del diputado representante del Congreso de la República ante el Consejo Nacional de Atención al Migrante de Guatemala -CONAMIGUA-."
+    },
+    {
+      "id": "p19",
       "tipo": "otro",
       "iniciativa": null,
       "etapa": null,
@@ -235,813 +170,10 @@
       "titulo": "Mociones y proposiciones."
     }
   ],
-  "eventos": [
-    {
-      "id": "e1",
-      "hora": "2026-12-03T10:50:00-06:00",
-      "tipo": "inicio",
-      "texto": "Inicia la transmisión de la 4a. sesión extraordinaria del Pleno. Al conectarse, la sesión ya estaba abierta; la hora exacta de apertura no se captó en la transmisión."
-    },
-    {
-      "id": "e2",
-      "hora": "2026-12-03T10:51:00-06:00",
-      "tipo": "nota",
-      "texto": "Un secretario de Junta Directiva, sin nombre en pantalla, da lectura al proyecto de orden del día: objeciones al Decreto 32-2026 (Presupuesto 2027), iniciativas en primera, segunda y tercera lectura, y elecciones."
-    },
-    {
-      "id": "e3",
-      "hora": "2026-12-03T10:53:00-06:00",
-      "tipo": "debate",
-      "texto": "Se somete a discusión el proyecto de orden del día leído por la Secretaría."
-    },
-    {
-      "id": "e4",
-      "hora": "2026-12-03T10:54:00-06:00",
-      "tipo": "intervencion",
-      "orador": {
-        "id": "861",
-        "nombre": "Sonia Marina Gutierrez Raguay",
-        "bancada": "WINAQ-URNG-MAIZ",
-        "postura": "en_contra"
-      },
-      "texto": "Lamentó que la Comisión Permanente no incluyera la iniciativa 6694 (incremento y dignificación de las pensiones del IGSS y cumplimiento del aporte estatal) y propuso agregarla al orden del día, por justicia social hacia los sectores más vulnerables."
-    },
-    {
-      "id": "e5",
-      "hora": "2026-12-03T10:56:00-06:00",
-      "tipo": "mocion",
-      "orador": {
-        "id": "861",
-        "nombre": "Sonia Marina Gutierrez Raguay",
-        "bancada": "WINAQ-URNG-MAIZ"
-      },
-      "texto": "Moción de orden: propuesta de modificación del orden del día: incluir la iniciativa 6694 (pensiones del IGSS) después del punto 4, de objeciones al presupuesto. Se abre la votación."
-    },
-    {
-      "id": "e6",
-      "hora": "2026-12-03T10:58:00-06:00",
-      "tipo": "votacion",
-      "votos": {
-        "favor": 54,
-        "contra": 57,
-        "ausentes": 49
-      },
-      "resultado": "no_aprobado",
-      "texto": "Se rechaza la propuesta de modificar el orden del día para incluir la iniciativa 6694.",
-      "mocion": "m1"
-    },
-    {
-      "id": "e7",
-      "hora": "2026-12-03T10:58:00-06:00",
-      "tipo": "nota",
-      "texto": "Se abre la votación del orden del día."
-    },
-    {
-      "id": "e8",
-      "hora": "2026-12-03T10:59:00-06:00",
-      "tipo": "votacion",
-      "votos": {
-        "favor": 105,
-        "contra": 9,
-        "ausentes": 46
-      },
-      "resultado": "aprobado",
-      "texto": "Se aprueba el orden del día."
-    },
-    {
-      "id": "e9",
-      "hora": "2026-12-03T11:00:00-06:00",
-      "tipo": "debate",
-      "punto": "p1",
-      "texto": "Punto 1: aprobación de actas de sesiones anteriores; la Secretaría indica que fueron distribuidas con anticipación (los números de sesión no se entienden con claridad en el audio). Se abre la votación."
-    },
-    {
-      "id": "e10",
-      "hora": "2026-12-03T11:01:00-06:00",
-      "tipo": "votacion",
-      "punto": "p1",
-      "votos": {
-        "favor": 82,
-        "contra": 33,
-        "ausentes": 45
-      },
-      "resultado": "aprobado",
-      "texto": "Se aprueban las actas de sesiones anteriores."
-    },
-    {
-      "id": "e11",
-      "hora": "2026-12-03T11:02:00-06:00",
-      "tipo": "debate",
-      "punto": "p2",
-      "texto": "Punto 2: despacho calificado."
-    },
-    {
-      "id": "e12",
-      "hora": "2026-12-03T11:02:00-06:00",
-      "tipo": "nota",
-      "punto": "p2",
-      "texto": "La Secretaría informa que no hay despacho calificado para la presente sesión."
-    },
-    {
-      "id": "e13",
-      "hora": "2026-12-03T11:03:00-06:00",
-      "tipo": "debate",
-      "punto": "p3",
-      "texto": "Punto 3a: presentación al Pleno de la iniciativa 6824, Ley de Remesa Justa para Nuestros Migrantes. La Secretaría da lectura a la exposición de motivos: las remesas pagadas en quetzales deberían liquidarse con el tipo de cambio de referencia del Banco de Guatemala, sin diferenciales cambiarios a favor de la entidad pagadora."
-    },
-    {
-      "id": "e14",
-      "hora": "2026-12-03T11:04:00-06:00",
-      "tipo": "nota",
-      "punto": "p3",
-      "texto": "Trámite de la iniciativa 6824: pasa a la Comisión de Finanzas Públicas y Moneda para su estudio y dictamen."
-    },
-    {
-      "id": "e15",
-      "hora": "2026-12-03T11:05:00-06:00",
-      "tipo": "debate",
-      "punto": "p4",
-      "texto": "Punto 3b: presentación al Pleno de la iniciativa 6825, Ley del Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente. La exposición de motivos plantea una plataforma nacional interoperable de videovigilancia pública y privada, con supervisión humana del uso de inteligencia artificial."
-    },
-    {
-      "id": "e16",
-      "hora": "2026-12-03T11:06:00-06:00",
-      "tipo": "nota",
-      "punto": "p4",
-      "texto": "Iniciativa 6825, ponente Jorge Mario Villagrán Alvarez (AZUL). Trámite: pasa a la Comisión de Asuntos de Seguridad Nacional para su estudio y dictamen."
-    },
-    {
-      "id": "e17",
-      "hora": "2026-12-03T11:07:00-06:00",
-      "tipo": "debate",
-      "punto": "p5",
-      "texto": "Punto 3c: presentación al Pleno de la iniciativa 6827, Ley de Derecho Universal a Cuidados Paliativos en Guatemala. La exposición de motivos destaca la atención a pacientes con enfermedades avanzadas, en línea con la Organización Mundial de la Salud."
-    },
-    {
-      "id": "e18",
-      "hora": "2026-12-03T11:09:00-06:00",
-      "tipo": "nota",
-      "punto": "p5",
-      "texto": "Iniciativa 6827, ponentes Obbed Ediberto Castañasa Mendizábal, Edin Alexander De Jesús Mejía y Jeovanni Omar Dominguez Orozco (VIVA) y compañeros. Trámite: pasa a la Comisión de Salud y Asistencia Social para su estudio y dictamen."
-    },
-    {
-      "id": "e19",
-      "hora": "2026-12-03T11:10:00-06:00",
-      "tipo": "debate",
-      "punto": "p6",
-      "texto": "Punto 4: conocimiento y discusión de las objeciones y observaciones presentadas en contra del Decreto 32-2026, Ley del Presupuesto General de Ingresos y Egresos del Estado para 2027. La Secretaría da lectura a una cuestión previa que pide discutir y votar individualmente cada objeción y observación."
-    },
-    {
-      "id": "e20",
-      "hora": "2026-12-03T11:12:00-06:00",
-      "tipo": "mocion",
-      "punto": "p6",
-      "orador": {
-        "id": "897",
-        "nombre": "Elena Sofia Motta Kolleff",
-        "bancada": "INDEPENDIENTE"
-      },
-      "texto": "Cuestión previa para que cada objeción y observación al Decreto 32-2026 se conozca, discuta y vote de forma individual e independiente, invocando la Ley Orgánica del Organismo Legislativo y el precedente legislativo 2-2017."
-    },
-    {
-      "id": "e21",
-      "hora": "2026-12-03T11:13:00-06:00",
-      "tipo": "intervencion",
-      "punto": "p6",
-      "orador": {
-        "id": "897",
-        "nombre": "Elena Sofia Motta Kolleff",
-        "bancada": "INDEPENDIENTE",
-        "cargo": "ponente",
-        "postura": "a_favor"
-      },
-      "texto": "Defendió su cuestión previa para discutir y votar cada objeción por separado; dijo que su grupo legislativo presentó alrededor de 60 objeciones y que unos 39 diputados presentaron objeciones. Criticó con dureza la aprobación nocturna del presupuesto por recortes a salud, educación y mujeres, y la Presidencia le pidió referirse al tema."
-    },
-    {
-      "id": "e22",
-      "hora": "2026-12-03T11:15:00-06:00",
-      "tipo": "intervencion",
-      "punto": "p6",
-      "orador": {
-        "id": "31",
-        "nombre": "Sergio Leonel Celis Navas",
-        "bancada": "CABAL",
-        "postura": "en_contra"
-      },
-      "texto": "Pidió discutir con altura y sin narrativas, recordó que el presupuesto se aprobó con una amplia votación y que quienes hoy lo adversan también votaron el presupuesto vigente a altas horas de la noche."
-    },
-    {
-      "id": "e23",
-      "hora": "2026-12-03T11:19:00-06:00",
-      "tipo": "mocion",
-      "punto": "p6",
-      "orador": {
-        "id": "31",
-        "nombre": "Sergio Leonel Celis Navas",
-        "bancada": "CABAL"
-      },
-      "texto": "Pide limitar el tiempo de intervención a cinco minutos por diputado y por una sola vez, y aplicar el artículo 125 de la Ley Orgánica del Organismo Legislativo a las objeciones. Anuncia que la bancada CABAL votará en contra de las objeciones."
-    },
-    {
-      "id": "e24",
-      "hora": "2026-12-03T11:19:00-06:00",
-      "tipo": "nota",
-      "punto": "p6",
-      "texto": "Tras una intervención a favor y otra en contra, la Presidencia invoca un artículo de la Ley Orgánica, que el audio no permite precisar, y llama a votación. El audio de este momento es confuso."
-    },
-    {
-      "id": "e25",
-      "hora": "2026-12-03T11:21:00-06:00",
-      "tipo": "votacion",
-      "punto": "p6",
-      "votos": {
-        "favor": 92,
-        "contra": 30,
-        "ausentes": 38
-      },
-      "resultado": "aprobado",
-      "texto": "Se aprueba limitar a cinco minutos el uso de la palabra para la discusión de todo el asunto.",
-      "mocion": "m3"
-    },
-    {
-      "id": "e26",
-      "hora": "2026-12-03T11:21:00-06:00",
-      "tipo": "intervencion",
-      "punto": "p6",
-      "orador": {
-        "id": "894",
-        "nombre": "Raúl Amilcar Barrera Robles",
-        "bancada": "INDEPENDIENTE",
-        "postura": "neutral"
-      },
-      "texto": "Aclaró que las cuestiones previas son un asunto privilegiado y que, según la Ley Orgánica, la limitación de tiempo debería regir solo para discutir la cuestión previa, porque el conocimiento de las objeciones tiene su propio trámite."
-    },
-    {
-      "id": "e27",
-      "hora": "2026-12-03T11:22:00-06:00",
-      "tipo": "intervencion",
-      "punto": "p6",
-      "orador": {
-        "id": "914",
-        "nombre": "José Carlos Sanabria Arias",
-        "bancada": "INDEPENDIENTE",
-        "postura": "a_favor"
-      },
-      "texto": "En nombre de la bancada Semilla apoyó la cuestión previa: dijo que el presupuesto debe discutirse ampliamente y que la población necesita conocer en detalle las objeciones presentadas contra lo aprobado la semana pasada. Pidió votar cada objeción por separado y archivar el decreto."
-    },
-    {
-      "id": "e28",
-      "hora": "2026-12-03T11:27:00-06:00",
-      "tipo": "intervencion",
-      "punto": "p6",
-      "orador": {
-        "id": "895",
-        "nombre": "Laura Fabiola Marroquín Cordón",
-        "bancada": "INDEPENDIENTE",
-        "postura": "a_favor"
-      },
-      "texto": "Respaldó la cuestión previa: dijo que el Congreso pretende leer en un solo acto los 34 documentos de objeciones presentados y abrir una sola discusión, aunque cada uno trata aspectos técnicos distintos; afirmó que el presupuesto aprobado busca financiar campañas electorales."
-    },
-    {
-      "id": "e29",
-      "hora": "2026-12-03T11:31:00-06:00",
-      "tipo": "intervencion",
-      "punto": "p6",
-      "orador": {
-        "id": "934",
-        "nombre": "Manfredo Duvalier Castañón González",
-        "bancada": "INDEPENDIENTE",
-        "postura": "a_favor"
-      },
-      "texto": "En nombre de la bancada Semilla apoyó la cuestión previa para discutir y votar cada objeción por separado; criticó el presupuesto aprobado de más de Q172 mil millones y dijo que más de Q3 mil millones se destinan a ONG cuestionadas en lugar de atender la desnutrición crónica."
-    },
-    {
-      "id": "e30",
-      "hora": "2026-12-03T11:36:00-06:00",
-      "tipo": "intervencion",
-      "punto": "p6",
-      "orador": {
-        "id": "913",
-        "nombre": "Andrea María Reyes Zeceña",
-        "bancada": "INDEPENDIENTE",
-        "postura": "a_favor"
-      },
-      "texto": "Anunció el voto a favor de la cuestión previa del grupo legislativo Raíces: dijo que el presupuesto se aprobó de madrugada, sobre un dictamen enviado al Pleno 15 minutos antes, y que las objeciones deben discutirse a fondo por su efecto en educación, salud, niñez y seguridad."
-    },
-    {
-      "id": "e31",
-      "hora": "2026-12-03T11:39:00-06:00",
-      "tipo": "intervencion",
-      "punto": "p6",
-      "orador": {
-        "id": "909",
-        "nombre": "Mirna Victoria Godoy Palala",
-        "bancada": "INDEPENDIENTE",
-        "postura": "a_favor"
-      },
-      "texto": "Apoyó votar las objeciones una por una. Mencionó recortes, como Q60 millones para la atención de niños con cáncer, el subsidio a la energía eléctrica de 2.3 millones de familias (más de Q900 millones), 17 comedores y la tarjeta de alimentación de más de 77 mil familias en el departamento de Guatemala. También señaló recortes en educación por Q1,700 millones y la asignación de recursos a ONG y consejos de desarrollo."
-    },
-    {
-      "id": "e32",
-      "hora": "2026-12-03T11:43:00-06:00",
-      "tipo": "intervencion",
-      "punto": "p6",
-      "orador": {
-        "id": "896",
-        "nombre": "Brenda Marleny Mejía López",
-        "bancada": "INDEPENDIENTE",
-        "postura": "a_favor"
-      },
-      "texto": "Defendió conocer cada objeción por separado y afirmó que el presupuesto 2027 aprobado por la mayoría daña al país, porque determina su desarrollo durante un año; dijo que la discusión aún no ha terminado. Sostuvo que escuchar y votar cada objeción es una muestra de madurez democrática."
-    },
-    {
-      "id": "e33",
-      "hora": "2026-12-03T11:49:00-06:00",
-      "tipo": "intervencion",
-      "punto": "p6",
-      "orador": {
-        "id": "935",
-        "nombre": "Alma Luz Guerrero De La Cruz",
-        "bancada": "INDEPENDIENTE",
-        "postura": "a_favor"
-      },
-      "texto": "Cuestionó que diputados se opongan a la educación, la salud y la protección social, y criticó que el presupuesto priorice 149 ONG por unos Q3,600 millones y 97 proyectos de preinversión. La Presidencia pidió orden ante gritos en el hemiciclo. Señaló un recorte de Q725 millones a seguridad."
-    },
-    {
-      "id": "e34",
-      "hora": "2026-12-03T11:53:00-06:00",
-      "tipo": "intervencion",
-      "punto": "p6",
-      "orador": {
-        "id": "834",
-        "nombre": "Samuel Andrés Pérez Alvarez",
-        "bancada": "INDEPENDIENTE",
-        "postura": "a_favor"
-      },
-      "texto": "Pidió leer y votar cada objeción y calificó la jornada como día de vergüenza nacional. Dijo que el grupo Raíces presentó objeciones, criticó el presupuesto como de campaña y recordó propuestas rechazadas, como el bono escolar de Q500, la baja al precio de la luz, la ley de aguas y eliminar el aumento salarial de los diputados."
-    },
-    {
-      "id": "e35",
-      "hora": "2026-12-03T11:56:00-06:00",
-      "tipo": "intervencion",
-      "punto": "p6",
-      "orador": {
-        "id": "155",
-        "nombre": "Andrea Beatríz Villagrán Antón De Pantoja",
-        "bancada": "INDEPENDIENTE",
-        "postura": "a_favor"
-      },
-      "texto": "Afirmó que esta sería probablemente la última sesión con actividad de la legislatura antes de las campañas electorales y calificó la aprobación del presupuesto en la madrugada como un asalto al dinero de la población."
-    },
-    {
-      "id": "e36",
-      "hora": "2026-12-03T12:00:00-06:00",
-      "tipo": "nota",
-      "punto": "p6",
-      "texto": "Concluye la discusión de la cuestión previa. Se abre la votación."
-    },
-    {
-      "id": "e37",
-      "hora": "2026-12-03T12:01:00-06:00",
-      "tipo": "votacion",
-      "punto": "p6",
-      "mocion": "m2",
-      "votos": {
-        "favor": 28,
-        "contra": 98,
-        "ausentes": 34
-      },
-      "resultado": "no_aprobado",
-      "texto": "Se rechaza la cuestión previa para conocer y votar individualmente cada objeción al Decreto 32-2026."
-    },
-    {
-      "id": "e38",
-      "hora": "2026-12-03T12:02:00-06:00",
-      "tipo": "intervencion",
-      "punto": "p6",
-      "orador": {
-        "id": "909",
-        "nombre": "Mirna Victoria Godoy Palala",
-        "bancada": "INDEPENDIENTE",
-        "postura": "a_favor"
-      },
-      "texto": "Al razonar su voto a favor de la cuestión previa, en nombre de la bancada Semilla, dijo que la votación confirma la opacidad del presupuesto. Criticó el seguro médico privado de los diputados frente al recorte a salud, el recorte de Q5 millones a la unidad de bienestar animal, Q1,700 millones menos para educación y Q350 millones extraordinarios a la Universidad de San Carlos."
-    },
-    {
-      "id": "e39",
-      "hora": "2026-12-03T12:04:00-06:00",
-      "tipo": "nota",
-      "punto": "p6",
-      "texto": "La Secretaría comienza a leer los documentos de objeciones dirigidos al presidente del Congreso, Luis Alberto Contreras Colindres. Antes hubo un momento confuso en el hemiciclo, con peticiones de palabra y de revisión que el audio no permite precisar."
-    },
-    {
-      "id": "e40",
-      "hora": "2026-12-03T12:08:00-06:00",
-      "tipo": "nota",
-      "punto": "p6",
-      "texto": "El escrito relaciona el recorte de Q60 millones a la oncología pediátrica con 151 asignaciones nuevas a ONG y otras entidades por Q662.4 millones, Q350 millones a la Universidad de San Carlos y el aumento del aporte extraordinario a los consejos de desarrollo. Invoca los artículos 51 y 94 de la Constitución."
-    },
-    {
-      "id": "e41",
-      "hora": "2026-12-03T12:21:00-06:00",
-      "tipo": "nota",
-      "punto": "p6",
-      "texto": "Termina la lectura del primer escrito de objeción, presentado por el diputado José Carlos Sanabria Arias: pide archivar el Decreto 32-2026 y devolverlo a la Comisión de Finanzas Públicas y Moneda para que el punto objetado se dictamine conforme a la Constitución. Comienza la lectura de un segundo escrito, que compara las asignaciones de salud y educación (Educación: Q26,137.5 millones frente a Q27,898 millones de la iniciativa)."
-    },
-    {
-      "id": "e42",
-      "hora": "2026-12-03T12:34:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura del segundo escrito de objeción, también firmado por el diputado José Carlos Sanabria Arias. Objeta la incorporación de nuevas ONG sin relación verificable con los servicios ni con las partidas que deberán readecuarse, y cuestiona recortes a SEGEPLAN y a ambiente frente a la iniciativa 6841; pide que se ponga en conocimiento de la Junta Directiva y el Pleno.",
-      "punto": "p6"
-    },
-    {
-      "id": "e43",
-      "hora": "2026-12-03T12:42:00-06:00",
-      "tipo": "nota",
-      "texto": "La Secretaría lee un tercer escrito de objeción. Sostiene que el Decreto 32-2026 reduce en tres cuartas partes, frente a la iniciativa 6849, los recursos de las dependencias públicas que atienden a los pueblos indígenas, incluida la Dirección General de Educación Bilingüe Intercultural, y que eleva el aporte a los consejos departamentales de desarrollo. La lectura continúa.",
-      "punto": "p6"
-    },
-    {
-      "id": "e44",
-      "hora": "2026-12-03T12:45:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura del tercer escrito de objeción, firmado por la diputada Mirna Victoria Godoy Palala (Independiente). Sostiene que los recortes a las instituciones que atienden a pueblos indígenas contravienen los artículos 4, 46, 58, 66, 76 y 237 de la Constitución, el Convenio 169 de la OIT y los Acuerdos de Paz; pide que, de ser acogida, el Decreto 32-2026 se archive y vuelva a la Comisión de Finanzas Públicas y Moneda.",
-      "punto": "p6"
-    },
-    {
-      "id": "e45",
-      "hora": "2026-12-03T12:47:00-06:00",
-      "tipo": "nota",
-      "texto": "La Secretaría lee un cuarto escrito de objeción. Objeta el trámite del dictamen de la Comisión de Finanzas Públicas y Moneda, que según el escrito se votó en reunión virtual sin que todos los integrantes conocieran el texto completo, y objeta los artículos 1 a 6 porque el decreto fija el presupuesto en Q172,420.9 millones, Q19,624.2 millones (10.2%) menos que la propuesta del Ejecutivo, sin justificación técnica por institución. La lectura continúa.",
-      "punto": "p6"
-    },
-    {
-      "id": "e46",
-      "hora": "2026-12-03T12:57:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura del cuarto escrito de objeción, también firmado por la diputada Mirna Victoria Godoy Palala. Además del trámite del dictamen, detalla recortes frente a la iniciativa 6841, entre ellos Q736.6 millones al Ministerio de Gobernación, la omisión de Q1,000 millones para el fondo para la primera vivienda y de Q10 millones para el Aporte para la Descentralización Cultural (ADESCA); pide que las objeciones se consideren en la redacción final conforme al artículo 125 de la Ley Orgánica del Organismo Legislativo.",
-      "punto": "p6"
-    },
-    {
-      "id": "e47",
-      "hora": "2026-12-03T12:58:00-06:00",
-      "tipo": "nota",
-      "texto": "La Secretaría comienza la lectura de un quinto escrito de objeción, dirigido al presidente Luis Alberto Contreras Colindres.",
-      "punto": "p6"
-    },
-    {
-      "id": "e48",
-      "hora": "2026-12-03T13:01:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura del quinto escrito de objeción, firmado por el diputado Raúl Amílcar Barrera Robles (Independiente, según congreso.gob.gt; Distrito Central). Objeta la supresión de Q250 millones para el Fondo Nacional de Becas previstos en la iniciativa 6841, el recorte a educación, salud y desarrollo social y el aumento del aporte extraordinario a municipios; pide el archivo del Decreto 32-2026.",
-      "punto": "p6"
-    },
-    {
-      "id": "e49",
-      "hora": "2026-12-03T13:03:00-06:00",
-      "tipo": "nota",
-      "texto": "La Secretaría lee un sexto escrito de objeción, contra el artículo 6 del Decreto 32-2026 por la reducción simultánea de recursos de la Secretaría de Seguridad Alimentaria y Nutricional y del Ministerio de Desarrollo Social destinados a la desnutrición crónica. Un reinicio del equipo de seguimiento interrumpió la captura entre las 13:05 y las 13:13 aproximadamente.",
-      "punto": "p6"
-    },
-    {
-      "id": "e50",
-      "hora": "2026-12-03T13:14:00-06:00",
-      "tipo": "nota",
-      "punto": "p6",
-      "texto": "Termina la lectura de un escrito de objeción firmado por la diputada Olga Isabel Villalta Pereira (Independiente). Pide que se examinen la justificación y la viabilidad técnica, financiera y programática de las modificaciones que reducen asignaciones de instituciones del Organismo Ejecutivo e incrementan los recursos de los consejos departamentales de desarrollo, y que el Decreto 32-2026 se archive en la Dirección Legislativa. La captura no registró el inicio de este escrito (interrupción entre las 13:05 y las 13:13), por lo que no se puede confirmar si es el mismo sexto escrito."
-    },
-    {
-      "id": "e51",
-      "hora": "2026-12-03T13:15:00-06:00",
-      "tipo": "nota",
-      "punto": "p6",
-      "texto": "La Secretaría lee otro escrito de objeción, contra el aporte extraordinario de Q350 millones a la Universidad de San Carlos de Guatemala, adicional a la asignación constitucional del artículo 84 de la Constitución. El escrito aclara que no objeta el financiamiento constitucional de la universidad, sino la falta de justificación técnica, trazabilidad y rendición de cuentas de ese aporte, y lo contrasta con la eliminación de Q250 millones del Fondo Nacional de Becas."
-    },
-    {
-      "id": "e52",
-      "hora": "2026-12-03T13:19:00-06:00",
-      "tipo": "nota",
-      "punto": "p6",
-      "texto": "Termina la lectura del escrito sobre el aporte a la Universidad de San Carlos de Guatemala, firmado por la diputada Brenda Marleny Mejía López (Independiente). Comienza la lectura de otro escrito de una diputada, que objeta la fila del artículo 6 del Decreto 32-2026 que incorpora el mismo aporte extraordinario de Q350 millones."
-    },
-    {
-      "id": "e53",
-      "hora": "2026-12-03T13:21:00-06:00",
-      "tipo": "nota",
-      "punto": "p6",
-      "texto": "El escrito en lectura señala que la iniciativa 6841 del Organismo Ejecutivo no contenía el aporte extraordinario de Q350 millones a la Universidad de San Carlos de Guatemala, que apareció como una fila nueva del artículo 6 en el dictamen de la Comisión de Finanzas Públicas y Moneda del 24 de noviembre de 2026. Agrega que, según el cálculo del Ministerio de Finanzas Públicas, el decreto deja una brecha de Q179 millones en el aporte constitucional ordinario a la universidad."
-    },
-    {
-      "id": "e54",
-      "hora": "2026-12-03T13:26:00-06:00",
-      "tipo": "nota",
-      "punto": "p6",
-      "texto": "Termina la lectura del segundo escrito sobre el aporte extraordinario de Q350 millones a la Universidad de San Carlos de Guatemala, también firmado por la diputada Brenda Marleny Mejía López (Independiente). Invoca los artículos 84, 232, 237 y 240 de la Constitución y el artículo 8 de la Ley Orgánica del Presupuesto; pide suprimir esa fila del artículo 6 y devolver los Q350 millones a los fondos de becas y de primera vivienda y a la Unidad Nacional de Oncología Pediátrica, y que, de ser acogida, el Decreto 32-2026 se archive y vuelva a la Comisión de Finanzas Públicas y Moneda."
-    },
-    {
-      "id": "e55",
-      "hora": "2026-12-03T13:27:00-06:00",
-      "tipo": "nota",
-      "punto": "p6",
-      "texto": "La Secretaría comienza la lectura de otro escrito de objeción de una diputada, referido a la asignación del Ministerio de Educación en el Decreto 32-2026."
-    },
-    {
-      "id": "e56",
-      "hora": "2026-12-03T13:35:00-06:00",
-      "tipo": "nota",
-      "punto": "p6",
-      "texto": "Termina la lectura del escrito sobre el Ministerio de Educación. Sostiene que la asignación aprobada compromete servicios educativos esenciales, la educación bilingüe intercultural y la equidad territorial, y pide restituir los recursos del Ministerio de Educación o acreditar alternativas de financiamiento y, en consecuencia, archivar el Decreto 32-2026 en su totalidad. El nombre de la firmante quedó entre dos bloques de captura y no se pudo confirmar."
-    },
-    {
-      "id": "e57",
-      "hora": "2026-12-03T13:36:00-06:00",
-      "tipo": "nota",
-      "punto": "p6",
-      "texto": "La Secretaría comienza la lectura de otro escrito de objeción de una diputada, referido a la asignación del Ministerio de Salud Pública y Asistencia Social en el Decreto 32-2026."
-    },
-    {
-      "id": "e58",
-      "hora": "2026-12-03T14:05:00-06:00",
-      "tipo": "nota",
-      "punto": "p6",
-      "texto": "Continúa la lectura del escrito sobre el Ministerio de Salud Pública y Asistencia Social. Con base en la iniciativa 6841 y en los artículos 93 a 95 de la Constitución, el escrito sostiene que no se acreditó cómo se mantendrán los servicios de salud con la asignación aprobada, y cuestiona la falta de créditos para medidas como mejoras salariales, reclasificaciones y traslados de personal temporal al renglón 011, así como las transferencias a entidades externas sin control técnico previo."
-    },
-    {
-      "id": "e59",
-      "hora": "2026-12-03T14:10:00-06:00",
-      "tipo": "nota",
-      "texto": "Continúa la lectura del escrito de objeción sobre el Ministerio de Salud Pública y Asistencia Social: la autora plantea que la responsabilidad pública exige distinguir competencias, que la transparencia presupuestaria debe permitir relacionar lo financiado con los resultados, y que debe preservarse el financiamiento de los servicios esenciales de salud. Se presenta una tabla de objeciones y alternativas por artículo del Decreto 32-2026."
-    },
-    {
-      "id": "e60",
-      "hora": "2026-12-03T14:14:00-06:00",
-      "tipo": "nota",
-      "texto": "La Secretaría llega a la parte final del escrito de objeción sobre el Ministerio de Salud Pública y Asistencia Social. El escrito pide que se tengan por presentadas las observaciones y objeciones al Decreto 32-2026, que el Pleno las conozca y las acepte, y que el decreto no sea remitido al Organismo Ejecutivo para su sanción y se ordene su archivo."
-    },
-    {
-      "id": "e61",
-      "hora": "2026-12-03T14:16:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura del escrito de objeción sobre el Ministerio de Salud Pública y Asistencia Social, firmado por la diputada Brenda Marleny Mejía López (Independiente). Pide que el Pleno acepte las objeciones, que el Decreto 32-2026 no se remita al Organismo Ejecutivo y que se ordene su archivo mediante acuerdo legislativo."
-    },
-    {
-      "id": "e62",
-      "hora": "2026-12-03T14:17:00-06:00",
-      "tipo": "nota",
-      "texto": "La Secretaría comienza la lectura de otro escrito de objeción al Decreto 32-2026, que se refiere al efecto de la reducción de asignaciones en educación, gobernación, comunicaciones, infraestructura, vivienda y desarrollo social, y a partidas omitidas para adaptación climática, recuperación de bosques e innovación tecnológica."
-    },
-    {
-      "id": "e63",
-      "hora": "2026-12-03T14:21:00-06:00",
-      "tipo": "nota",
-      "texto": "Continúa la lectura del escrito sobre el efecto de la reducción de asignaciones del artículo 6 del Decreto 32-2026. El escrito compara los montos propuestos en la iniciativa 6841 con los aprobados para educación, gobernación, comunicaciones, infraestructura, vivienda y desarrollo social, y plantea que debe identificarse qué prestaciones, coberturas y obras podrán sostenerse con los fondos aprobados."
-    },
-    {
-      "id": "e64",
-      "hora": "2026-12-03T14:23:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura del escrito sobre el efecto de la reducción de asignaciones del artículo 6, firmado por el diputado Manfredo Duvalier Castañón González (Independiente). Entre otros puntos, señala la omisión de Q15 millones para el Fondo Nacional de Cambio Climático y Q40 millones para el Fondo de Protección y Recuperación de Bosques, y pide que sus observaciones se pongan en conocimiento de la Junta Directiva y del Pleno."
-    },
-    {
-      "id": "e65",
-      "hora": "2026-12-03T14:24:00-06:00",
-      "tipo": "nota",
-      "texto": "La Secretaría comienza la lectura de otro escrito de observaciones y objeciones al Decreto 32-2026, con base en el artículo 125 de la Ley Orgánica del Organismo Legislativo."
-    },
-    {
-      "id": "e66",
-      "hora": "2026-12-03T14:27:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura de un escrito de objeción al Decreto 32-2026 que sostiene que la asignación del Ministerio de Gobernación es insuficiente para la seguridad del país y critica el aumento de las asignaciones a los Consejos Departamentales de Desarrollo. Pide que el decreto no continúe su trámite y se archive. El escrito está firmado por la diputada Alma Luz Guerrero De La Cruz."
-    },
-    {
-      "id": "e67",
-      "hora": "2026-12-03T14:28:00-06:00",
-      "tipo": "nota",
-      "texto": "La Secretaría comienza la lectura de otro escrito de objeciones y observaciones al Decreto 32-2026, con fundamento en el artículo 125 de la Ley Orgánica del Organismo Legislativo."
-    },
-    {
-      "id": "e68",
-      "hora": "2026-12-03T14:31:00-06:00",
-      "tipo": "nota",
-      "texto": "Continúa la lectura de un escrito de objeción al Decreto 32-2026 sobre el sector salud. Sostiene que la reducción del techo presupuestario del Ministerio de Salud Pública y Asistencia Social, de Q2,132.7 millones respecto de la propuesta del Ejecutivo, limita la cobertura sanitaria en 2027, y que el aumento de otras asignaciones se hizo sin fuente de financiamiento."
-    },
-    {
-      "id": "e69",
-      "hora": "2026-12-03T14:33:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura del escrito sobre salud, que pide al Pleno aceptar la objeción y establecer una partida específica para cubrir el aporte del Estado al Instituto Guatemalteco de Seguridad Social por la atención de trabajadores estatales."
-    },
-    {
-      "id": "e70",
-      "hora": "2026-12-03T14:35:00-06:00",
-      "tipo": "nota",
-      "texto": "La Secretaría lee otro escrito de objeción al Decreto 32-2026 que cuestiona la supresión de recursos para la política de movilidad eléctrica, entre ellos el complemento financiero para pequeños transportistas, con base en los artículos 181 y 237 de la Constitución."
-    },
-    {
-      "id": "e71",
-      "hora": "2026-12-03T14:37:00-06:00",
-      "tipo": "nota",
-      "texto": "Continúa y termina la lectura de un escrito de objeción al Decreto 32-2026. Objeta las condiciones en que se conoció el dictamen en la segunda sesión ordinaria adicional del 24 de noviembre, que se recibió con más de dos horas de retraso respecto de la hora de convocatoria, y el aporte previsto en el artículo 28 para un centro educativo. Pide que el decreto no se remita al Organismo Ejecutivo y se archive. El nombre de la firmante no pudo confirmarse en la transmisión."
-    },
-    {
-      "id": "e72",
-      "hora": "2026-12-03T14:38:00-06:00",
-      "tipo": "nota",
-      "texto": "La Secretaría comienza la lectura de otro escrito de objeciones al Decreto 32-2026, con fundamento en los artículos 176 y 237 de la Constitución Política de la República y en la Ley Orgánica del Organismo Legislativo."
-    },
-    {
-      "id": "e73",
-      "hora": "2026-12-03T14:40:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura de un escrito de objeción al Decreto 32-2026 que cuestiona que el decreto no exponga con claridad el efecto acumulado de sus modificaciones presupuestarias, incluidos aportes extraordinarios por miles de millones de quetzales, y señala reducciones respecto de lo solicitado para los ministerios de Salud Pública, Educación, Comunicaciones y Desarrollo Social."
-    },
-    {
-      "id": "e74",
-      "hora": "2026-12-03T14:42:00-06:00",
-      "tipo": "nota",
-      "texto": "La Secretaría comienza la lectura de otro escrito de una diputada, que presenta objeciones y observaciones al Decreto 32-2026 e invoca el artículo 125 de la Ley Orgánica del Organismo Legislativo sobre el plazo de observaciones."
-    },
-    {
-      "id": "e75",
-      "hora": "2026-12-03T14:43:00-06:00",
-      "tipo": "nota",
-      "texto": "Continúa la lectura del escrito de una diputada. Pide precisar qué programas o proyectos se verían afectados por las reducciones, cuál es la justificación para trasladar recursos a la inversión territorial, y distinguir entre la autorización presupuestaria y la disponibilidad real de caja."
-    },
-    {
-      "id": "e76",
-      "hora": "2026-12-03T14:44:00-06:00",
-      "tipo": "nota",
-      "texto": "La Secretaría comienza la lectura de otro escrito, de un diputado, que presenta objeciones y observaciones al Decreto 32-2026 con base en el artículo 125 de la Ley Orgánica del Organismo Legislativo y en el Precedente Legislativo 2-2017."
-    },
-    {
-      "id": "e77",
-      "hora": "2026-12-03T14:48:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura del escrito sobre el artículo 6 del Decreto 32-2026, que pide que el Pleno conozca y resuelva expresamente cada planteamiento, incluidos los señalados sobre el procedimiento legislativo. Comienza la lectura de otro escrito de objeción que señala que el decreto no asigna financiamiento a los programas de becas pese a que el Congreso aprobó una ley que les da certeza jurídica."
-    },
-    {
-      "id": "e78",
-      "hora": "2026-12-03T14:52:00-06:00",
-      "tipo": "nota",
-      "texto": "Continúa la lectura del escrito sobre becas y educación, que sostiene que un presupuesto menor al del año anterior afecta la disponibilidad de centros educativos, docentes y materiales. Luego comienza la lectura de otro escrito de objeciones al Decreto 32-2026, de un diputado, que cuestiona que una asignación no alcance ni para la preinversión de un sistema de agua potable y alcantarillado."
-    },
-    {
-      "id": "e79",
-      "hora": "2026-12-03T14:55:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura del escrito de objeciones al Decreto 32-2026 firmado por el diputado José Diego Toledo Cruz. El escrito cuestiona la distribución de asignaciones para estudios y obras en varios municipios, con montos de estudios que comparó con el costo de ejecución. A continuación la Secretaría comienza a leer un escrito de objeciones y alteraciones al texto aprobado en redacción final, presentado por los diputados Mynor Francisco Rivera Salazar y Ervin Adim Maldonado Molina, con base en el artículo 125 de la Ley Orgánica del Organismo Legislativo."
-    },
-    {
-      "id": "e80",
-      "hora": "2026-12-03T14:59:00-06:00",
-      "tipo": "nota",
-      "texto": "Continúa la lectura del escrito de objeciones y alteraciones presentado por los diputados Mynor Francisco Rivera Salazar (UNE) y Ervin Adim Maldonado Molina (Independiente). El escrito sostiene que los proyectos financiados con aportes extraordinarios deben cumplir con la programación, la planificación y la publicación en Guatecompras, y cita las atribuciones del Congreso sobre el presupuesto previstas en la Constitución."
-    },
-    {
-      "id": "e81",
-      "hora": "2026-12-03T15:02:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura del escrito de objeciones y observaciones al Decreto 32-2026 firmado por el diputado Byron Alesky Obregón Castañeda. El escrito cuestiona la reducción de la asignación del Ministerio de Educación en más de Q1,760 millones respecto de la propuesta del Ejecutivo, la ampliación del financiamiento extraordinario de los Consejos Departamentales de Desarrollo y la supresión de la asignación para el Fondo para la Adquisición de Primera Vivienda (FAPRIVI). Pide que el Pleno acepte las objeciones y que el decreto no se remita al Organismo Ejecutivo y se archive."
-    },
-    {
-      "id": "e82",
-      "hora": "2026-12-03T15:03:00-06:00",
-      "tipo": "nota",
-      "texto": "Comienza la lectura de otro escrito de objeciones al Decreto 32-2026, dirigido al Presidente del Congreso. El escrito sostiene que el Ministerio de Ambiente y Recursos Naturales tuvo una disminución de 47.9% de su presupuesto, de Q367 millones en 2026 a Q244.19 millones, y advierte que la reducción afectaría la protección de las áreas protegidas y el combate de los incendios forestales."
-    },
-    {
-      "id": "e83",
-      "hora": "2026-12-03T15:06:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura del escrito de objeciones al Decreto 32-2026 de la diputada Ana Patricia Orantes Thomas (Independiente), sobre la reducción del presupuesto del Ministerio de Ambiente y Recursos Naturales y del Consejo Nacional de Áreas Protegidas. El escrito pide que el decreto no continúe su trámite legislativo y se archive en la Dirección Legislativa. A continuación la Secretaría lee otro escrito de objeciones de la misma diputada, que señala que la supresión de asignaciones para vivienda popular incumpliría el artículo 119 de la Constitución Política de la República."
-    },
-    {
-      "id": "e84",
-      "hora": "2026-12-03T15:08:00-06:00",
-      "tipo": "nota",
-      "texto": "Comienza la lectura de otro escrito de objeciones al Decreto 32-2026. El escrito señala que el dictamen de la Comisión de Finanzas Públicas y Moneda sobre el presupuesto, de 161 artículos, fue conocido exclusivamente por los miembros de esa comisión, y pide que el decreto no continúe su trámite legislativo y se archive."
-    },
-    {
-      "id": "e85",
-      "hora": "2026-12-03T15:10:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura del escrito de objeciones al Decreto 32-2026 de la diputada Ana Patricia Orantes Thomas sobre el dictamen de la Comisión de Finanzas Públicas y Moneda. A continuación la Secretaría lee otro escrito de objeciones de la misma diputada, que señala que la propuesta de presupuesto del Organismo Ejecutivo incluía financiamiento para el Fondo de Innovación Tecnológica (FIT), administrado por el Ministerio de Economía, destinado a proyectos productivos de las micro, pequeñas y medianas empresas."
-    },
-    {
-      "id": "e86",
-      "hora": "2026-12-03T15:11:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura del escrito de la diputada Ana Patricia Orantes Thomas sobre el Fondo de Innovación Tecnológica, que pide que el Decreto 32-2026 no continúe su trámite legislativo y se archive. Comienza la lectura de otro escrito de objeciones al Decreto 32-2026, con base en el artículo 125 de la Ley Orgánica del Organismo Legislativo y el Precedente Legislativo 2-2017, que objeta el artículo 6 en cuanto al presupuesto asignado al Ministerio de Gobernación."
-    },
-    {
-      "id": "e87",
-      "hora": "2026-12-03T15:15:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura del escrito de objeciones al Decreto 32-2026 firmado por la diputada Andrea María Reyes Zeceña (Independiente), sobre el artículo 6 en cuanto al presupuesto del Ministerio de Gobernación. El escrito señala una disminución de la inversión de ese ministerio de aproximadamente 40% y el desfinanciamiento del bono policial, y solicita al Pleno que acepte las objeciones y que el decreto sea archivado y no se remita al Organismo Ejecutivo."
-    },
-    {
-      "id": "e88",
-      "hora": "2026-12-03T15:16:00-06:00",
-      "tipo": "nota",
-      "texto": "Comienza la lectura de otro escrito de objeciones y observaciones al Decreto 32-2026, de una diputada, con fundamento en los artículos 5 y 125 de la Ley Orgánica del Organismo Legislativo y el Precedente Legislativo 2-2017. El escrito señala que el artículo 6 del decreto aprobado asigna al Ministerio de Educación Q1,760.56 millones menos que la iniciativa 6841 (una reducción de 6.3%) y advierte riesgos para la continuidad y la calidad de la educación."
-    },
-    {
-      "id": "e89",
-      "hora": "2026-12-03T15:19:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura del escrito de objeciones al Decreto 32-2026 firmado por el diputado Raúl Arnulfo Cuá Tumín (Independiente). El escrito objeta la reducción de la asignación del Ministerio de Educación en Q1,760.56 millones y la del Fondo de Desarrollo Indígena Guatemalteco en 89.79% respecto de la iniciativa 6841, y solicita que el Pleno acepte las objeciones y que el decreto no se remita al Organismo Ejecutivo y se archive."
-    },
-    {
-      "id": "e90",
-      "hora": "2026-12-03T15:19:00-06:00",
-      "tipo": "nota",
-      "texto": "Comienza la lectura de otro escrito de objeciones al Decreto 32-2026, con fundamento en el artículo 125 de la Ley Orgánica del Organismo Legislativo y el Precedente Legislativo 2-2017. El escrito señala que el artículo 225 ordena a tres ministerios readecuar su presupuesto para ejecutar 97 proyectos por Q4,620.1 millones sin indicar el origen de los recursos, y que los artículos 67 y 153 regulan de forma distinta los saldos de caja sin precisar cuál prevalece."
-    },
-    {
-      "id": "e91",
-      "hora": "2026-12-03T15:23:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura del escrito de objeciones al Decreto 32-2026 de un diputado por Quiché. El escrito señala que Quiché, con 86.4% de pobreza, recibe 502 quetzales por habitante menos que el promedio nacional, y que el último párrafo del artículo 19 permite reorientar los Q107 millones asignados a la reparación de comunidades afectadas por la hidroeléctrica Chixoy. Pide que cada objeción se someta a votación por separado y que el decreto no se remita al Organismo Ejecutivo si el Pleno acepta una o más objeciones. A continuación comienza la lectura de otro escrito de objeciones y observaciones al Decreto 32-2026."
-    },
-    {
-      "id": "e92",
-      "hora": "2026-12-03T15:28:00-06:00",
-      "tipo": "nota",
-      "texto": "Continúa la lectura de un escrito de objeciones y observaciones al Decreto 32-2026. El escrito analiza los artículos 11 y 15 sobre anticipos de recursos, registro de compromisos y transferencias a organizaciones no gubernamentales, la concordancia del artículo 15 con las asignaciones del artículo 28, y una excepción al último párrafo del artículo 61 de la Ley Orgánica del Presupuesto. También se refiere a las reglas de reprogramación de obras de los Consejos Departamentales de Desarrollo y a los proyectos de agua potable y saneamiento."
-    },
-    {
-      "id": "e93",
-      "hora": "2026-12-03T15:33:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura del escrito de objeciones al Decreto 32-2026 firmado por el diputado Carlos Napoleon Rojas Alarcón (VAMOS), fechado el 2 de diciembre de 2026. El escrito se refiere a los artículos 147 y 156 sobre dictámenes y avales de obras de los Consejos Departamentales de Desarrollo y pide que se corrijan los errores materiales o discordancias de la redacción final sin enmiendas sustantivas y que se le extienda constancia del texto final remitido al Organismo Ejecutivo."
-    },
-    {
-      "id": "e94",
-      "hora": "2026-12-03T15:33:00-06:00",
-      "tipo": "nota",
-      "texto": "Comienza la lectura de otro escrito de objeciones a la redacción final del Decreto 32-2026, con fundamento en los artículos 176 y 237 de la Constitución Política de la República, el artículo 125 de la Ley Orgánica del Organismo Legislativo y el Precedente Legislativo 2-2017. El escrito señala que los recursos de inversión ejecutados por instancias territoriales superan en más de diez veces la inversión directa del Ministerio de Salud Pública y Asistencia Social, y que no se establecen mecanismos para articular esas inversiones con la planificación sanitaria nacional."
-    },
-    {
-      "id": "e95",
-      "hora": "2026-12-03T15:36:00-06:00",
-      "tipo": "nota",
-      "texto": "Termina la lectura del escrito de objeciones al Decreto 32-2026 firmado por la diputada Laura Fabiola Marroquín Cordón (Independiente), que objeta los artículos 106 y 107 por la ausencia de una metodología técnica explícita y verificable para la distribución territorial de las asignaciones y por el riesgo de utilización discrecional de los recursos en un año electoral."
-    },
-    {
-      "id": "e96",
-      "hora": "2026-12-03T15:36:00-06:00",
-      "tipo": "nota",
-      "punto": "p6",
-      "texto": "La Presidencia somete a discusión las objeciones y observaciones leídas por Secretaría. No habiendo discusión, se abre la votación sobre si se aceptan las objeciones y observaciones al Decreto 32-2026."
-    },
-    {
-      "id": "e97",
-      "hora": "2026-12-03T15:38:00-06:00",
-      "tipo": "votacion",
-      "punto": "p6",
-      "votos": {
-        "favor": 20,
-        "contra": 98,
-        "ausentes": 42
-      },
-      "resultado": "no_aprobado",
-      "texto": "El Pleno no acepta las objeciones y observaciones presentadas al Decreto 32-2026, Ley del Presupuesto General de Ingresos y Egresos del Estado para el Ejercicio Fiscal 2027, por haber obtenido minoría: 20 votos a favor, 98 en contra y 42 ausentes. Las objeciones quedan rechazadas."
-    },
-    {
-      "id": "e98",
-      "hora": "2026-12-03T15:41:00-06:00",
-      "tipo": "intervencion",
-      "punto": "p6",
-      "texto": "Al razonar su voto, en nombre de la bancada Semilla, dijo que su bancada votó a favor de que el Congreso aceptara las objeciones presentadas contra el presupuesto y que la mayoría del Pleno las rechazó. Pidió revisar el cuórum, porque el tablero reflejaba la cantidad de diputados presentes."
-    },
-    {
-      "id": "e99",
-      "hora": "2026-12-03T15:42:00-06:00",
-      "tipo": "quorum",
-      "texto": "A solicitud de un diputado, la Presidencia ordena a Secretaría poner el tablero en cero y se procede a la revisión de cuórum. La Presidencia informa que no existe el cuórum necesario para continuar y levanta la sesión."
-    },
-    {
-      "id": "e100",
-      "hora": "2026-12-03T15:42:00-06:00",
-      "tipo": "cierre",
-      "texto": "Se levanta la 4a. sesión extraordinaria por falta de cuórum. Los puntos siguientes del orden del día, a partir de la primera lectura de los dictámenes sobre las iniciativas 6661, 6666 y 6692, no se conocieron."
-    }
-  ],
+  "eventos": [],
   "pendientes": [
-    "Hora exacta de apertura: la transmisión en X arrancó a las 10:50 con la sesión ya abierta; @CongresoGuate reporta el inicio a las 11:12 (https://x.com/CongresoGuate/status/2128537944067620934), pero la votación del orden del día se observó en la transmisión a las 10:59."
-  ],
-  "resumen_cierre": {
-    "texto": "La 4a. sesión extraordinaria del Pleno se levantó a las 15:42 por falta de cuórum, tras una revisión solicitada por un diputado. El Pleno aprobó el orden del día y las actas de sesiones anteriores, y conoció las iniciativas 6824, 6825 y 6827, que fueron remitidas a comisión. En el punto de objeciones y observaciones al Decreto 32-2026, Ley del Presupuesto General de Ingresos y Egresos del Estado para el Ejercicio Fiscal 2027, la Secretaría dio lectura a los escritos presentados por diputadas y diputados. A las 15:38 el Pleno no aceptó las objeciones, con 20 votos a favor, 98 en contra y 42 ausentes, por lo que quedaron rechazadas. Los puntos siguientes del orden del día no se conocieron.",
-    "puntos_clave": [
-      "El Pleno rechazó las objeciones y observaciones al Decreto 32-2026 (20 votos a favor, 98 en contra, 42 ausentes).",
-      "Se rechazó la moción de orden para incluir la iniciativa 6694 (54 a favor, 57 en contra).",
-      "Se rechazó la cuestión previa para votar cada objeción por separado (28 a favor, 98 en contra).",
-      "Las iniciativas 6824, 6825 y 6827 se conocieron y pasaron a comisión.",
-      "La sesión se levantó por falta de cuórum a las 15:42; los puntos restantes quedaron pendientes."
-    ],
-    "titular": "El Congreso rechaza las objeciones al presupuesto 2027",
-    "nota": "El Pleno no aceptó las objeciones al presupuesto 2027, con 20 votos a favor, 98 en contra y 42 ausentes. También se conocieron y pasaron a comisión la ley de remesas, la Ley del Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente y la Ley de Derecho Universal a Cuidados Paliativos. La sesión se levantó por falta de cuórum y el resto de la agenda quedó pendiente."
-  }
+    "El punto p4 (\"Iniciativas de ley.\") viene sin incisos ni números en el orden del día; se registró como tipo \"otro\". Si el Pleno agrega iniciativas (presentación al Pleno) hay que actualizarlo.",
+    "Transmisión aún no anunciada para la 5a. sesión extraordinaria.",
+    "El orden del día se transcribió desde las imágenes del post oficial de @CongresoGuate; conviene confirmar los números de iniciativa si se publica el PDF oficial. Fuente: https://x.com/CongresoGuate/status/2127844501121360346"
+  ]
 }
