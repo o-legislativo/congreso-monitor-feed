@@ -264,7 +264,7 @@
   },
   {
     "version": 2,
-    "actualizado": "2026-12-03T15:44:27-06:00",
+    "actualizado": "2026-12-04T15:04:09-06:00",
     "sesion": {
       "nombre": "4a. sesión extraordinaria",
       "fecha": "2026-12-03",
@@ -1302,7 +1302,9 @@
         "Las iniciativas 6824, 6825 y 6827 se conocieron y pasaron a comisión.",
         "La sesión se levantó por falta de cuórum a las 15:42; los puntos restantes quedaron pendientes."
       ],
-      "motivo": "falta_quorum"
+      "motivo": "falta_quorum",
+      "titular": "El Congreso rechaza las objeciones al presupuesto 2027",
+      "nota": "El Pleno rechazó por amplia mayoría las objeciones de diputados al presupuesto 2027, que se mantiene sin los cambios que estas pedían. En la misma sesión pasaron a comisión tres iniciativas nuevas: la ley de remesas, la de vigilancia y respuesta inteligente y la de cuidados paliativos. La falta de quórum cortó la sesión y dejó sin conocer dieciséis puntos, entre ellos las iniciativas sobre pensiones de jubilados, la Ley de Teletrabajo y la elección de dos magistrados de la Corte de Apelaciones."
     }
   }
 ]
