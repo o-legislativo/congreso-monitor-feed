@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-02T16:32:10-06:00",
+ "actualizado": "2026-12-04T10:07:31-06:00",
  "periodo": "2026-2027",
  "comisiones": [
   {
@@ -31,6 +31,7 @@
     "total": 66,
     "ultima": "2026-10-14"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/1/2026/1"
   },
   {
@@ -62,6 +63,7 @@
     "total": 73,
     "ultima": "2026-11-04"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/2/2026/1"
   },
   {
@@ -78,9 +80,10 @@
     "933"
    ],
    "actas": {
-    "total": 64,
-    "ultima": "2026-10-26"
+    "total": 66,
+    "ultima": "2026-11-16"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/3/2026/1"
   },
   {
@@ -99,9 +102,10 @@
     "927"
    ],
    "actas": {
-    "total": 69,
-    "ultima": "2026-09-28"
+    "total": 73,
+    "ultima": "2026-11-03"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/4/2026/1"
   },
   {
@@ -124,9 +128,10 @@
     "155"
    ],
    "actas": {
-    "total": 63,
-    "ultima": "2026-10-13"
+    "total": 65,
+    "ultima": "2026-11-17"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/5/2026/1"
   },
   {
@@ -144,6 +149,7 @@
     "total": 67,
     "ultima": "2026-11-17"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/6/2026/1"
   },
   {
@@ -163,6 +169,7 @@
     "total": 76,
     "ultima": "2026-11-11"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/7/2026/1"
   },
   {
@@ -190,6 +197,7 @@
     "total": 71,
     "ultima": "2026-11-04"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/8/2026/1"
   },
   {
@@ -209,6 +217,7 @@
     "total": 68,
     "ultima": "2026-11-16"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/9/2026/1"
   },
   {
@@ -232,6 +241,7 @@
     "total": 47,
     "ultima": "2026-06-09"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/10/2026/1"
   },
   {
@@ -253,6 +263,7 @@
     "total": 69,
     "ultima": "2026-10-15"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/11/2026/1"
   },
   {
@@ -274,6 +285,7 @@
     "total": 69,
     "ultima": "2026-11-10"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/12/2026/1"
   },
   {
@@ -300,6 +312,7 @@
     "total": 59,
     "ultima": "2026-10-27"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/13/2026/1"
   },
   {
@@ -330,6 +343,7 @@
     "total": 62,
     "ultima": "2026-08-19"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/14/2026/1"
   },
   {
@@ -353,6 +367,7 @@
     "total": 73,
     "ultima": "2026-09-10"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/15/2026/1"
   },
   {
@@ -385,6 +400,7 @@
     "total": 67,
     "ultima": "2026-10-28"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/16/2026/1"
   },
   {
@@ -415,6 +431,7 @@
     "total": 67,
     "ultima": "2026-10-14"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/17/2026/1"
   },
   {
@@ -445,6 +462,7 @@
     "total": 57,
     "ultima": "2026-10-21"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/18/2026/1"
   },
   {
@@ -476,6 +494,7 @@
     "total": 78,
     "ultima": "2026-10-06"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/19/2026/1"
   },
   {
@@ -509,6 +528,7 @@
     "total": 60,
     "ultima": "2026-09-08"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/20/2026/1"
   },
   {
@@ -530,6 +550,7 @@
     "total": 65,
     "ultima": "2026-11-10"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/21/2026/1"
   },
   {
@@ -561,6 +582,7 @@
     "total": 65,
     "ultima": "2026-10-22"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/22/2026/1"
   },
   {
@@ -586,6 +608,7 @@
     "total": 62,
     "ultima": "2026-10-21"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/23/2026/1"
   },
   {
@@ -607,6 +630,7 @@
     "total": 64,
     "ultima": "2026-11-19"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/24/2026/1"
   },
   {
@@ -631,6 +655,7 @@
     "total": 62,
     "ultima": "2026-11-10"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/25/2026/1"
   },
   {
@@ -654,6 +679,7 @@
     "total": 63,
     "ultima": "2026-09-23"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/26/2026/1"
   },
   {
@@ -685,6 +711,7 @@
     "total": 52,
     "ultima": "2026-07-08"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/27/2026/1"
   },
   {
@@ -709,6 +736,7 @@
     "total": 54,
     "ultima": "2026-10-14"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/28/2026/1"
   },
   {
@@ -740,6 +768,7 @@
     "total": 58,
     "ultima": "2026-09-22"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/29/2026/1"
   },
   {
@@ -762,6 +791,7 @@
     "total": 67,
     "ultima": "2026-09-25"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/30/2026/1"
   },
   {
@@ -788,6 +818,7 @@
     "total": 73,
     "ultima": "2026-11-16"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/31/2026/1"
   },
   {
@@ -819,6 +850,7 @@
     "total": 43,
     "ultima": "2026-08-19"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/32/2026/1"
   },
   {
@@ -847,6 +879,7 @@
     "total": 67,
     "ultima": "2026-09-28"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/33/2026/1"
   },
   {
@@ -872,6 +905,7 @@
     "total": 65,
     "ultima": "2026-10-01"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/34/2026/1"
   },
   {
@@ -901,6 +935,7 @@
     "total": 62,
     "ultima": "2026-10-22"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/35/2026/1"
   },
   {
@@ -930,6 +965,7 @@
     "total": 61,
     "ultima": "2026-09-23"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/36/2026/1"
   },
   {
@@ -961,6 +997,7 @@
     "total": 67,
     "ultima": "2026-10-14"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/37/2026/1"
   },
   {
@@ -985,6 +1022,7 @@
     "total": 59,
     "ultima": "2026-11-10"
    },
+   "asistencia_actas": [],
    "fuente": "https://www.congreso.gob.gt/comisiones/38/2026/1"
   }
  ],
