@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "actualizado": "2026-12-04T10:15:18-06:00",
+  "actualizado": "2026-12-04T10:35:08-06:00",
   "sesion": {
     "nombre": "5a. sesión extraordinaria",
     "fecha": "2026-12-04",
     "hora": "10:00",
-    "estado": "programada",
-    "inicio": null,
-    "fin": null,
+    "estado": "levantada",
+    "inicio": "2026-12-04T10:15:00-06:00",
+    "fin": "2026-12-04T10:23:00-06:00",
     "transmision": "https://x.com/i/broadcasts/2QnpeBJXOdRRbO",
     "orden_del_dia_pdf": "https://x.com/CongresoGuate/status/2127844501121360346/photo/3",
     "puntos_oficiales": 9,
@@ -22,7 +22,7 @@
       "tipo": "otro",
       "iniciativa": null,
       "etapa": null,
-      "estado": "pendiente",
+      "estado": "aprobado",
       "titulo": "Aprobación del orden del día."
     },
     {
@@ -30,7 +30,7 @@
       "tipo": "otro",
       "iniciativa": null,
       "etapa": null,
-      "estado": "pendiente",
+      "estado": "pospuesto",
       "titulo": "Aprobación del acta de la sesión anterior."
     },
     {
@@ -38,7 +38,7 @@
       "tipo": "otro",
       "iniciativa": null,
       "etapa": null,
-      "estado": "pendiente",
+      "estado": "conocido",
       "titulo": "Despacho calificado."
     },
     {
@@ -46,7 +46,7 @@
       "tipo": "otro",
       "iniciativa": null,
       "etapa": null,
-      "estado": "pendiente",
+      "estado": "conocido",
       "titulo": "Iniciativas de ley."
     },
     {
@@ -170,10 +170,93 @@
       "titulo": "Mociones y proposiciones."
     }
   ],
-  "eventos": [],
+  "eventos": [
+    {
+      "id": "e1",
+      "hora": "2026-12-04T10:15:00-06:00",
+      "tipo": "inicio",
+      "texto": "La Presidencia declara abierta la 5a. sesión extraordinaria del Pleno."
+    },
+    {
+      "id": "e2",
+      "hora": "2026-12-04T10:15:00-06:00",
+      "tipo": "nota",
+      "texto": "La Secretaría da lectura al orden del día. La Presidencia indica que el orden del día leído por la Secretaría está actualizado, porque en la sesión anterior no se conocieron tres trámites, y lo somete a discusión."
+    },
+    {
+      "id": "e3",
+      "hora": "2026-12-04T10:18:00-06:00",
+      "tipo": "intervencion",
+      "orador": {
+        "id": "899",
+        "nombre": "José Alberto Chic Cardona",
+        "bancada": "VOS",
+        "postura": "a_favor"
+      },
+      "texto": "Propuso incluir en el orden del día la iniciativa 6694, relativa a las pensiones del Instituto Guatemalteco de Seguridad Social, para su segunda lectura. Señaló que la iniciativa cuenta con dictamen favorable y que ya fue aprobada en primera lectura."
+    },
+    {
+      "id": "e4",
+      "hora": "2026-12-04T10:20:00-06:00",
+      "tipo": "nota",
+      "texto": "En respuesta a la propuesta, se indica que para modificar el orden del día se requieren 81 votos y que no puede hacerse con un cuórum reducido por tratarse del período extraordinario, con referencia al artículo 75 de la Ley Orgánica del Organismo Legislativo. La propuesta no se sometió a votación."
+    },
+    {
+      "id": "e5",
+      "hora": "2026-12-04T10:22:00-06:00",
+      "tipo": "votacion",
+      "punto": "p1",
+      "votos": {
+        "favor": 40,
+        "contra": 11,
+        "ausentes": 109
+      },
+      "resultado": "aprobado",
+      "texto": "Se aprueba el orden del día, con 40 votos a favor, 11 en contra y 109 ausentes."
+    },
+    {
+      "id": "e6",
+      "hora": "2026-12-04T10:22:00-06:00",
+      "tipo": "nota",
+      "texto": "Punto primero del orden del día, aprobación del acta de la sesión anterior: la Secretaría informa que el acta está en proceso de elaboración, por lo que se discutirá en una próxima reunión."
+    },
+    {
+      "id": "e7",
+      "hora": "2026-12-04T10:22:00-06:00",
+      "tipo": "nota",
+      "texto": "Punto segundo, despacho calificado, y punto tercero, iniciativas de ley: la Secretaría informa que no hay despacho calificado ni iniciativas de ley previstas para la presente sesión."
+    },
+    {
+      "id": "e8",
+      "hora": "2026-12-04T10:23:00-06:00",
+      "tipo": "nota",
+      "texto": "Punto cuarto, discusión en primer debate de la ley que declara la inembargabilidad e imprescriptibilidad de los derechos de los jubilados del Estado (iniciativas 6661, 6666 y 6692): la Presidencia indica que para continuar se necesita la mayoría absoluta del total de diputados y pide a los jefes de bloque llamar a sus diputados."
+    },
+    {
+      "id": "e9",
+      "hora": "2026-12-04T10:23:00-06:00",
+      "tipo": "cierre",
+      "texto": "La Presidencia levanta la 5a. sesión extraordinaria por no existir el cuórum suficiente para continuar. Los puntos siguientes del orden del día no se conocieron."
+    }
+  ],
   "pendientes": [
     "El punto p4 (\"Iniciativas de ley.\") viene sin incisos ni números en el orden del día; se registró como tipo \"otro\". Si el Pleno agrega iniciativas (presentación al Pleno) hay que actualizarlo.",
     "Transmisión de la 5a. sesión extraordinaria: broadcast de X anunciado por @CongresoGuate a las 10:14 CST (https://x.com/CongresoGuate/status/2128885693938118984). Dato usado solo para detectar la transmisión.",
-    "El orden del día se transcribió desde las imágenes del post oficial de @CongresoGuate; conviene confirmar los números de iniciativa si se publica el PDF oficial. Fuente: https://x.com/CongresoGuate/status/2127844501121360346"
-  ]
+    "El orden del día se transcribió desde las imágenes del post oficial de @CongresoGuate; conviene confirmar los números de iniciativa si se publica el PDF oficial. Fuente: https://x.com/CongresoGuate/status/2127844501121360346",
+    "Orden del día leído y aprobado hoy: la Secretaría leyó como punto 4 la \"discusión en primer debate\" de las iniciativas 6661, 6666 y 6692 (ley de los derechos de los jubilados del Estado), y como punto 5, en segundo debate, las iniciativas 6833, 6565, 6775, 6758, 5837, 6746 y 6508. En convocatorias.json, 6661, 6666 y 6692 figuran en segunda lectura y 6833 y 6565 en tercera lectura por artículos y redacción final. No se modificó la agenda porque la diferencia no se ha confirmado en un orden del día publicado en congreso.gob.gt.",
+    "Propuesta del diputado José Alberto Chic Cardona de incluir la iniciativa 6694: no se registró como subpunto de moción porque en la transmisión no se anunció como moción ni se sometió a votación.",
+    "Hora de inicio: \"Se abre la sesión\" se escuchó unos segundos antes del inicio del bloque 1 de captura (10:15:11 CST); se registró 10:15.",
+    "Hora de cierre: la Presidencia levantó la sesión cerca de las 10:23 CST (bloque 5); la transmisión terminó hacia las 10:24 CST."
+  ],
+  "resumen_cierre": {
+    "texto": "La 5a. sesión extraordinaria del Pleno se abrió a las 10:15 y se levantó a las 10:23 por falta de cuórum. El Pleno aprobó el orden del día, que la Presidencia calificó de actualizado porque en la sesión anterior no se conocieron tres trámites, con 40 votos a favor, 11 en contra y 109 ausentes. Durante la discusión del orden del día, el diputado José Alberto Chic Cardona propuso incluir la iniciativa 6694, sobre las pensiones del Instituto Guatemalteco de Seguridad Social; la propuesta no se sometió a votación. La Secretaría informó que el acta de la sesión anterior está en proceso de elaboración y que no había despacho calificado ni iniciativas de ley previstas. Al anunciarse la primera lectura de la ley de los derechos de los jubilados del Estado, la Presidencia levantó la sesión por falta de cuórum.",
+    "puntos_clave": [
+      "Se aprobó el orden del día con 40 votos a favor, 11 en contra y 109 ausentes.",
+      "La propuesta de incluir la iniciativa 6694 (pensiones del IGSS) no se sometió a votación.",
+      "El acta de la sesión anterior quedó para una próxima reunión porque está en proceso de elaboración.",
+      "La sesión se levantó a las 10:23 por falta de cuórum, al anunciarse la primera lectura de la ley de los derechos de los jubilados del Estado."
+    ],
+    "titular": "El Pleno aprueba el orden del día y levanta la sesión por falta de cuórum",
+    "nota": "El Pleno aprobó el orden del día de la 5a. sesión extraordinaria con 40 votos a favor, 11 en contra y 109 ausentes, y levantó la sesión a las 10:23 por falta de cuórum. La primera lectura de la ley de los derechos de los jubilados del Estado y los demás puntos de la agenda quedaron pendientes. El acta de la sesión anterior se discutirá en una próxima reunión, porque está en proceso de elaboración."
+  }
 }
