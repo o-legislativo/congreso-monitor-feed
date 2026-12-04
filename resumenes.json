@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-04T10:35:30-06:00",
+  "actualizado": "2026-12-04T10:38:35-06:00",
   "sesion": {
     "nombre": "5a. sesión extraordinaria",
     "fecha": "2026-12-04",
@@ -230,7 +230,7 @@
       "id": "e8",
       "hora": "2026-12-04T10:23:00-06:00",
       "tipo": "nota",
-      "texto": "Punto cuarto, discusión en primer debate de la ley que declara la inembargabilidad e imprescriptibilidad de los derechos de los jubilados del Estado (iniciativas 6661, 6666 y 6692): la Presidencia indica que para continuar se necesita la mayoría absoluta del total de diputados y pide a los jefes de bloque llamar a sus diputados."
+      "texto": "Punto cuarto, discusión en primera lectura del la ley que declara la inembargabilidad e imprescriptibilidad de los derechos de los jubilados del Estado (iniciativas 6661, 6666 y 6692): la Presidencia indica que para continuar se necesita la mayoría absoluta del total de diputados y pide a los jefes de bloque llamar a sus diputados."
     },
     {
       "id": "e9",
@@ -243,7 +243,7 @@
     "El punto p4 (\"Iniciativas de ley.\") viene sin incisos ni números en el orden del día; se registró como tipo \"otro\". Si el Pleno agrega iniciativas (presentación al Pleno) hay que actualizarlo.",
     "Transmisión de la 5a. sesión extraordinaria: broadcast de X anunciado por @CongresoGuate a las 10:14 CST (https://x.com/CongresoGuate/status/2128885693938118984). Dato usado solo para detectar la transmisión.",
     "El orden del día se transcribió desde las imágenes del post oficial de @CongresoGuate; conviene confirmar los números de iniciativa si se publica el PDF oficial. Fuente: https://x.com/CongresoGuate/status/2127844501121360346",
-    "Orden del día leído y aprobado hoy: la Secretaría leyó como punto 4 la \"discusión en primer debate\" de las iniciativas 6661, 6666 y 6692 (ley de los derechos de los jubilados del Estado), y como punto 5, en segundo debate, las iniciativas 6833, 6565, 6775, 6758, 5837, 6746 y 6508. En convocatorias.json, 6661, 6666 y 6692 figuran en segunda lectura y 6833 y 6565 en tercera lectura por artículos y redacción final. No se modificó la agenda porque la diferencia no se ha confirmado en un orden del día publicado en congreso.gob.gt.",
+    "Orden del día leído y aprobado hoy: la Secretaría leyó como punto 4 la \"discusión en primer debate\" (primera lectura) de las iniciativas 6661, 6666 y 6692 (ley de los derechos de los jubilados del Estado), y como punto 5, en segundo debate, las iniciativas 6833, 6565, 6775, 6758, 5837, 6746 y 6508. En convocatorias.json, 6661, 6666 y 6692 figuran en segunda lectura y 6833 y 6565 en tercera lectura por artículos y redacción final. No se modificó la agenda porque la diferencia no se ha confirmado en un orden del día publicado en congreso.gob.gt.",
     "Propuesta del diputado José Alberto Chic Cardona de incluir la iniciativa 6694: no se registró como subpunto de moción porque en la transmisión no se anunció como moción ni se sometió a votación.",
     "Hora de inicio: \"Se abre la sesión\" se escuchó unos segundos antes del inicio del bloque 1 de captura (10:15:11 CST); se registró 10:15.",
     "Hora de cierre: la Presidencia levantó la sesión cerca de las 10:23 CST (bloque 5); la transmisión terminó hacia las 10:24 CST."
