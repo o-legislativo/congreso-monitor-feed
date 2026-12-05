@@ -1,150 +1,150 @@
 {
- "version": 1,
- "actualizado": "2026-12-04T20:55:00-06:00",
- "nuevas": [
-  {
-   "iniciativa": "6824",
-   "fecha": "2026-08-06",
-   "titulo": "Ley de Remesa Justa para Nuestros Migrantes",
-   "descripcion_oficial": "Iniciativa que dispone aprobar Ley de Remesa Justa para Nuestros Migrantes.",
-   "ponentes": [
-    "929",
-    "887",
-    "970",
-    "957",
-    "875",
-    "884",
-    "789",
-    "892",
-    "885",
-    "790",
-    "901",
-    "811",
-    "781",
-    "31",
-    "926",
-    "907"
-   ],
-   "ponentes_externos": [],
-   "institucion": "",
-   "pdf": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/f1543-6824.pdf",
-   "comisiones": [
-    "Comisión de Finanzas Públicas y Moneda"
-   ],
-   "resumen": "Obliga a bancos, cooperativas, remesadoras, casas de cambio y plataformas de pago a liquidar las remesas familiares en quetzales al tipo de cambio de referencia del Banco de Guatemala, sin diferencial cambiario. Exige exhibir ese tipo de cambio y detallar el pago en el comprobante, encarga la fiscalización a la Superintendencia de Bancos y prevé restitución y multas de Q100,000 a Q5,000,000.",
-   "resumen_largo": "",
-   "alerta": {
-    "nivel": 8,
-    "motivo": "Prohíbe a las entidades financieras y remesadoras aplicar márgenes sobre el tipo de cambio de las remesas y prevé multas de hasta Q5,000,000 y suspensión temporal de su autorización."
-   },
-   "fuente": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6528"
-  },
-  {
-   "iniciativa": "6825",
-   "fecha": "2026-08-10",
-   "titulo": "Ley del Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente",
-   "descripcion_oficial": "Iniciativa que dispone aprobar Ley del Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente.",
-   "ponentes": [
-    "928"
-   ],
-   "ponentes_externos": [],
-   "institucion": "",
-   "pdf": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/3d0bd-6825.pdf",
-   "comisiones": [
-    "Comisión de Asuntos de Seguridad Nacional"
-   ],
-   "resumen": "Crea el Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente (SINAVICORI), coordinado por el Ministerio de Gobernación, que integra los sistemas de videovigilancia de las instituciones públicas. Regula la protección de datos, la conservación de grabaciones, las infracciones administrativas y la adhesión voluntaria de personas privadas mediante convenio.",
-   "resumen_largo": "",
-   "alerta": {
-    "nivel": 2,
-    "motivo": "La adhesión de particulares es voluntaria y las obligaciones y sanciones recaen sobre instituciones públicas."
-   },
-   "fuente": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6529"
-  },
-  {
-   "iniciativa": "6827",
-   "fecha": "2026-08-11",
-   "titulo": "Ley de Derecho Universal a Cuidados Paliativos en Guatemala",
-   "descripcion_oficial": "Iniciativa que dispone aprobar Ley de Derecho Universal a Cuidados Paliativos en Guatemala.",
-   "ponentes": [
-    "905",
-    "950",
-    "963",
-    "891",
-    "969",
-    "921",
-    "99"
-   ],
-   "ponentes_externos": [],
-   "institucion": "",
-   "pdf": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/36374-6827.pdf",
-   "comisiones": [
-    "Comisión de Salud y Asistencia Social"
-   ],
-   "resumen": "Establece el marco para integrar los cuidados paliativos al modelo de atención en salud, con el Ministerio de Salud Pública y Asistencia Social como ente rector. Crea una Subdirección Nacional y un Consejo Nacional de Cuidados Paliativos y regula la atención del paciente, del cuidador, la gestión farmacéutica y el duelo.",
-   "resumen_largo": "",
-   "alerta": {
-    "nivel": 2,
-    "motivo": "Impone obligaciones al Estado y el gasto se cubre con el presupuesto del Ministerio de Salud; sin cargas directas al sector privado."
-   },
-   "fuente": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6530"
-  }
- ],
- "pasos": [
-  {
-   "iniciativa": "6841",
-   "tipo": "objeciones",
-   "fecha": "2026-12-03",
-   "decreto": {
-    "numero": "32-2026"
-   },
-   "texto": "Se presentaron escritos de objeciones y observaciones de diputados al Decreto 32-2026, que el Pleno conoció en la 4a. sesión extraordinaria.",
-   "fuente": "https://www.congreso.gob.gt/eventos_votaciones/41410"
-  },
-  {
-   "iniciativa": "6841",
-   "tipo": "objeciones_rechazadas",
-   "fecha": "2026-12-03",
-   "decreto": {
-    "numero": "32-2026"
-   },
-   "texto": "El Pleno no aprobó la aceptación de las objeciones y observaciones: 20 votos a favor, 98 en contra, 23 ausencias y 19 con licencia o excusa.",
-   "fuente": "https://www.congreso.gob.gt/detalle_de_votacion/51965/41410"
-  },
-  {
-   "iniciativa": "6824",
-   "tipo": "conocida",
-   "fecha": "2026-12-03",
-   "comisiones": [
-    "Comisión de Finanzas Públicas y Moneda"
-   ],
-   "fuente": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6528"
-  },
-  {
-   "iniciativa": "6825",
-   "tipo": "conocida",
-   "fecha": "2026-12-03",
-   "comisiones": [
-    "Comisión de Asuntos de Seguridad Nacional"
-   ],
-   "fuente": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6529"
-  },
-  {
-   "iniciativa": "6827",
-   "tipo": "conocida",
-   "fecha": "2026-12-03",
-   "comisiones": [
-    "Comisión de Salud y Asistencia Social"
-   ],
-   "fuente": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6530"
-  }
- ],
- "pendientes": [
-  "Decreto 32-2026 (Ley del Presupuesto General de Ingresos y Egresos del Estado para el Ejercicio Fiscal 2027, iniciativa 6841): no aparece en la página de decretos de congreso.gob.gt y la ficha de la iniciativa 6841, al 4-dic-2026, mostraba como último paso el dictamen de comisión del 24-11-2026. El resumenes.json publicado (5a. sesión extraordinaria del 4-dic-2026) no trae una votación de aprobación con campo \"decreto\", y el historial del feed solo cubre las sesiones del 3-dic y del 4-dic. Por eso no se registró el paso decreto (faltan fecha de aprobación, título oficial, ficha y pdf) ni el de envio_ejecutivo, que tampoco está confirmado.",
-  "Fecha de presentación de las objeciones al Decreto 32-2026: no está publicada en la ficha de la iniciativa 6841 ni en la página de la votación nominal. Se usó el 2026-12-03, fecha de la 4a. sesión extraordinaria, que fue la primera que las agendó.",
-  "Decretos 27-2026, 28-2026, 30-2026 y 31-2026: congreso.gob.gt indica fecha de publicación 1-dic-2026. Faltan la edición y la página del Diario de Centro América para registrar los pasos de sanción, publicación y vigencia.",
-  "2026-12-04 08:00 -06:00: Diario de Centro América, edición del 4-dic-2026 no disponible: DocumentoDelDiaPdf.pdf da 403 y el documento del día (doc 397617) es un PDF vacío de 0 páginas; la búsqueda por fecha no muestra publicaciones del Organismo Legislativo. Reintentar el 5-dic-2026 (y la edición del 4-dic en Ediciones Anteriores).",
-  "Iniciativas 6824, 6825 y 6827: la ficha publica como fecha la de recepción en Dirección Legislativa (agosto de 2026), anterior al 1-dic-2026; se registraron como nuevas porque congreso.gob.gt las publicó por primera vez con el conocimiento del Pleno del 3-dic-2026. Los ids de ponentes se tomaron de los nombres de la ficha, cruzados con los perfiles de congreso.gob.gt; la ficha no los enlaza. En 6824 la ficha lista 16 diputados y el PDF solo nombra 12 y \"compañeros\".",
-  "Iniciativa 6826: no apareció en la primera página de la lista de congreso.gob.gt en la revisión del 4-dic-2026, 20:40 -06:00; se revisará en la próxima corrida."
- ]
+  "version": 1,
+  "actualizado": "2026-12-05T08:20:00-06:00",
+  "nuevas": [
+    {
+      "iniciativa": "6824",
+      "fecha": "2026-08-06",
+      "titulo": "Ley de Remesa Justa para Nuestros Migrantes",
+      "descripcion_oficial": "Iniciativa que dispone aprobar Ley de Remesa Justa para Nuestros Migrantes.",
+      "ponentes": [
+        "929",
+        "887",
+        "970",
+        "957",
+        "875",
+        "884",
+        "789",
+        "892",
+        "885",
+        "790",
+        "901",
+        "811",
+        "781",
+        "31",
+        "926",
+        "907"
+      ],
+      "ponentes_externos": [],
+      "institucion": "",
+      "pdf": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/f1543-6824.pdf",
+      "comisiones": [
+        "Comisión de Finanzas Públicas y Moneda"
+      ],
+      "resumen": "Obliga a bancos, cooperativas, remesadoras, casas de cambio y plataformas de pago a liquidar las remesas familiares en quetzales al tipo de cambio de referencia del Banco de Guatemala, sin diferencial cambiario. Exige exhibir ese tipo de cambio y detallar el pago en el comprobante, encarga la fiscalización a la Superintendencia de Bancos y prevé restitución y multas de Q100,000 a Q5,000,000.",
+      "resumen_largo": "",
+      "alerta": {
+        "nivel": 8,
+        "motivo": "Prohíbe a las entidades financieras y remesadoras aplicar márgenes sobre el tipo de cambio de las remesas y prevé multas de hasta Q5,000,000 y suspensión temporal de su autorización."
+      },
+      "fuente": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6528"
+    },
+    {
+      "iniciativa": "6825",
+      "fecha": "2026-08-10",
+      "titulo": "Ley del Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente",
+      "descripcion_oficial": "Iniciativa que dispone aprobar Ley del Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente.",
+      "ponentes": [
+        "928"
+      ],
+      "ponentes_externos": [],
+      "institucion": "",
+      "pdf": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/3d0bd-6825.pdf",
+      "comisiones": [
+        "Comisión de Asuntos de Seguridad Nacional"
+      ],
+      "resumen": "Crea el Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente (SINAVICORI), coordinado por el Ministerio de Gobernación, que integra los sistemas de videovigilancia de las instituciones públicas. Regula la protección de datos, la conservación de grabaciones, las infracciones administrativas y la adhesión voluntaria de personas privadas mediante convenio.",
+      "resumen_largo": "",
+      "alerta": {
+        "nivel": 2,
+        "motivo": "La adhesión de particulares es voluntaria y las obligaciones y sanciones recaen sobre instituciones públicas."
+      },
+      "fuente": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6529"
+    },
+    {
+      "iniciativa": "6827",
+      "fecha": "2026-08-11",
+      "titulo": "Ley de Derecho Universal a Cuidados Paliativos en Guatemala",
+      "descripcion_oficial": "Iniciativa que dispone aprobar Ley de Derecho Universal a Cuidados Paliativos en Guatemala.",
+      "ponentes": [
+        "905",
+        "950",
+        "963",
+        "891",
+        "969",
+        "921",
+        "99"
+      ],
+      "ponentes_externos": [],
+      "institucion": "",
+      "pdf": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/36374-6827.pdf",
+      "comisiones": [
+        "Comisión de Salud y Asistencia Social"
+      ],
+      "resumen": "Establece el marco para integrar los cuidados paliativos al modelo de atención en salud, con el Ministerio de Salud Pública y Asistencia Social como ente rector. Crea una Subdirección Nacional y un Consejo Nacional de Cuidados Paliativos y regula la atención del paciente, del cuidador, la gestión farmacéutica y el duelo.",
+      "resumen_largo": "",
+      "alerta": {
+        "nivel": 2,
+        "motivo": "Impone obligaciones al Estado y el gasto se cubre con el presupuesto del Ministerio de Salud; sin cargas directas al sector privado."
+      },
+      "fuente": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6530"
+    }
+  ],
+  "pasos": [
+    {
+      "iniciativa": "6841",
+      "tipo": "objeciones",
+      "fecha": "2026-12-03",
+      "decreto": {
+        "numero": "32-2026"
+      },
+      "texto": "Se presentaron escritos de objeciones y observaciones de diputados al Decreto 32-2026, que el Pleno conoció en la 4a. sesión extraordinaria.",
+      "fuente": "https://www.congreso.gob.gt/eventos_votaciones/41410"
+    },
+    {
+      "iniciativa": "6841",
+      "tipo": "objeciones_rechazadas",
+      "fecha": "2026-12-03",
+      "decreto": {
+        "numero": "32-2026"
+      },
+      "texto": "El Pleno no aprobó la aceptación de las objeciones y observaciones: 20 votos a favor, 98 en contra, 23 ausencias y 19 con licencia o excusa.",
+      "fuente": "https://www.congreso.gob.gt/detalle_de_votacion/51965/41410"
+    },
+    {
+      "iniciativa": "6824",
+      "tipo": "conocida",
+      "fecha": "2026-12-03",
+      "comisiones": [
+        "Comisión de Finanzas Públicas y Moneda"
+      ],
+      "fuente": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6528"
+    },
+    {
+      "iniciativa": "6825",
+      "tipo": "conocida",
+      "fecha": "2026-12-03",
+      "comisiones": [
+        "Comisión de Asuntos de Seguridad Nacional"
+      ],
+      "fuente": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6529"
+    },
+    {
+      "iniciativa": "6827",
+      "tipo": "conocida",
+      "fecha": "2026-12-03",
+      "comisiones": [
+        "Comisión de Salud y Asistencia Social"
+      ],
+      "fuente": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6530"
+    }
+  ],
+  "pendientes": [
+    "Decreto 32-2026 (Ley del Presupuesto General de Ingresos y Egresos del Estado para el Ejercicio Fiscal 2027, iniciativa 6841): no aparece en la página de decretos de congreso.gob.gt y la ficha de la iniciativa 6841, al 4-dic-2026, mostraba como último paso el dictamen de comisión del 24-11-2026. El resumenes.json publicado (5a. sesión extraordinaria del 4-dic-2026) no trae una votación de aprobación con campo \"decreto\", y el historial del feed solo cubre las sesiones del 3-dic y del 4-dic. Por eso no se registró el paso decreto (faltan fecha de aprobación, título oficial, ficha y pdf) ni el de envio_ejecutivo, que tampoco está confirmado.",
+    "Fecha de presentación de las objeciones al Decreto 32-2026: no está publicada en la ficha de la iniciativa 6841 ni en la página de la votación nominal. Se usó el 2026-12-03, fecha de la 4a. sesión extraordinaria, que fue la primera que las agendó.",
+    "Decretos 27-2026, 28-2026, 30-2026 y 31-2026: congreso.gob.gt indica fecha de publicación 1-dic-2026. Faltan la edición y la página del Diario de Centro América para registrar los pasos de sanción, publicación y vigencia.",
+    "Iniciativas 6824, 6825 y 6827: la ficha publica como fecha la de recepción en Dirección Legislativa (agosto de 2026), anterior al 1-dic-2026; se registraron como nuevas porque congreso.gob.gt las publicó por primera vez con el conocimiento del Pleno del 3-dic-2026. Los ids de ponentes se tomaron de los nombres de la ficha, cruzados con los perfiles de congreso.gob.gt; la ficha no los enlaza. En 6824 la ficha lista 16 diputados y el PDF solo nombra 12 y \"compañeros\".",
+    "Iniciativa 6826: no apareció en la primera página de la lista de congreso.gob.gt en la revisión del 4-dic-2026, 20:40 -06:00; se revisará en la próxima corrida.",
+    "2026-12-05 08:20 -06:00: Diario de Centro América, la edición del 4-dic-2026 (No. 8) se leyó completa: no trae decretos del Congreso ni acuerdos gubernativos de veto (solo Acuerdos Gubernativos 203-2026 y 194-2026, de otras materias). A las 8:17 el documento del día todavía era el del 4-dic, sin edición del 5-dic-2026; reintentar. Siguen sin edición ni página los pasos de sanción, publicación y vigencia de los Decretos 27-2026, 28-2026, 30-2026 y 31-2026."
+  ]
 }
