@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-05T08:20:00-06:00",
+  "actualizado": "2026-12-06T08:25:00-06:00",
   "nuevas": [
     {
       "iniciativa": "6824",
@@ -145,6 +145,7 @@
     "Decretos 27-2026, 28-2026, 30-2026 y 31-2026: congreso.gob.gt indica fecha de publicación 1-dic-2026. Faltan la edición y la página del Diario de Centro América para registrar los pasos de sanción, publicación y vigencia.",
     "Iniciativas 6824, 6825 y 6827: la ficha publica como fecha la de recepción en Dirección Legislativa (agosto de 2026), anterior al 1-dic-2026; se registraron como nuevas porque congreso.gob.gt las publicó por primera vez con el conocimiento del Pleno del 3-dic-2026. Los ids de ponentes se tomaron de los nombres de la ficha, cruzados con los perfiles de congreso.gob.gt; la ficha no los enlaza. En 6824 la ficha lista 16 diputados y el PDF solo nombra 12 y \"compañeros\".",
     "Iniciativa 6826: no apareció en la primera página de la lista de congreso.gob.gt en la revisión del 4-dic-2026, 20:40 -06:00; se revisará en la próxima corrida.",
-    "2026-12-05 08:20 -06:00: Diario de Centro América, la edición del 4-dic-2026 (No. 8) se leyó completa: no trae decretos del Congreso ni acuerdos gubernativos de veto (solo Acuerdos Gubernativos 203-2026 y 194-2026, de otras materias). A las 8:17 el documento del día todavía era el del 4-dic, sin edición del 5-dic-2026; reintentar. Siguen sin edición ni página los pasos de sanción, publicación y vigencia de los Decretos 27-2026, 28-2026, 30-2026 y 31-2026."
+    "2026-12-05 08:20 -06:00: Diario de Centro América, la edición del 4-dic-2026 (No. 8) se leyó completa: no trae decretos del Congreso ni acuerdos gubernativos de veto (solo Acuerdos Gubernativos 203-2026 y 194-2026, de otras materias). A las 8:17 el documento del día todavía era el del 4-dic, sin edición del 5-dic-2026; reintentar. Siguen sin edición ni página los pasos de sanción, publicación y vigencia de los Decretos 27-2026, 28-2026, 30-2026 y 31-2026.",
+    "2026-12-06 08:25 -06:00: Diario de Centro América, el documento del día sigue siendo la edición del viernes 4-dic-2026 (No. 8), ya leída: sin decretos del Congreso ni acuerdos gubernativos de veto; no hay edición del 5 ni del 6-dic. La edición del 1-dic-2026 (id 396876, Ediciones Anteriores) devuelve un PDF vacío de 0 páginas; no se pudo leer. Siguen sin sanción, publicación y vigencia los Decretos 27-2026, 28-2026, 30-2026 y 31-2026; reintentar."
   ]
 }
